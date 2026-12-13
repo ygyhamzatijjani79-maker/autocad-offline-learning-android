@@ -2335,6 +2335,681 @@
       "purpose": "Extrudes bounded areas or faces interactively to create or modify 3D geometry.",
       "steps": "Start PRESSPULL, click inside a bounded area or on a face, then enter the extrusion distance.",
       "whenNotToUse": "The boundary must be valid; overlapping or open edges can cause unexpected results."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+S",
+      "alias": "Ctrl+S",
+      "title": "Save the current drawing",
+      "category": "Shortcuts",
+      "purpose": "Saves changes to the current drawing file.",
+      "steps": "Use Ctrl+S during work and before risky editing operations.",
+      "whenNotToUse": "Saving may not create a separate backup copy."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+O",
+      "alias": "Ctrl+O",
+      "title": "Open a drawing",
+      "category": "Shortcuts",
+      "purpose": "Opens the file selection dialog to open an existing drawing.",
+      "steps": "Press Ctrl+O and select the drawing file to open.",
+      "whenNotToUse": "Unsaved changes in the current drawing should be saved first."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+P",
+      "alias": "Ctrl+P",
+      "title": "Plot or print a drawing",
+      "category": "Shortcuts",
+      "purpose": "Opens the Plot dialog for printing or creating a PDF output.",
+      "steps": "Press Ctrl+P, choose the page setup, printer, paper, plot area and scale, then preview.",
+      "whenNotToUse": "Shortcut opens plotting controls; it does not guarantee correct sheet scale or output."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+Z",
+      "alias": "Ctrl+Z",
+      "title": "Undo the last operation",
+      "category": "Shortcuts",
+      "purpose": "Reverses the most recent undoable action or command step.",
+      "steps": "Press Ctrl+Z and review the drawing after each undo.",
+      "whenNotToUse": "Some operations or external actions may not be reversible through the drawing undo history."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+Y",
+      "alias": "Ctrl+Y",
+      "title": "Redo an undone operation",
+      "category": "Shortcuts",
+      "purpose": "Restores an action that was undone, when redo history is available.",
+      "steps": "After using Undo, press Ctrl+Y to redo the action.",
+      "whenNotToUse": "A new editing action may clear the redo history."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+C",
+      "alias": "Ctrl+C",
+      "title": "Copy selected objects to clipboard",
+      "category": "Shortcuts",
+      "purpose": "Copies selected objects to the system clipboard for pasting.",
+      "steps": "Select objects, press Ctrl+C, then paste into the same or another supported drawing.",
+      "whenNotToUse": "Clipboard copy may use the default base point; use copy-with-base-point when placement reference matters."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+V",
+      "alias": "Ctrl+V",
+      "title": "Paste clipboard contents",
+      "category": "Shortcuts",
+      "purpose": "Pastes supported clipboard content into the current drawing.",
+      "steps": "Copy content first, press Ctrl+V and specify placement if prompted.",
+      "whenNotToUse": "Check insertion scale and object types when pasting between applications."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+SHIFT+C",
+      "alias": "Ctrl+Shift+C",
+      "title": "Copy with a base point",
+      "category": "Shortcuts",
+      "purpose": "Copies selected objects to the clipboard using a specified base point.",
+      "steps": "Select objects, press Ctrl+Shift+C, specify the base point and complete the copy.",
+      "whenNotToUse": "Use this instead of ordinary clipboard copy when a known insertion reference is needed."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+SHIFT+V",
+      "alias": "Ctrl+Shift+V",
+      "title": "Paste as a block",
+      "category": "Shortcuts",
+      "purpose": "Pastes clipboard content as a block reference where supported.",
+      "steps": "Copy objects, press Ctrl+Shift+V and place the resulting block.",
+      "whenNotToUse": "The pasted result is a block; edit its definition or explode only when appropriate."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+1",
+      "alias": "Ctrl+1",
+      "title": "Show or hide the Properties palette",
+      "category": "Shortcuts",
+      "purpose": "Toggles the Properties palette used to inspect selected objects and drawing properties.",
+      "steps": "Press Ctrl+1, select an object and review available properties.",
+      "whenNotToUse": "The palette contents depend on the selected object and current workspace."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+2",
+      "alias": "Ctrl+2",
+      "title": "Open DesignCenter",
+      "category": "Shortcuts",
+      "purpose": "Shows DesignCenter for browsing and reusing content from drawings and libraries.",
+      "steps": "Press Ctrl+2, browse a source drawing and locate reusable blocks, layers or styles.",
+      "whenNotToUse": "External source paths and library availability depend on the computer."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+3",
+      "alias": "Ctrl+3",
+      "title": "Open Tool Palettes",
+      "category": "Shortcuts",
+      "purpose": "Shows the Tool Palettes window for reusable tools and content.",
+      "steps": "Press Ctrl+3 and choose a palette or tool as required.",
+      "whenNotToUse": "Available palettes and custom tools vary by profile and installation."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+8",
+      "alias": "Ctrl+8",
+      "title": "Open QuickCalc",
+      "category": "Shortcuts",
+      "purpose": "Shows the QuickCalc calculator for evaluating expressions and values.",
+      "steps": "Press Ctrl+8 and enter a calculation in QuickCalc.",
+      "whenNotToUse": "A calculator result does not automatically change drawing geometry."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CTRL+9",
+      "alias": "Ctrl+9",
+      "title": "Show or hide the command line",
+      "category": "Shortcuts",
+      "purpose": "Toggles the command line window where commands and prompts are displayed.",
+      "steps": "Press Ctrl+9 to display the command line if it is hidden.",
+      "whenNotToUse": "Command-line visibility and docking can vary by workspace."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F1",
+      "alias": "F1",
+      "title": "Open AutoCAD Help",
+      "category": "Shortcuts",
+      "purpose": "Opens product help or contextual help when available.",
+      "steps": "Press F1 when you need help for the current command or product area.",
+      "whenNotToUse": "Online help content may require an internet connection; this offline app contains only its own bundled lessons."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F2",
+      "alias": "F2",
+      "title": "Show command history text window",
+      "category": "Shortcuts",
+      "purpose": "Toggles the expanded text window showing command history and prompts.",
+      "steps": "Press F2 to review previous command-line messages.",
+      "whenNotToUse": "The text window is a history view, not a drawing editor."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F3",
+      "alias": "F3",
+      "title": "Toggle Object Snap",
+      "category": "Shortcuts",
+      "purpose": "Turns running object snaps on or off.",
+      "steps": "Press F3, then use endpoint, midpoint, centre or other enabled snap modes when selecting points.",
+      "whenNotToUse": "F3 toggles the running snap state; configure individual snap modes separately."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F4",
+      "alias": "F4",
+      "title": "Toggle 3D Object Snap",
+      "category": "Shortcuts",
+      "purpose": "Turns 3D Object Snap on or off in supported 3D workflows.",
+      "steps": "In a supported 3D environment, press F4 to toggle 3D Object Snap.",
+      "whenNotToUse": "It is relevant to 3D snapping and may not be useful in ordinary 2D drafting."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F5",
+      "alias": "F5",
+      "title": "Cycle isometric drawing planes",
+      "category": "Shortcuts",
+      "purpose": "Cycles the isometric drafting plane when isometric snap/drafting mode is active.",
+      "steps": "Enable the relevant isometric drafting mode, then press F5 to cycle the plane.",
+      "whenNotToUse": "F5 does not switch a standard orthographic drawing into a full 3D model."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F7",
+      "alias": "F7",
+      "title": "Toggle the drawing grid",
+      "category": "Shortcuts",
+      "purpose": "Shows or hides the drafting grid display.",
+      "steps": "Press F7 to toggle the grid while working in the drawing area.",
+      "whenNotToUse": "The grid is a visual aid and is not printed as drawing geometry."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F8",
+      "alias": "F8",
+      "title": "Toggle Ortho mode",
+      "category": "Shortcuts",
+      "purpose": "Constrains cursor movement to horizontal and vertical directions relative to the current coordinate system.",
+      "steps": "Press F8 to toggle Ortho, then draw or modify using orthogonal cursor movement.",
+      "whenNotToUse": "Ortho is not the same as Polar Tracking; choose the constraint that suits the task."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F9",
+      "alias": "F9",
+      "title": "Toggle Snap mode",
+      "category": "Shortcuts",
+      "purpose": "Constrains cursor movement to the configured snap interval.",
+      "steps": "Press F9 to toggle Snap mode and configure the snap spacing in drafting settings.",
+      "whenNotToUse": "Snap spacing can make cursor movement feel restricted if configured too coarsely."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F10",
+      "alias": "F10",
+      "title": "Toggle Polar Tracking",
+      "category": "Shortcuts",
+      "purpose": "Enables or disables cursor tracking along configured polar angles.",
+      "steps": "Press F10 and use the displayed polar tracking guides while specifying points.",
+      "whenNotToUse": "Polar angle increments are configurable; verify the active settings."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F11",
+      "alias": "F11",
+      "title": "Toggle Object Snap Tracking",
+      "category": "Shortcuts",
+      "purpose": "Enables or disables tracking paths from object snap points.",
+      "steps": "Press F11, hover over a snap point to acquire it, then use the tracking alignment when specifying another point.",
+      "whenNotToUse": "Tracking depends on running object snaps and suitable cursor movement."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "F12",
+      "alias": "F12",
+      "title": "Toggle Dynamic Input",
+      "category": "Shortcuts",
+      "purpose": "Shows or hides dynamic input fields near the cursor in supported workflows.",
+      "steps": "Press F12 and observe coordinate or distance prompts near the cursor while drawing.",
+      "whenNotToUse": "Dynamic Input does not replace the command line; both can be used together."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ESC",
+      "alias": "Esc",
+      "title": "Cancel the current command or selection step",
+      "category": "Shortcuts",
+      "purpose": "Cancels the active command or current prompt when supported.",
+      "steps": "Press Esc once or more until the command is cancelled and the prompt returns to an idle state.",
+      "whenNotToUse": "Esc does not undo geometry already created; use Undo for completed actions."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Windows desktop keyboard shortcut reference. Key behaviour can vary with workspace, customization, active command, keyboard layout and product platform; verify in the installed release.",
+      "sourceTitle": "Autodesk AutoCAD Help — keyboard shortcuts and function keys",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ENTER_SPACE",
+      "alias": "Enter / Space",
+      "title": "Confirm a prompt or repeat the previous command",
+      "category": "Shortcuts",
+      "purpose": "Enter or Space commonly confirms a prompt; at an idle command prompt, it can repeat the previous command.",
+      "steps": "Use Enter or Space to accept a selection or prompt, or repeat the last command when idle.",
+      "whenNotToUse": "The meaning depends on the current command prompt; read the command line before pressing."
     }
   ]
 }
