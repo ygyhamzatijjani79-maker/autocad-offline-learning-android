@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "contentMode": "bundled-offline",
+  "products": [
+    "AutoCAD"
+  ],
+  "platforms": [
+    "Windows desktop"
+  ],
+  "versions": [
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+  ],
+  "note": "Shared command fundamentals are presented across the selected releases. Release-specific feature entries must be checked against the installed product, platform and update. This catalogue is educational, not an executable CAD command engine.",
+  "lessons": [
+    {
+      "name": "LINE",
+      "alias": "L",
+      "category": "Draw",
+      "purpose": "Creates straight line segments.",
+      "steps": "Specify start and end points; continue for connected segments.",
+      "whenNotToUse": "Use PLINE when the connected outline should remain one object.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "CIRCLE",
+      "alias": "C",
+      "category": "Draw",
+      "purpose": "Creates a circle using centre/radius, diameter or another supported definition.",
+      "steps": "Specify centre and radius or choose another prompt option.",
+      "whenNotToUse": "Check units before entering a precise radius.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "RECTANG",
+      "alias": "REC",
+      "category": "Draw",
+      "purpose": "Creates a closed rectangular polyline from opposite corners.",
+      "steps": "Specify first corner and opposite corner or dimensions.",
+      "whenNotToUse": "Use coordinate input for accuracy.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "PLINE",
+      "alias": "PL",
+      "category": "Draw",
+      "purpose": "Creates one connected object made of line and/or arc segments.",
+      "steps": "Specify vertices; use options such as Arc or Width when appropriate.",
+      "whenNotToUse": "Use LINE when separate independent segments are required.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MOVE",
+      "alias": "M",
+      "category": "Modify",
+      "purpose": "Moves selected objects by a displacement or base/destination points.",
+      "steps": "Select objects, choose base point and destination.",
+      "whenNotToUse": "Use COPY when the original must remain.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "COPY",
+      "alias": "CO",
+      "category": "Modify",
+      "purpose": "Creates duplicates of selected objects.",
+      "steps": "Select objects, choose base point and one or more destinations.",
+      "whenNotToUse": "Check copy mode and finish the command when done.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "OFFSET",
+      "alias": "O",
+      "category": "Modify",
+      "purpose": "Creates parallel curves or concentric circles at a specified distance.",
+      "steps": "Enter distance, select source object and choose side.",
+      "whenNotToUse": "Requires suitable geometry and a meaningful distance.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "TRIM",
+      "alias": "TR",
+      "category": "Modify",
+      "purpose": "Shortens objects to cutting boundaries.",
+      "steps": "Choose boundaries when prompted, then select portions to remove.",
+      "whenNotToUse": "Check that boundaries intersect or define a valid trim limit.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "EXTEND",
+      "alias": "EX",
+      "category": "Modify",
+      "purpose": "Extends objects until they meet boundary edges.",
+      "steps": "Choose boundaries when prompted, then select object ends.",
+      "whenNotToUse": "Conceptually opposite to TRIM.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "FILLET",
+      "alias": "F",
+      "category": "Modify",
+      "purpose": "Joins two objects with an arc of a specified radius.",
+      "steps": "Set radius if needed, then select two objects.",
+      "whenNotToUse": "Check radius and trim settings.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "ERASE",
+      "alias": "E",
+      "category": "Modify",
+      "purpose": "Deletes selected drawing objects.",
+      "steps": "Start command, select objects and confirm.",
+      "whenNotToUse": "Use UNDO promptly if the wrong objects are erased.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "ROTATE",
+      "alias": "RO",
+      "category": "Modify",
+      "purpose": "Rotates selected objects around a base point.",
+      "steps": "Select objects, set base point and angle.",
+      "whenNotToUse": "Check angle units and direction.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "SCALE",
+      "alias": "SC",
+      "category": "Modify",
+      "purpose": "Enlarges or reduces objects by a scale factor.",
+      "steps": "Select objects, choose base point and enter factor.",
+      "whenNotToUse": "ZOOM changes the view; SCALE changes geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MIRROR",
+      "alias": "MI",
+      "category": "Modify",
+      "purpose": "Reflects objects across a mirror line.",
+      "steps": "Select objects, specify two mirror-line points and decide whether to erase source.",
+      "whenNotToUse": "Check whether original objects should remain.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "ARRAY",
+      "alias": "AR",
+      "category": "Modify",
+      "purpose": "Creates rectangular, polar or path-based repeated arrangements.",
+      "steps": "Choose array type, source objects and spacing/count settings.",
+      "whenNotToUse": "Review associative behaviour and preview before confirming.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "HATCH",
+      "alias": "H",
+      "category": "Annotation",
+      "purpose": "Fills enclosed areas with pattern, solid or gradient.",
+      "steps": "Choose pattern, scale and boundary/pick point; confirm.",
+      "whenNotToUse": "Open boundaries and unsuitable scale cause common problems.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "OSNAP",
+      "alias": "OSNAP",
+      "category": "Settings",
+      "purpose": "Snaps cursor to exact geometric points such as endpoints and centres.",
+      "steps": "Toggle with F3 and configure snap modes in drafting settings.",
+      "whenNotToUse": "Too many active modes can make selection confusing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "ORTHO",
+      "alias": "F8",
+      "category": "Settings",
+      "purpose": "Constrains cursor movement to horizontal and vertical directions.",
+      "steps": "Toggle with F8 while drawing or modifying.",
+      "whenNotToUse": "Not a substitute for coordinate precision.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "UNITS",
+      "alias": "UN",
+      "category": "Settings",
+      "purpose": "Sets linear/angular display formats and insertion scale.",
+      "steps": "Choose formats, precision and insertion scale in Drawing Units.",
+      "whenNotToUse": "Changing displayed units does not automatically resize geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "BLOCK",
+      "alias": "B",
+      "category": "Blocks",
+      "purpose": "Defines selected objects as a named reusable block.",
+      "steps": "Set name and base point, select objects and confirm.",
+      "whenNotToUse": "Use clear names and a useful insertion base point.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "INSERT",
+      "alias": "I",
+      "category": "Blocks",
+      "purpose": "Places a block or external drawing into the current drawing.",
+      "steps": "Choose source, insertion point, scale and rotation.",
+      "whenNotToUse": "Check insertion units if size is unexpected.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "EXPLODE",
+      "alias": "X",
+      "category": "Modify",
+      "purpose": "Separates supported compound objects into component objects.",
+      "steps": "Select supported objects and confirm.",
+      "whenNotToUse": "Can remove useful block or polyline behaviour.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MATCHPROP",
+      "alias": "MA",
+      "category": "Modify",
+      "purpose": "Copies selected properties from a source object to destination objects.",
+      "steps": "Choose source then destination objects.",
+      "whenNotToUse": "Review property transfer settings.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MTEXT",
+      "alias": "T",
+      "category": "Annotation",
+      "purpose": "Creates paragraph-style multiline text.",
+      "steps": "Specify text boundary, enter and format text, then close editor.",
+      "whenNotToUse": "Use appropriate text style and annotation settings.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "PLOT",
+      "alias": "PLOT",
+      "category": "Output",
+      "purpose": "Prints or publishes drawing sheets with page, scale and plot style settings.",
+      "steps": "Choose device, paper, plot area, scale and preview before plotting.",
+      "whenNotToUse": "Always inspect preview and lineweights.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "XREF",
+      "alias": "XR",
+      "category": "Files",
+      "purpose": "Attaches and manages external drawing references.",
+      "steps": "Attach a DWG, set path and insertion options, then verify reference.",
+      "whenNotToUse": "Keep source paths organized to avoid broken links.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MARKUP IMPORT / ASSIST",
+      "alias": "—",
+      "category": "2024 feature",
+      "purpose": "AutoCAD 2024 markup workflows import feedback and assist with interpreting markups.",
+      "steps": "Import supported markup, inspect suggestions and verify manually.",
+      "whenNotToUse": "Release-specific; verify supported inputs and product/update level.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MLEADERLAYER",
+      "alias": "—",
+      "category": "2025.1 system variable",
+      "purpose": "Specifies a default layer for new multileaders in documented AutoCAD 2025.1 releases.",
+      "steps": "Set the system variable and verify a newly created multileader.",
+      "whenNotToUse": "Not a keyboard shortcut; confirm installed update.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "BCONVERT",
+      "alias": "—",
+      "category": "2025.1 command",
+      "purpose": "Supports conversion of repeated geometry to blocks; defaults and behaviour changed in 2025.1 documentation.",
+      "steps": "Review repeated geometry, inspect candidates and validate converted blocks.",
+      "whenNotToUse": "Verify the installed release and system-variable defaults.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "SMART BLOCKS SEARCH / CONVERT",
+      "alias": "—",
+      "category": "2026 feature",
+      "purpose": "AutoCAD 2026 documents Smart Blocks workflows for searching and converting repeated geometry.",
+      "steps": "Open the supported workflow, inspect candidate groups and confirm intended conversions.",
+      "whenNotToUse": "May depend on entitlement, update level and connected capabilities.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "CONNECTED SUPPORT FILES",
+      "alias": "—",
+      "category": "2026 feature",
+      "purpose": "Introduces connected support-file workflows for managed support content.",
+      "steps": "Review configured support locations and connection state.",
+      "whenNotToUse": "Bundled offline lessons do not make connected services available offline.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "GEOMETRY CLEANUP",
+      "alias": "—",
+      "category": "2027 feature",
+      "purpose": "AutoCAD 2027 release information includes Geometry Cleanup capabilities.",
+      "steps": "Inspect supported geometry issues and review proposed changes before applying.",
+      "whenNotToUse": "Validate results; do not blindly clean production drawings.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "CONNECTED REFERENCES",
+      "alias": "—",
+      "category": "2027 feature",
+      "purpose": "Can suggest updated paths for references on Forma Data Management after files are moved or renamed.",
+      "steps": "Review suggested path in External References and confirm the correct source.",
+      "whenNotToUse": "Requires connected service; not an offline CAD operation.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "sourceTitle": "Autodesk AutoCAD Help and release documentation",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    }
+  ]
+}
