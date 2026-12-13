@@ -412,6 +412,7 @@ private fun InfoPanel(title: String, body: String) {
 
 @Composable
 private fun WorkspaceScreen() {
+    var demoTool by remember { mutableStateOf("LINE") }
     Column(Modifier.fillMaxSize().padding(16.dp)) {
         Text("VISUAL WORKSPACE", color = White, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold)
         Text("Interface demonstration • view only", color = Green, fontSize = 11.sp)
@@ -419,15 +420,30 @@ private fun WorkspaceScreen() {
         Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(topStart = 10.dp, topEnd = 10.dp)).padding(9.dp), horizontalArrangement = Arrangement.SpaceBetween) {
             listOf("Home", "Insert", "Annotate", "View").forEach { Text(it, color = White, fontSize = 10.sp) }
         }
-        Row(Modifier.fillMaxWidth().background(Panel,).padding(9.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            listOf("Line", "Circle", "Move", "Trim", "Offset").forEach { Text(it, color = Muted, fontSize = 9.sp) }
+        Row(Modifier.fillMaxWidth().background(Panel).horizontalScroll(rememberScrollState()).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+            listOf("LINE", "CIRCLE", "RECTANG", "MOVE", "TRIM", "OFFSET", "LAYER").forEach { tool ->
+                FilterChip(
+                    selected = demoTool == tool,
+                    onClick = { demoTool = tool },
+                    label = { Text(tool, fontSize = 9.sp) },
+                    colors = FilterChipDefaults.filterChipColors(selectedContainerColor = Red, selectedLabelColor = White)
+                )
+            }
         }
         CadPreview(Modifier.weight(1f).fillMaxWidth())
         Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(bottomStart = 10.dp, bottomEnd = 10.dp)).padding(11.dp)) {
-            Text("Command: LINE", color = Green, fontSize = 11.sp)
+            Text("Command: $demoTool  |  Demo prompt: ${when (demoTool) {
+                "LINE" -> "Specify first point:"
+                "CIRCLE" -> "Specify circle centre:"
+                "RECTANG" -> "Specify first corner:"
+                "MOVE" -> "Select objects:"
+                "TRIM" -> "Select cutting edges:"
+                "OFFSET" -> "Specify offset distance:"
+                else -> "Layer Properties Manager"
+            }}", color = Green, fontSize = 10.sp)
         }
         Spacer(Modifier.height(12.dp))
-        InfoPanel("SIMULATION ONLY", "This screen illustrates common AutoCAD interface regions and drawing geometry. It is not a CAD editor: you cannot create, select, or modify real drawing files here.")
+        InfoPanel("ACTIVE DEMONSTRATION: $demoTool", "Choose a tool above to preview a typical command prompt. The drawing canvas is illustrative and does not execute commands. This is a view-only training simulation, not a CAD editor.")
     }
 }
 
