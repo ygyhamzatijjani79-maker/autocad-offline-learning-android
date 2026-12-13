@@ -42,7 +42,12 @@ data class Lesson(
     val category: String,
     val purpose: String,
     val steps: List<String>,
-    val note: String
+    val note: String,
+    val versions: List<String> = listOf("2024", "2025", "2026", "2027"),
+    val where: String = "Command line; commonly also available from the ribbon or menus.",
+    val avoid: String = "Do not use it when a different command is designed for the required geometry or workflow.",
+    val limitation: String = "Exact prompts and interface placement can vary by release, workspace, platform and product edition.",
+    val troubleshooting: String = "Check the command prompt, active workspace, selection and current drawing settings."
 )
 
 private val lessons = listOf(
@@ -97,7 +102,30 @@ private val lessons = listOf(
     Lesson("DIM", "DIM", "Create dimensions", "Annotation",
         "Creates dimension annotations based on selected geometry or points.",
         listOf("Start DIM.", "Select the geometry or specify the required points.", "Position the dimension line.", "Review the dimension style and displayed precision."),
-        "Dimension appearance and precision depend on the active dimension style and drawing settings.")
+        "Dimension appearance and precision depend on the active dimension style and drawing settings."),
+    Lesson("ERASE", "E", "Remove drawing objects", "Modify", "Deletes selected objects from the drawing.", listOf("Type E and press Enter.", "Select the objects to remove.", "Press Enter to confirm the selection."), "Use UNDO immediately if you erase the wrong objects."),
+    Lesson("ROTATE", "RO", "Rotate selected objects", "Modify", "Turns selected objects around a chosen base point by an angle.", listOf("Type RO and press Enter.", "Select objects and press Enter.", "Specify a base point.", "Enter an angle or specify a rotation point."), "Check angle units and direction before entering a precise value."),
+    Lesson("SCALE", "SC", "Resize objects proportionally", "Modify", "Enlarges or reduces selected objects by a scale factor.", listOf("Type SC and press Enter.", "Select objects and press Enter.", "Choose a base point.", "Enter a scale factor; 2 doubles and 0.5 halves the size."), "SCALE changes geometry size; it is not a substitute for changing the view with ZOOM."),
+    Lesson("MIRROR", "MI", "Create a mirrored copy", "Modify", "Creates a reflected copy across a defined mirror line.", listOf("Type MI and press Enter.", "Select objects and press Enter.", "Specify the first and second points of the mirror line.", "Choose whether to erase the source objects."), "Check the erase-source option so the original is retained when required."),
+    Lesson("ARRAY", "AR", "Create repeated object patterns", "Modify", "Creates rectangular, polar or path-based repeated arrangements.", listOf("Type ARRAY and press Enter.", "Choose the required array type.", "Select source objects.", "Set rows, columns, spacing, centre or path options.", "Review the preview and confirm."), "Associative arrays can be edited later; understand whether the workflow needs an associative result."),
+    Lesson("HATCH", "H", "Fill a bounded area with a pattern", "Annotation", "Fills an enclosed area or selected boundary objects with a hatch pattern, solid fill or gradient.", listOf("Type H and press Enter.", "Choose a pattern and scale.", "Pick an internal point or select boundary objects.", "Adjust angle, origin and island detection as needed.", "Confirm the hatch."), "Open boundaries and inappropriate scale values commonly cause hatch problems."),
+    Lesson("OSNAP", "OSNAP", "Use precise object snap points", "Settings", "Temporarily or persistently snaps the cursor to exact geometric points such as endpoints, midpoints and centres.", listOf("Toggle Object Snap with F3.", "Open drafting settings to choose snap modes.", "Hover near the required geometry.", "Select the displayed snap marker."), "Too many active snap modes can make point selection confusing."),
+    Lesson("ORTHO", "F8", "Constrain cursor movement", "Settings", "Restricts cursor movement to horizontal and vertical directions relative to the current drawing coordinate system.", listOf("Toggle Ortho with F8.", "Start a drawing or modification command.", "Move the cursor horizontally or vertically.", "Enter a distance or pick the point."), "Ortho is a constraint aid, not a replacement for coordinate precision."),
+    Lesson("UNITS", "UN", "Set drawing measurement formats", "Settings", "Controls linear and angular display formats and insertion scale settings.", listOf("Type UNITS and press Enter.", "Choose linear type and precision.", "Choose angular type and precision.", "Set insertion scale to match the drawing workflow.", "Confirm the dialog."), "Changing displayed units does not automatically resize existing geometry."),
+    Lesson("BLOCK", "B", "Combine objects into a reusable block", "Blocks", "Defines a named block from selected objects and a base point.", listOf("Type B and press Enter.", "Enter a block name.", "Choose a base point.", "Select objects and confirm.", "Choose whether to retain, convert or delete source geometry."), "Choose a useful base point and clear name for future insertion."),
+    Lesson("INSERT", "I", "Insert a block or drawing", "Blocks", "Places a block definition or external drawing into the current drawing.", listOf("Type INSERT and press Enter.", "Choose a block or drawing source.", "Specify insertion point.", "Set scale and rotation if prompted.", "Place the block."), "Check units and insertion scale when blocks appear unexpectedly large or small."),
+    Lesson("EXPLODE", "X", "Separate compound objects", "Modify", "Breaks supported compound objects into their component objects.", listOf("Type X and press Enter.", "Select supported objects.", "Press Enter to complete."), "Exploding can remove useful block or polyline behaviour; keep a source copy when needed."),
+    Lesson("MATCHPROP", "MA", "Copy object properties", "Modify", "Applies selected properties from a source object to destination objects.", listOf("Type MA and press Enter.", "Select the source object.", "Select destination objects.", "Press Enter to finish."), "Review property settings when only some properties should be transferred."),
+    Lesson("MTEXT", "T", "Create multiline text", "Annotation", "Creates paragraph-style text with formatting in a defined text boundary.", listOf("Type MTEXT and press Enter.", "Specify opposite corners for the text boundary.", "Enter and format the text.", "Close the text editor to finish."), "Use a suitable text style and annotative settings for the drawing scale."),
+    Lesson("PLOT", "PLOT", "Print or publish a drawing sheet", "Output", "Opens plotting controls for selecting a printer, paper size, plot area, scale and plot style.", listOf("Type PLOT and press Enter.", "Choose a page setup or printer.", "Select paper size and plot area.", "Set plot scale and orientation.", "Preview, then plot or save to PDF."), "Always preview lineweights, margins and scale before producing a final sheet."),
+    Lesson("XREF", "XR", "Attach and manage external references", "Files", "Manages external drawing references linked into the current drawing.", listOf("Type XREF and press Enter.", "Choose Attach DWG.", "Browse to the reference drawing.", "Set path, insertion point, scale and rotation.", "Review the reference in the palette."), "Keep reference paths organized; moving source files can break links."),
+    Lesson("2024 FEATURE: MARKUP ASSIST", "—", "Understand Markup Import and Assist", "Version updates", "AutoCAD 2024 introduced markup-related workflows to bring feedback into a drawing and assist with interpreting markups.", listOf("Open the Markup Import workflow in a supported AutoCAD 2024 environment.", "Import a supported markup image or PDF.", "Review detected markups and suggested changes.", "Verify every suggested change manually before applying it."), "Feature availability and supported input formats depend on product, update and platform.", listOf("2024")),
+    Lesson("2025.1 FEATURE: MLEADERLAYER", "—", "Set a default layer for new multileaders", "Version updates", "The MLEADERLAYER system variable specifies the default layer for new multileaders in supported AutoCAD 2025.1 documentation.", listOf("Open the command line.", "Enter MLEADERLAYER.", "Set the documented layer value for the intended workflow.", "Create a multileader and verify its layer."), "Confirm the installed update and product edition; this is a system variable, not a keyboard shortcut.", listOf("2025")),
+    Lesson("2025.1 FEATURE: BCONVERT", "—", "Convert repeated geometry to blocks", "Version updates", "BCONVERT supports conversion workflows for repeated geometry; its 2025.1 behaviour and related settings are release-specific.", listOf("Review the drawing for repeated geometry.", "Start BCONVERT in a supported release.", "Review candidate groups and conversion options.", "Inspect resulting blocks and verify geometry."), "Check the 2025.1 documentation for changed defaults and existing-block inclusion behaviour.", listOf("2025")),
+    Lesson("2026 FEATURE: SMART BLOCKS", "—", "Search and convert repeated geometry", "Version updates", "AutoCAD 2026 documentation describes Smart Blocks search/convert and detect/convert workflows.", listOf("Open the Smart Blocks tools in a supported AutoCAD 2026 release.", "Choose search/convert or detect/convert as appropriate.", "Review detected geometry groups.", "Confirm only the intended groups are converted."), "This feature may depend on product entitlement, update level and connected capabilities.", listOf("2026")),
+    Lesson("2026 FEATURE: CONNECTED SUPPORT FILES", "—", "Understand connected support files", "Version updates", "AutoCAD 2026 introduced connected support-file workflows for managed support content.", listOf("Review the support-file locations configured for the installation.", "Identify whether the drawing environment uses connected or local support files.", "Check access and synchronization status.", "Do not assume connected content is available without its required connection."), "The lesson is stored offline; the connected service itself is not made offline by this app.", listOf("2026")),
+    Lesson("2027 FEATURE: GEOMETRY CLEANUP", "—", "Review geometry cleanup tools", "Version updates", "AutoCAD 2027 release information includes Geometry Cleanup capabilities.", listOf("Open the Geometry Cleanup workflow in a supported AutoCAD 2027 installation.", "Review the geometry conditions the tool can address.", "Inspect proposed changes before applying them.", "Validate the resulting geometry and dimensions."), "Do not apply cleanup blindly to production drawings; verify the results.", listOf("2027")),
+    Lesson("2027 FEATURE: CONNECTED REFERENCES", "—", "Relink moved or renamed references", "Version updates", "AutoCAD 2027 connected-reference workflows can suggest paths when referenced drawings on Forma Data Management are moved or renamed.", listOf("Open the External References palette.", "Review the suggested path for a missing reference.", "Confirm that the suggested file is the correct source.", "Accept the path and verify the reference updates."), "This is a connected service workflow; it cannot be performed offline simply because this guide is offline.", listOf("2027"))
 )
 
 class MainActivity : ComponentActivity() {
@@ -113,8 +141,10 @@ fun AutoCadLearningApp() {
     var category by remember { mutableStateOf("All") }
     var selected by remember { mutableStateOf<Lesson?>(null) }
     var tab by remember { mutableStateOf("Home") }
+    var selectedVersion by remember { mutableStateOf("2027") }
     val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation")
     val filtered = lessons.filter {
+        (selectedVersion == "All" || selectedVersion in it.versions) &&
         (category == "All" || it.category == category) &&
         (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category).any { s -> s.contains(query, true) })
     }
@@ -126,13 +156,14 @@ fun AutoCadLearningApp() {
         Surface(Modifier.fillMaxSize(), color = Bg) {
             Column(Modifier.fillMaxSize()) {
                 Header()
+                VersionSelector(selectedVersion) { selectedVersion = it }
                 when {
-                    selected != null -> LessonDetail(selected!!) { selected = null }
+                    selected != null -> LessonDetail(selected!!, selectedVersion) { selected = null }
                     tab == "Workspace" -> WorkspaceScreen()
-                    tab == "Library" -> LibraryScreen(query, { query = it }, category, { category = it }, filtered) { selected = it }
-                    tab == "Settings" -> SettingsScreen()
+                    tab == "Library" -> LibraryScreen(query, { query = it }, category, { category = it }, selectedVersion, filtered) { selected = it }
+                    tab == "Settings" -> SettingsScreen(selectedVersion)
                     else -> HomeScreen(
-                        query, { query = it }, category, { category = it }, filtered,
+                        query, { query = it }, category, { category = it }, selectedVersion, filtered,
                         onSelect = { selected = it },
                         onOpenLibrary = { tab = "Library" },
                         onOpenWorkspace = { tab = "Workspace" }
@@ -141,6 +172,29 @@ fun AutoCadLearningApp() {
                 Spacer(Modifier.weight(1f))
                 BottomBar(tab) { tab = it; selected = null }
             }
+        }
+    }
+}
+
+
+@Composable
+private fun VersionSelector(selected: String, onSelect: (String) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().background(Bg).horizontalScroll(rememberScrollState()).padding(horizontal = 14.dp, vertical = 9.dp),
+        horizontalArrangement = Arrangement.spacedBy(7.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text("VERSION", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+        listOf("All", "2024", "2025", "2026", "2027").forEach { version ->
+            FilterChip(
+                selected = selected == version,
+                onClick = { onSelect(version) },
+                label = { Text(if (version == "All") "All" else version) },
+                colors = FilterChipDefaults.filterChipColors(
+                    selectedContainerColor = Red,
+                    selectedLabelColor = White
+                )
+            )
         }
     }
 }
@@ -170,7 +224,7 @@ private fun Header() {
 @Composable
 private fun HomeScreen(
     query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
-    filtered: List<Lesson>, onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
+    selectedVersion: String, filtered: List<Lesson>, onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
 ) {
     LazyColumn(
         Modifier.fillMaxWidth().weight(1f),
@@ -179,6 +233,7 @@ private fun HomeScreen(
     ) {
         item {
             Text("MASTER AUTOCAD", color = White, fontSize = 25.sp, fontWeight = FontWeight.ExtraBold)
+            Text(if (selectedVersion == "All") "Showing shared and release-specific lessons" else "Learning path: AutoCAD $selectedVersion", color = Red, fontSize = 11.sp, fontWeight = FontWeight.Bold)
             Text("Learn every tool, command and workflow — step by step.", color = Muted, fontSize = 13.sp)
         }
         item { SearchBox(query, onQuery) }
@@ -291,11 +346,11 @@ private fun LessonRow(lesson: Lesson, onClick: () -> Unit) {
 @Composable
 private fun LibraryScreen(
     query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
-    filtered: List<Lesson>, onSelect: (Lesson) -> Unit
+    selectedVersion: String, filtered: List<Lesson>, onSelect: (Lesson) -> Unit
 ) {
     Column(Modifier.fillMaxSize().padding(horizontal = 18.dp)) {
         Text("COMMAND LIBRARY", color = White, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 18.dp))
-        Text("Browse the offline starter catalogue.", color = Muted, fontSize = 12.sp)
+        Text("Browse lessons for AutoCAD $selectedVersion.", color = Muted, fontSize = 12.sp)
         Spacer(Modifier.height(13.dp))
         SearchBox(query, onQuery)
         Spacer(Modifier.height(10.dp))
@@ -312,7 +367,7 @@ private fun LibraryScreen(
 }
 
 @Composable
-private fun LessonDetail(lesson: Lesson, onBack: () -> Unit) {
+private fun LessonDetail(lesson: Lesson, selectedVersion: String, onBack: () -> Unit) {
     LazyColumn(
         Modifier.fillMaxSize().padding(horizontal = 18.dp),
         contentPadding = PaddingValues(vertical = 20.dp),
@@ -337,8 +392,12 @@ private fun LessonDetail(lesson: Lesson, onBack: () -> Unit) {
                 }
             }
         }
+        item { InfoPanel("WHERE TO FIND IT", lesson.where) }
+        item { InfoPanel("WHEN NOT TO USE IT", lesson.avoid) }
+        item { InfoPanel("LIMITATIONS", lesson.limitation) }
         item { InfoPanel("IMPORTANT NOTE", lesson.note) }
-        item { InfoPanel("VERSION NOTE", "This is a general command introduction. Exact prompts, options, and interface locations can differ by AutoCAD release and specialized product.") }
+        item { InfoPanel("TROUBLESHOOTING", lesson.troubleshooting) }
+        item { InfoPanel("VERSION COMPATIBILITY", "This lesson is tagged for: ${lesson.versions.joinToString(", ")}. Current filter: $selectedVersion. Confirm the exact product, platform and update level before relying on release-specific behaviour.") }
     }
 }
 
@@ -401,11 +460,11 @@ private fun CadPreview(modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun SettingsScreen() {
+private fun SettingsScreen(selectedVersion: String) {
     Column(Modifier.fillMaxSize().padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text("APP SETTINGS", color = White, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
         InfoPanel("OFFLINE MODE", "All lessons in this app are designed to be stored on your device. No internet connection is required to read the bundled learning content.")
-        InfoPanel("AUTOCAD VERSION", "The catalogue is being structured to label version-specific differences. The first content milestone uses broadly applicable AutoCAD command concepts.")
+        InfoPanel("AUTOCAD VERSION", "Selected learning path: $selectedVersion. Choose a release from the selector above. Release-specific feature lessons are separated from shared command fundamentals.")
         InfoPanel("LEARNING CONTENT", "Text lessons and vector illustrations only. No video lessons and no live CAD editing.")
         InfoPanel("APP VERSION", "Early development build 0.1.0")
     }
