@@ -785,6 +785,606 @@
       "sourceTitle": "Autodesk AutoCAD Help and release documentation",
       "sourceUrl": "https://help.autodesk.com/",
       "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "ARC",
+      "alias": "A",
+      "category": "Draw",
+      "purpose": "Creates an arc using supported point, centre, radius or angle definitions.",
+      "steps": "Start ARC, follow the displayed point prompts and choose the appropriate construction method.",
+      "whenNotToUse": "Use CIRCLE when a complete circle is required.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "ELLIPSE",
+      "alias": "EL",
+      "category": "Draw",
+      "purpose": "Creates an elliptical curve from axis and other defining inputs.",
+      "steps": "Start ELLIPSE, choose an axis method and specify the required points or values.",
+      "whenNotToUse": "Use CIRCLE for a true circle.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "SPLINE",
+      "alias": "SPL",
+      "category": "Draw",
+      "purpose": "Creates a smooth curve controlled by fit points or control vertices.",
+      "steps": "Start SPLINE, place fit points or choose control-vertex options, then finish the command.",
+      "whenNotToUse": "Use PLINE when straight connected segments are required.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "POINT",
+      "alias": "PO",
+      "category": "Draw",
+      "purpose": "Places a point object at a specified location.",
+      "steps": "Start POINT and specify a coordinate or pick a location; adjust point display with PTYPE when needed.",
+      "whenNotToUse": "A point marker is not the same as a drawn circle.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "DIVIDE",
+      "alias": "DIV",
+      "category": "Draw",
+      "purpose": "Places point objects or blocks at equal intervals along an object.",
+      "steps": "Start DIVIDE, select the object and enter the number of segments.",
+      "whenNotToUse": "It does not physically split the source object.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MEASURE",
+      "alias": "ME",
+      "category": "Draw",
+      "purpose": "Places point objects or blocks at a specified interval along an object.",
+      "steps": "Start MEASURE, select the object and enter the segment length.",
+      "whenNotToUse": "It places markers or blocks; it does not cut the source object.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "BREAK",
+      "alias": "BR",
+      "category": "Modify",
+      "purpose": "Removes a portion of an object between two specified points.",
+      "steps": "Start BREAK, select the object and define the break points using the command prompts.",
+      "whenNotToUse": "Use TRIM when cutting back to intersecting boundary edges.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "JOIN",
+      "alias": "J",
+      "category": "Modify",
+      "purpose": "Combines compatible objects into a single object or polyline where supported.",
+      "steps": "Start JOIN, select compatible objects and confirm.",
+      "whenNotToUse": "Objects must meet the command's compatibility requirements.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "STRETCH",
+      "alias": "S",
+      "category": "Modify",
+      "purpose": "Moves vertices or portions of objects while preserving connected geometry where applicable.",
+      "steps": "Start STRETCH, use a crossing selection to include the vertices to move, then specify displacement.",
+      "whenNotToUse": "A window selection may select whole objects instead of stretching only part.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "CHAMFER",
+      "alias": "CHA",
+      "category": "Modify",
+      "purpose": "Bevels the corner between two objects using distances or an angle.",
+      "steps": "Start CHAMFER, set distance or angle options, then select the two objects.",
+      "whenNotToUse": "Use FILLET when a rounded corner is required.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "LENGTHEN",
+      "alias": "LEN",
+      "category": "Modify",
+      "purpose": "Changes the length or included angle of selected objects.",
+      "steps": "Start LENGTHEN, choose a method such as delta, percent, total or dynamic, then select the object.",
+      "whenNotToUse": "Use STRETCH when moving selected vertices or portions is the intended operation.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "PEDIT",
+      "alias": "PE",
+      "category": "Modify",
+      "purpose": "Edits polylines and can join compatible segments into polylines.",
+      "steps": "Start PEDIT, select a polyline and choose the required edit option.",
+      "whenNotToUse": "Converting or joining objects can change their object type.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "PROPERTIES",
+      "alias": "PR",
+      "category": "Settings",
+      "purpose": "Opens the Properties palette to inspect and edit selected object properties.",
+      "steps": "Start PROPERTIES or use Ctrl+1, select an object and edit supported fields.",
+      "whenNotToUse": "Some properties are controlled by object type, layer or external reference.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "PURGE",
+      "alias": "PU",
+      "category": "Files",
+      "purpose": "Removes unused named items such as definitions and styles from a drawing.",
+      "steps": "Start PURGE, review the available unused items and confirm only what is safe to remove.",
+      "whenNotToUse": "Do not purge definitions that are needed for planned future work.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "AUDIT",
+      "alias": "AUDIT",
+      "category": "Files",
+      "purpose": "Checks a drawing database for errors and offers to fix detected problems.",
+      "steps": "Save a backup, start AUDIT and choose whether to fix detected errors.",
+      "whenNotToUse": "AUDIT is not a substitute for a verified backup or drawing review.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "WBLOCK",
+      "alias": "W",
+      "category": "Files",
+      "purpose": "Writes selected objects or a block definition to a separate drawing file.",
+      "steps": "Start WBLOCK, choose source content, base point and destination file.",
+      "whenNotToUse": "Check units and base point before reusing the exported drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "REGEN",
+      "alias": "RE",
+      "category": "View",
+      "purpose": "Regenerates the drawing and recomputes screen coordinates and view resolution.",
+      "steps": "Start REGEN to regenerate the current viewport; use REGENALL when all viewports need regeneration.",
+      "whenNotToUse": "It does not repair invalid geometry or change object dimensions.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "PAN",
+      "alias": "P",
+      "category": "View",
+      "purpose": "Shifts the visible drawing view without moving drawing objects.",
+      "steps": "Start PAN or use the middle mouse button where supported, then drag the view.",
+      "whenNotToUse": "PAN changes the view, not object coordinates.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "LTSCALE",
+      "alias": "LTS",
+      "category": "Settings",
+      "purpose": "Sets the global linetype scale factor for displayed linetype patterns.",
+      "steps": "Enter LTSCALE and set a suitable value, then regenerate the drawing to review the result.",
+      "whenNotToUse": "A suitable value depends on drawing scale and plotting workflow.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "LINETYPE",
+      "alias": "LT",
+      "category": "Settings",
+      "purpose": "Loads and manages linetype definitions used by drawing objects and layers.",
+      "steps": "Open LINETYPE, load the required definition and assign it through object or layer properties.",
+      "whenNotToUse": "A linetype may appear continuous if scale or display settings are unsuitable.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "DIMSTYLE",
+      "alias": "D",
+      "category": "Annotation",
+      "purpose": "Creates and manages dimension styles controlling dimension appearance and formatting.",
+      "steps": "Start DIMSTYLE, create or modify a style and review text, arrows, units and fit settings.",
+      "whenNotToUse": "Dimension style settings affect appearance; verify plotted output and precision.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "MLEADER",
+      "alias": "MLEADER",
+      "category": "Annotation",
+      "purpose": "Creates multileader annotations with leader lines and text or block content.",
+      "steps": "Start MLEADER, specify arrowhead and leader points, then enter or configure content.",
+      "whenNotToUse": "Use a suitable multileader style and layer for consistent drawings.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "AREA",
+      "alias": "AA",
+      "category": "Inquiry",
+      "purpose": "Calculates area and perimeter for supported closed boundaries or selected objects.",
+      "steps": "Start AREA and choose object selection or specify points around a boundary.",
+      "whenNotToUse": "Open or self-intersecting boundaries may not produce the intended result.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "DIST",
+      "alias": "DI",
+      "category": "Inquiry",
+      "purpose": "Measures distance and angle between two points.",
+      "steps": "Start DIST and specify the first and second points using snaps or coordinates.",
+      "whenNotToUse": "Use object snaps for accurate measurement.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "name": "UCS",
+      "alias": "UCS",
+      "category": "Settings",
+      "purpose": "Controls the user coordinate system used for coordinate entry and drawing orientation.",
+      "steps": "Start UCS and choose an origin, axis or named UCS option as required.",
+      "whenNotToUse": "The UCS changes coordinate orientation; it does not move existing geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13"
     }
   ]
 }
