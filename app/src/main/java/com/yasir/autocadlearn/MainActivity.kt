@@ -453,15 +453,53 @@ private fun InfoPanel(title: String, body: String) {
 @Composable
 private fun WorkspaceScreen() {
     var demoTool by remember { mutableStateOf("LINE") }
-    Column(Modifier.fillMaxSize().padding(16.dp)) {
-        Text("VISUAL WORKSPACE", color = White, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold)
-        Text("Interface demonstration • view only", color = Green, fontSize = 11.sp)
-        Spacer(Modifier.height(12.dp))
-        Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(topStart = 10.dp, topEnd = 10.dp)).padding(9.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-            listOf("Home", "Insert", "Annotate", "View").forEach { Text(it, color = White, fontSize = 10.sp) }
+    var activeRibbon by remember { mutableStateOf("Home") }
+    var gridOn by remember { mutableStateOf(true) }
+    var snapOn by remember { mutableStateOf(false) }
+    var orthoOn by remember { mutableStateOf(false) }
+    var osnapOn by remember { mutableStateOf(true) }
+    var propertiesOpen by remember { mutableStateOf(false) }
+    val ribbonTools = when (activeRibbon) {
+        "Insert" -> listOf("BLOCK", "INSERT", "XREF", "PDFIMPORT")
+        "Annotate" -> listOf("DIM", "MTEXT", "HATCH", "MLEADER")
+        "View" -> listOf("ZOOM", "PAN", "3DORBIT", "REGEN")
+        else -> listOf("LINE", "CIRCLE", "RECTANG", "MOVE", "TRIM", "OFFSET", "LAYER")
+    }
+    val prompt = when (demoTool) {
+        "LINE" -> "Specify first point:"
+        "CIRCLE" -> "Specify circle centre:"
+        "RECTANG" -> "Specify first corner:"
+        "MOVE" -> "Select objects:"
+        "TRIM" -> "Select cutting edges:"
+        "OFFSET" -> "Specify offset distance:"
+        "DIM" -> "Specify first extension line origin:"
+        "MTEXT" -> "Specify first corner:"
+        "HATCH" -> "Pick internal point or select boundary:"
+        "INSERT", "BLOCK" -> "Select block definition:"
+        "3DORBIT" -> "Press Esc or Enter to exit:"
+        "ZOOM" -> "Specify corner or enter option:"
+        "PAN" -> "Specify displacement:"
+        "LAYER" -> "Layer Properties Manager"
+        else -> "Follow the command prompt:"
+    }
+    Column(Modifier.fillMaxSize().padding(12.dp)) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text("VISUAL WORKSPACE", color = White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
+                Text("AutoCAD-style interface • view-only simulation", color = Green, fontSize = 10.sp)
+            }
+            TextButton(onClick = { propertiesOpen = !propertiesOpen }) {
+                Text(if (propertiesOpen) "HIDE PROPERTIES" else "PROPERTIES", color = Red, fontSize = 9.sp)
+            }
         }
-        Row(Modifier.fillMaxWidth().background(Panel).horizontalScroll(rememberScrollState()).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-            listOf("LINE", "CIRCLE", "RECTANG", "MOVE", "TRIM", "OFFSET", "LAYER").forEach { tool ->
+        Spacer(Modifier.height(8.dp))
+        Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(topStart = 10.dp, topEnd = 10.dp)).padding(horizontal = 7.dp, vertical = 9.dp), horizontalArrangement = Arrangement.spacedBy(18.dp)) {
+            listOf("Home", "Insert", "Annotate", "View").forEach { tab ->
+                Text(tab.uppercase(), color = if (activeRibbon == tab) Red else Muted, fontSize = 10.sp, fontWeight = FontWeight.Bold, modifier = Modifier.clickable { activeRibbon = tab })
+            }
+        }
+        Row(Modifier.fillMaxWidth().background(Panel).horizontalScroll(rememberScrollState()).padding(7.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            ribbonTools.forEach { tool ->
                 FilterChip(
                     selected = demoTool == tool,
                     onClick = { demoTool = tool },
@@ -470,20 +508,42 @@ private fun WorkspaceScreen() {
                 )
             }
         }
-        CadPreview(Modifier.weight(1f).fillMaxWidth())
-        Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(bottomStart = 10.dp, bottomEnd = 10.dp)).padding(11.dp)) {
-            Text("Command: $demoTool  |  Demo prompt: ${when (demoTool) {
-                "LINE" -> "Specify first point:"
-                "CIRCLE" -> "Specify circle centre:"
-                "RECTANG" -> "Specify first corner:"
-                "MOVE" -> "Select objects:"
-                "TRIM" -> "Select cutting edges:"
-                "OFFSET" -> "Specify offset distance:"
-                else -> "Layer Properties Manager"
-            }}", color = Green, fontSize = 10.sp)
+        Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            CadPreview(Modifier.weight(1f).fillMaxHeight())
+            if (propertiesOpen) {
+                Column(Modifier.width(112.dp).fillMaxHeight().background(Panel, RoundedCornerShape(8.dp)).padding(8.dp)) {
+                    Text("PROPERTIES", color = Red, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.height(8.dp))
+                    Text("General", color = White, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+                    listOf("Colour", "Layer", "Linetype", "Lineweight", "Transparency").forEach {
+                        Text(it, color = Muted, fontSize = 9.sp, modifier = Modifier.padding(top = 8.dp))
+                        Text("ByLayer", color = White, fontSize = 9.sp)
+                    }
+                }
+            }
         }
-        Spacer(Modifier.height(12.dp))
-        InfoPanel("ACTIVE DEMONSTRATION: $demoTool", "Choose a tool above to preview a typical command prompt. The drawing canvas is illustrative and does not execute commands. This is a view-only training simulation, not a CAD editor.")
+        Row(Modifier.fillMaxWidth().background(Panel2).padding(horizontal = 5.dp, vertical = 4.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+            listOf("GRID" to gridOn, "SNAP" to snapOn, "ORTHO" to orthoOn, "OSNAP" to osnapOn).forEach { (label, enabled) ->
+                Text(label, color = if (enabled) Green else Muted, fontSize = 8.sp, fontWeight = FontWeight.Bold, modifier = Modifier.clickable {
+                    when (label) {
+                        "GRID" -> gridOn = !gridOn
+                        "SNAP" -> snapOn = !snapOn
+                        "ORTHO" -> orthoOn = !orthoOn
+                        "OSNAP" -> osnapOn = !osnapOn
+                    }
+                }.padding(horizontal = 4.dp, vertical = 5.dp))
+            }
+            Text("MODEL", color = White, fontSize = 8.sp)
+        }
+        Row(Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(bottomStart = 10.dp, bottomEnd = 10.dp)).padding(10.dp)) {
+            Text("Command: " + demoTool + "  |  " + prompt, color = Green, fontSize = 10.sp)
+        }
+        if (propertiesOpen) {
+            Spacer(Modifier.height(7.dp))
+            Text("Properties palette preview: values are illustrative and cannot modify drawing objects.", color = Muted, fontSize = 9.sp)
+        }
+        Spacer(Modifier.height(7.dp))
+        Text("Choose a ribbon tab and tool to preview the interface. Canvas, ribbon and command line are demonstrations only; no CAD commands are executed and no drawing file is created.", color = Muted, fontSize = 10.sp)
     }
 }
 
