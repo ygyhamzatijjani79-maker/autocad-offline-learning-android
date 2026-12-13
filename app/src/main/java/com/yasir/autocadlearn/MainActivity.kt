@@ -227,7 +227,7 @@ private fun HomeScreen(
     selectedVersion: String, filtered: List<Lesson>, onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
 ) {
     LazyColumn(
-        Modifier.fillMaxWidth().weight(1f),
+        Modifier.fillMaxWidth(),
         contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 20.dp, bottom = 18.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
