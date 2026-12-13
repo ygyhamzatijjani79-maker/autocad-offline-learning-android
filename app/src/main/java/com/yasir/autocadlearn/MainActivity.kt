@@ -152,7 +152,7 @@ private fun loadBundledLessons(context: Context): List<Lesson> {
                 steps = stepsText.split(Regex("(?<=[.;])\\s+|\\s*;\\s*")).filter { it.isNotBlank() },
                 note = "Source: ${item.optString("sourceTitle", "Autodesk documentation")} · Verified: ${item.optString("verifiedOn", "date not recorded")}.",
                 versions = versions,
-                where = "Product: ${products.joinToString()} · Platform: ${platforms.joinToString()}. ${item.optString("availability", "")}",
+                where = (if (item.optString("category").equals("Shortcuts", true)) "Keyboard: ${item.optString("alias", "see key reference")}. " else if (item.optString("category").equals("Settings", true)) "Command line: enter ${name} to inspect or change this setting. " else "Command line: enter ${name} and press Enter. Ribbon and menu locations vary by workspace and release. ") + "Product: ${products.joinToString()} · Platform: ${platforms.joinToString()}. ${item.optString("availability", "")}",
                 avoid = item.optString("whenNotToUse", "Check the command's intended purpose before using it."),
                 limitation = "Availability and behaviour may vary by product, platform, edition and update. See: ${item.optString("sourceUrl", "https://help.autodesk.com/")}",
                 troubleshooting = "If the command is unavailable, verify the product edition, installed update, workspace and command prompt."
