@@ -278,7 +278,7 @@ private fun HomeScreen(
         item { SearchBox(query, onQuery) }
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
-                StatCard("COMMANDS", "12+", "Starter lessons", Modifier.weight(1f))
+                StatCard("LESSONS", filtered.size.toString(), "In selected version", Modifier.weight(1f))
                 StatCard("CONNECTION", "NONE", "Works offline", Modifier.weight(1f))
             }
         }
