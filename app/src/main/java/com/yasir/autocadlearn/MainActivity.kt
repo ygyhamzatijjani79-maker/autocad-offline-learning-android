@@ -1,6 +1,9 @@
 package com.yasir.autocadlearn
 
 import android.os.Bundle
+import android.content.Context
+import org.json.JSONArray
+import org.json.JSONObject
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.Canvas
@@ -128,15 +131,51 @@ private val lessons = listOf(
     Lesson("2027 FEATURE: CONNECTED REFERENCES", "—", "Relink moved or renamed references", "Version updates", "AutoCAD 2027 connected-reference workflows can suggest paths when referenced drawings on Forma Data Management are moved or renamed.", listOf("Open the External References palette.", "Review the suggested path for a missing reference.", "Confirm that the suggested file is the correct source.", "Accept the path and verify the reference updates."), "This is a connected service workflow; it cannot be performed offline simply because this guide is offline.", listOf("2027"))
 )
 
+
+private fun loadBundledLessons(context: Context): List<Lesson> {
+    return try {
+        val json = context.assets.open("catalogue/lessons.json").bufferedReader().use { it.readText() }
+        val entries = JSONObject(json).getJSONArray("lessons")
+        (0 until entries.length()).map { index ->
+            val item = entries.getJSONObject(index)
+            val name = item.optString("name", "LESSON")
+            val versions = item.optJSONArray("versions")?.toStringList() ?: listOf("2024", "2025", "2026", "2027")
+            val platforms = item.optJSONArray("platforms")?.toStringList() ?: listOf("Windows desktop")
+            val products = item.optJSONArray("products")?.toStringList() ?: listOf("AutoCAD")
+            val stepsText = item.optString("steps", "Review the command prompt and follow the on-screen instructions.")
+            Lesson(
+                command = name,
+                alias = item.optString("alias", "—"),
+                title = name.replace('_', ' ').lowercase().replaceFirstChar { it.uppercase() },
+                category = item.optString("category", "General").replaceFirstChar { it.uppercase() },
+                purpose = item.optString("purpose", "Lesson description not yet available."),
+                steps = stepsText.split(Regex("(?<=[.;])\\s+|\\s*;\\s*")).filter { it.isNotBlank() },
+                note = "Source: ${item.optString("sourceTitle", "Autodesk documentation")} · Verified: ${item.optString("verifiedOn", "date not recorded")}.",
+                versions = versions,
+                where = "Product: ${products.joinToString()} · Platform: ${platforms.joinToString()}. ${item.optString("availability", "")}",
+                avoid = item.optString("whenNotToUse", "Check the command's intended purpose before using it."),
+                limitation = "Availability and behaviour may vary by product, platform, edition and update. See: ${item.optString("sourceUrl", "https://help.autodesk.com/")}",
+                troubleshooting = "If the command is unavailable, verify the product edition, installed update, workspace and command prompt."
+            )
+        }
+    } catch (_: Exception) {
+        lessons
+    }
+}
+
+private fun JSONArray.toStringList(): List<String> =
+    (0 until length()).mapNotNull { index -> optString(index).takeIf { it.isNotBlank() } }
+
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { AutoCadLearningApp() }
+        setContent { AutoCadLearningApp(loadBundledLessons(this@MainActivity)) }
     }
 }
 
 @Composable
-fun AutoCadLearningApp() {
+fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     var query by remember { mutableStateOf("") }
     var category by remember { mutableStateOf("All") }
     var selected by remember { mutableStateOf<Lesson?>(null) }
