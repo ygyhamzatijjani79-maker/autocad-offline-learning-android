@@ -181,7 +181,7 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     var selected by remember { mutableStateOf<Lesson?>(null) }
     var tab by remember { mutableStateOf("Home") }
     var selectedVersion by remember { mutableStateOf("2027") }
-    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Version updates")
+    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Version updates")
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
         (category == "All" || it.category == category) &&
