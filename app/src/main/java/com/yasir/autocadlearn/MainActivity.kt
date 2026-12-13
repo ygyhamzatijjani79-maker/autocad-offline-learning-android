@@ -181,7 +181,7 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     var selected by remember { mutableStateOf<Lesson?>(null) }
     var tab by remember { mutableStateOf("Home") }
     var selectedVersion by remember { mutableStateOf("2027") }
-    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Version updates")
+    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Version updates")
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
         (category == "All" || it.category == category) &&
@@ -394,7 +394,7 @@ private fun LibraryScreen(
         SearchBox(query, onQuery)
         Spacer(Modifier.height(10.dp))
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-            listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Version updates").forEach { item ->
+            listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Version updates").forEach { item ->
                 FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
             }
         }
@@ -416,9 +416,10 @@ private fun LessonDetail(lesson: Lesson, selectedVersion: String, onBack: () -> 
             Text("‹  BACK TO LIBRARY", color = Red, fontWeight = FontWeight.Bold, fontSize = 11.sp, modifier = Modifier.clickable { onBack() })
             Spacer(Modifier.height(12.dp))
             Text(lesson.command, color = White, fontSize = 29.sp, fontWeight = FontWeight.ExtraBold)
-            Text("Alias: ${lesson.alias}     •     ${lesson.category}", color = Red, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Text("Alias shown: ${lesson.alias}     •     ${lesson.category}", color = Red, fontSize = 12.sp, fontWeight = FontWeight.Bold)
         }
         item { InfoPanel("WHAT IT DOES", lesson.purpose) }
+        item { InfoPanel("ALIASES & SHORTCUTS", "The alias shown here is a learning reference, not a guarantee that every installation uses the same shortcut. Command aliases can be changed in the PGP file or by user profile; ribbon locations and keyboard shortcuts can also differ by platform, workspace and release. Type the full command name if an alias does not work.") }
         item {
             Text("HOW TO USE IT", color = White, fontWeight = FontWeight.Bold, fontSize = 14.sp)
             lesson.steps.forEachIndexed { index, step ->
