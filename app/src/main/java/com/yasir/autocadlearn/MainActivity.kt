@@ -1,0 +1,427 @@
+package com.yasir.autocadlearn
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+private val Bg = Color(0xFF101214)
+private val Panel = Color(0xFF1A1E22)
+private val Panel2 = Color(0xFF23282E)
+private val Red = Color(0xFFE34B42)
+private val White = Color(0xFFF2F3F4)
+private val Muted = Color(0xFF9AA3AA)
+private val Green = Color(0xFF65C99A)
+
+data class Lesson(
+    val command: String,
+    val alias: String,
+    val title: String,
+    val category: String,
+    val purpose: String,
+    val steps: List<String>,
+    val note: String
+)
+
+private val lessons = listOf(
+    Lesson("LINE", "L", "Draw straight line segments", "Draw",
+        "Creates connected straight-line segments between points.",
+        listOf("Start LINE by typing L or LINE, then press Enter.", "Specify the first point in the drawing area.", "Specify the next point. Continue to add segments.", "Press Enter to finish the command."),
+        "Use LINE for separate straight segments. For a continuous connected outline, compare it with PLINE."),
+    Lesson("CIRCLE", "C", "Create a circle", "Draw",
+        "Creates a circle using a centre and radius, diameter, or other supported definition.",
+        listOf("Start CIRCLE by typing C and pressing Enter.", "Specify the circle centre.", "Enter a radius or choose another command-line option.", "Press Enter to complete the circle."),
+        "Check the current drawing units before entering a precise radius."),
+    Lesson("RECTANG", "REC", "Draw a rectangle", "Draw",
+        "Creates a closed rectangular polyline from two opposite corners.",
+        listOf("Type REC and press Enter.", "Specify the first corner.", "Specify the opposite corner or enter dimensions using the command options.", "Press Enter to finish."),
+        "For accurate dimensions, use coordinate input rather than estimating with the cursor."),
+    Lesson("PLINE", "PL", "Create a connected polyline", "Draw",
+        "Creates one connected object made from line and/or arc segments.",
+        listOf("Type PL and press Enter.", "Specify the starting point.", "Add successive vertices.", "Use command options such as Arc or Width when appropriate.", "Press Enter to finish."),
+        "A polyline behaves as one object; use PEDIT when you need to edit its vertices or properties."),
+    Lesson("MOVE", "M", "Move objects", "Modify",
+        "Moves selected objects by a specified displacement or from a base point to a destination.",
+        listOf("Type M and press Enter.", "Select the objects and press Enter.", "Specify a base point.", "Specify the second point or enter a displacement."),
+        "MOVE changes location; it does not create a duplicate. Use COPY when the original must remain."),
+    Lesson("COPY", "CO", "Copy objects", "Modify",
+        "Creates duplicates of selected objects at a specified destination.",
+        listOf("Type CO and press Enter.", "Select objects and press Enter.", "Specify a base point.", "Specify one or more destination points.", "Press Enter to finish."),
+        "Multiple copies may be placed before ending the command."),
+    Lesson("OFFSET", "O", "Create parallel or concentric geometry", "Modify",
+        "Creates parallel curves or concentric circles at a specified distance.",
+        listOf("Type O and press Enter.", "Enter the offset distance.", "Select the object.", "Click the side where the new object should appear.", "Continue or press Enter to finish."),
+        "OFFSET requires a meaningful distance and a suitable source object."),
+    Lesson("TRIM", "TR", "Trim geometry to boundaries", "Modify",
+        "Shortens objects so they end precisely at cutting edges.",
+        listOf("Type TR and press Enter.", "Select cutting edges if prompted, then press Enter.", "Select the portions to remove.", "Press Enter to finish."),
+        "A cutting edge must intersect or otherwise define a valid trimming boundary."),
+    Lesson("EXTEND", "EX", "Extend objects to boundaries", "Modify",
+        "Lengthens selected objects until they meet a boundary edge.",
+        listOf("Type EX and press Enter.", "Choose boundary edges if prompted and press Enter.", "Select the object ends to extend.", "Press Enter to finish."),
+        "EXTEND is conceptually opposite to TRIM."),
+    Lesson("FILLET", "F", "Round a corner", "Modify",
+        "Connects two objects with an arc of a specified radius.",
+        listOf("Type F and press Enter.", "Choose the Radius option and enter a value if needed.", "Select the first object.", "Select the second object."),
+        "A radius of zero can create a sharp corner; check trimming settings and object geometry."),
+    Lesson("LAYER", "LA", "Manage drawing layers", "Layers",
+        "Opens layer management so objects can be organized by name, colour, linetype, and state.",
+        listOf("Type LA and press Enter.", "Create a descriptive layer name.", "Set its colour and linetype.", "Make the layer current before drawing related objects.", "Use visibility, freeze, and lock controls as needed."),
+        "A layer is an organizational property, not a physical drawing boundary. Avoid putting an entire drawing on one layer."),
+    Lesson("ZOOM", "Z", "Change the drawing view", "View",
+        "Changes magnification and the visible area without changing object geometry.",
+        listOf("Type Z and press Enter.", "Choose an option such as Extents or Window.", "Follow the command-line prompt.", "Use the mouse wheel for quick zooming when available."),
+        "Zoom changes the view only. It does not scale the actual drawing objects."),
+    Lesson("DIM", "DIM", "Create dimensions", "Annotation",
+        "Creates dimension annotations based on selected geometry or points.",
+        listOf("Start DIM.", "Select the geometry or specify the required points.", "Position the dimension line.", "Review the dimension style and displayed precision."),
+        "Dimension appearance and precision depend on the active dimension style and drawing settings.")
+)
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent { AutoCadLearningApp() }
+    }
+}
+
+@Composable
+fun AutoCadLearningApp() {
+    var query by remember { mutableStateOf("") }
+    var category by remember { mutableStateOf("All") }
+    var selected by remember { mutableStateOf<Lesson?>(null) }
+    var tab by remember { mutableStateOf("Home") }
+    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation")
+    val filtered = lessons.filter {
+        (category == "All" || it.category == category) &&
+        (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category).any { s -> s.contains(query, true) })
+    }
+
+    MaterialTheme(colorScheme = darkColorScheme(
+        background = Bg, surface = Panel, primary = Red, onBackground = White,
+        onSurface = White, secondary = Green
+    )) {
+        Surface(Modifier.fillMaxSize(), color = Bg) {
+            Column(Modifier.fillMaxSize()) {
+                Header()
+                when {
+                    selected != null -> LessonDetail(selected!!) { selected = null }
+                    tab == "Workspace" -> WorkspaceScreen()
+                    tab == "Library" -> LibraryScreen(query, { query = it }, category, { category = it }, filtered) { selected = it }
+                    tab == "Settings" -> SettingsScreen()
+                    else -> HomeScreen(
+                        query, { query = it }, category, { category = it }, filtered,
+                        onSelect = { selected = it },
+                        onOpenLibrary = { tab = "Library" },
+                        onOpenWorkspace = { tab = "Workspace" }
+                    )
+                }
+                Spacer(Modifier.weight(1f))
+                BottomBar(tab) { tab = it; selected = null }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Header() {
+    Row(
+        Modifier.fillMaxWidth().background(Panel).padding(horizontal = 18.dp, vertical = 16.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(Modifier.size(38.dp).background(Red, RoundedCornerShape(10.dp)), contentAlignment = Alignment.Center) {
+            Text("A", color = White, fontWeight = FontWeight.Black, fontSize = 25.sp)
+        }
+        Spacer(Modifier.width(11.dp))
+        Column(Modifier.weight(1f)) {
+            Text("AUTOCAD", color = White, fontWeight = FontWeight.Black, letterSpacing = 1.5.sp, fontSize = 17.sp)
+            Text("COMPLETE LEARNING GUIDE", color = Muted, fontSize = 9.sp, letterSpacing = 1.1.sp)
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(7.dp).background(Green, RoundedCornerShape(50)))
+            Spacer(Modifier.width(5.dp))
+            Text("OFFLINE", color = Green, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+        }
+    }
+}
+
+@Composable
+private fun HomeScreen(
+    query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
+    filtered: List<Lesson>, onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
+) {
+    LazyColumn(
+        Modifier.fillMaxWidth().weight(1f),
+        contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 20.dp, bottom = 18.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        item {
+            Text("MASTER AUTOCAD", color = White, fontSize = 25.sp, fontWeight = FontWeight.ExtraBold)
+            Text("Learn every tool, command and workflow — step by step.", color = Muted, fontSize = 13.sp)
+        }
+        item { SearchBox(query, onQuery) }
+        item {
+            Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+                StatCard("COMMANDS", "12+", "Starter lessons", Modifier.weight(1f))
+                StatCard("CONNECTION", "NONE", "Works offline", Modifier.weight(1f))
+            }
+        }
+        item {
+            Text("LEARNING CATEGORIES", color = Muted, fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+            Spacer(Modifier.height(9.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+                    CategoryCard("⌁", "Commands", "Learn command workflows", Modifier.weight(1f)) { onOpenLibrary() }
+                    CategoryCard("▦", "Tools", "Explore drawing tools", Modifier.weight(1f)) { onOpenLibrary() }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+                    CategoryCard("⌨", "Shortcuts", "Aliases and key controls", Modifier.weight(1f)) { onOpenLibrary() }
+                    CategoryCard("⚙", "Settings", "Configure your workspace", Modifier.weight(1f)) { onOpenLibrary() }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+                    CategoryCard("2D", "2D Drafting", "Precision drawing basics", Modifier.weight(1f)) { onOpenLibrary() }
+                    CategoryCard("3D", "3D Modelling", "Understand 3D concepts", Modifier.weight(1f)) { onOpenWorkspace() }
+                }
+            }
+        }
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("START LEARNING", color = White, fontWeight = FontWeight.Bold, fontSize = 14.sp, modifier = Modifier.weight(1f))
+                Text("VIEW ALL  →", color = Red, fontSize = 11.sp, fontWeight = FontWeight.Bold, modifier = Modifier.clickable { onOpenLibrary() })
+            }
+        }
+        items(filtered.take(4)) { lesson -> LessonRow(lesson) { onSelect(lesson) } }
+        item {
+            Card(colors = CardDefaults.cardColors(containerColor = Panel2), shape = RoundedCornerShape(15.dp)) {
+                Column(Modifier.padding(16.dp)) {
+                    Text("VISUAL WORKSPACE", color = Red, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+                    Text("See how AutoCAD tools work", color = White, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    Text("A guided, non-editable simulation of the AutoCAD interface.", color = Muted, fontSize = 12.sp)
+                    Spacer(Modifier.height(10.dp))
+                    Button(onClick = onOpenWorkspace, colors = ButtonDefaults.buttonColors(containerColor = Red)) {
+                        Text("OPEN DEMONSTRATION")
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SearchBox(value: String, onValue: (String) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(12.dp)).padding(horizontal = 14.dp, vertical = 13.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text("⌕", color = Muted, fontSize = 20.sp)
+        Spacer(Modifier.width(9.dp))
+        BasicTextField(
+            value = value, onValueChange = onValue, singleLine = true,
+            textStyle = androidx.compose.ui.text.TextStyle(color = White, fontSize = 14.sp),
+            modifier = Modifier.weight(1f),
+            decorationBox = { inner ->
+                if (value.isEmpty()) Text("Search commands, tools, shortcuts...", color = Muted, fontSize = 13.sp)
+                inner()
+            }
+        )
+    }
+}
+
+@Composable
+private fun StatCard(label: String, value: String, note: String, modifier: Modifier) {
+    Column(modifier.background(Panel, RoundedCornerShape(12.dp)).padding(13.dp)) {
+        Text(label, color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+        Text(value, color = White, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold)
+        Text(note, color = Muted, fontSize = 10.sp)
+    }
+}
+
+@Composable
+private fun CategoryCard(icon: String, title: String, subtitle: String, modifier: Modifier, onClick: () -> Unit) {
+    Column(
+        modifier.fillMaxWidth().background(Panel, RoundedCornerShape(12.dp)).clickable(onClick = onClick).padding(13.dp)
+    ) {
+        Text(icon, color = Red, fontSize = 21.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(5.dp))
+        Text(title, color = White, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+        Text(subtitle, color = Muted, fontSize = 10.sp)
+    }
+}
+
+@Composable
+private fun LessonRow(lesson: Lesson, onClick: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(12.dp)).clickable(onClick = onClick).padding(13.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(Modifier.size(42.dp).background(Panel2, RoundedCornerShape(9.dp)), contentAlignment = Alignment.Center) {
+            Text(lesson.alias, color = Red, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+        }
+        Spacer(Modifier.width(12.dp))
+        Column(Modifier.weight(1f)) {
+            Text(lesson.command, color = White, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+            Text(lesson.title, color = Muted, fontSize = 11.sp)
+        }
+        Text("›", color = Muted, fontSize = 24.sp)
+    }
+}
+
+@Composable
+private fun LibraryScreen(
+    query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
+    filtered: List<Lesson>, onSelect: (Lesson) -> Unit
+) {
+    Column(Modifier.fillMaxSize().padding(horizontal = 18.dp)) {
+        Text("COMMAND LIBRARY", color = White, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 18.dp))
+        Text("Browse the offline starter catalogue.", color = Muted, fontSize = 12.sp)
+        Spacer(Modifier.height(13.dp))
+        SearchBox(query, onQuery)
+        Spacer(Modifier.height(10.dp))
+        Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+            listOf("All", "Draw", "Modify", "Layers", "View", "Annotation").forEach { item ->
+                FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
+            }
+        }
+        Text("${filtered.size} lessons", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(vertical = 8.dp))
+        LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp), contentPadding = PaddingValues(bottom = 16.dp)) {
+            items(filtered) { LessonRow(it) { onSelect(it) } }
+        }
+    }
+}
+
+@Composable
+private fun LessonDetail(lesson: Lesson, onBack: () -> Unit) {
+    LazyColumn(
+        Modifier.fillMaxSize().padding(horizontal = 18.dp),
+        contentPadding = PaddingValues(vertical = 20.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        item {
+            Text("‹  BACK TO LIBRARY", color = Red, fontWeight = FontWeight.Bold, fontSize = 11.sp, modifier = Modifier.clickable { onBack() })
+            Spacer(Modifier.height(12.dp))
+            Text(lesson.command, color = White, fontSize = 29.sp, fontWeight = FontWeight.ExtraBold)
+            Text("Alias: ${lesson.alias}     •     ${lesson.category}", color = Red, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+        }
+        item { InfoPanel("WHAT IT DOES", lesson.purpose) }
+        item {
+            Text("HOW TO USE IT", color = White, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+            lesson.steps.forEachIndexed { index, step ->
+                Row(Modifier.padding(top = 10.dp), verticalAlignment = Alignment.Top) {
+                    Box(Modifier.size(25.dp).background(Red, RoundedCornerShape(50)), contentAlignment = Alignment.Center) {
+                        Text("${index + 1}", color = White, fontWeight = FontWeight.Bold, fontSize = 11.sp)
+                    }
+                    Spacer(Modifier.width(10.dp))
+                    Text(step, color = White, fontSize = 13.sp, modifier = Modifier.weight(1f))
+                }
+            }
+        }
+        item { InfoPanel("IMPORTANT NOTE", lesson.note) }
+        item { InfoPanel("VERSION NOTE", "This is a general command introduction. Exact prompts, options, and interface locations can differ by AutoCAD release and specialized product.") }
+    }
+}
+
+@Composable
+private fun InfoPanel(title: String, body: String) {
+    Column(Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(12.dp)).padding(15.dp)) {
+        Text(title, color = Red, fontSize = 10.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+        Spacer(Modifier.height(7.dp))
+        Text(body, color = White, fontSize = 13.sp, lineHeight = 19.sp)
+    }
+}
+
+@Composable
+private fun WorkspaceScreen() {
+    Column(Modifier.fillMaxSize().padding(16.dp)) {
+        Text("VISUAL WORKSPACE", color = White, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold)
+        Text("Interface demonstration • view only", color = Green, fontSize = 11.sp)
+        Spacer(Modifier.height(12.dp))
+        Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(topStart = 10.dp, topEnd = 10.dp)).padding(9.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+            listOf("Home", "Insert", "Annotate", "View").forEach { Text(it, color = White, fontSize = 10.sp) }
+        }
+        Row(Modifier.fillMaxWidth().background(Panel,).padding(9.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            listOf("Line", "Circle", "Move", "Trim", "Offset").forEach { Text(it, color = Muted, fontSize = 9.sp) }
+        }
+        CadPreview(Modifier.weight(1f).fillMaxWidth())
+        Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(bottomStart = 10.dp, bottomEnd = 10.dp)).padding(11.dp)) {
+            Text("Command: LINE", color = Green, fontSize = 11.sp)
+        }
+        Spacer(Modifier.height(12.dp))
+        InfoPanel("SIMULATION ONLY", "This screen illustrates common AutoCAD interface regions and drawing geometry. It is not a CAD editor: you cannot create, select, or modify real drawing files here.")
+    }
+}
+
+@Composable
+private fun CadPreview(modifier: Modifier = Modifier) {
+    Canvas(modifier.background(Color(0xFF171C20))) {
+        val step = 34.dp.toPx()
+        var x = 0f
+        while (x < size.width) {
+            drawLine(Color(0xFF293239), Offset(x, 0f), Offset(x, size.height), 1f)
+            x += step
+        }
+        var y = 0f
+        while (y < size.height) {
+            drawLine(Color(0xFF293239), Offset(0f, y), Offset(size.width, y), 1f)
+            y += step
+        }
+        val cx = size.width * .5f
+        val cy = size.height * .49f
+        val w = size.width * .48f
+        val h = size.height * .35f
+        drawRect(Color(0xFFE2E5E7), Offset(cx - w / 2, cy - h / 2), Size(w, h), style = Stroke(2.dp.toPx()))
+        drawLine(Color(0xFFE2E5E7), Offset(cx - w / 2, cy), Offset(cx + w / 2, cy), 1.5.dp.toPx())
+        drawLine(Color(0xFFE2E5E7), Offset(cx, cy - h / 2), Offset(cx, cy + h / 2), 1.5.dp.toPx())
+        drawCircle(Color(0xFFE34B42), 4.dp.toPx(), Offset(cx, cy))
+        drawCircle(Color(0xFF62B9E8), size.minDimension * .10f, Offset(cx, cy), style = Stroke(1.5.dp.toPx()))
+        drawLine(Red, Offset(22f, size.height - 28f), Offset(62f, size.height - 28f), 2.dp.toPx(), cap = StrokeCap.Round)
+        drawLine(Green, Offset(22f, size.height - 28f), Offset(22f, size.height - 68f), 2.dp.toPx(), cap = StrokeCap.Round)
+    }
+}
+
+@Composable
+private fun SettingsScreen() {
+    Column(Modifier.fillMaxSize().padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text("APP SETTINGS", color = White, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
+        InfoPanel("OFFLINE MODE", "All lessons in this app are designed to be stored on your device. No internet connection is required to read the bundled learning content.")
+        InfoPanel("AUTOCAD VERSION", "The catalogue is being structured to label version-specific differences. The first content milestone uses broadly applicable AutoCAD command concepts.")
+        InfoPanel("LEARNING CONTENT", "Text lessons and vector illustrations only. No video lessons and no live CAD editing.")
+        InfoPanel("APP VERSION", "Early development build 0.1.0")
+    }
+}
+
+@Composable
+private fun BottomBar(current: String, onSelect: (String) -> Unit) {
+    Row(Modifier.fillMaxWidth().background(Panel).navigationBarsPadding().padding(vertical = 9.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
+        listOf("Home", "Library", "Workspace", "Settings").forEach { item ->
+            Column(Modifier.clickable { onSelect(item) }.padding(horizontal = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(
+                    when (item) { "Home" -> "⌂"; "Library" -> "▤"; "Workspace" -> "▦"; else -> "⚙" },
+                    color = if (current == item) Red else Muted, fontSize = 18.sp
+                )
+                Text(item, color = if (current == item) White else Muted, fontSize = 9.sp)
+            }
+        }
+    }
+}
