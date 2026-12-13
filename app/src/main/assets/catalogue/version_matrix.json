@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "coverageSet": [
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+  ],
+  "products": [
+    "AutoCAD"
+  ],
+  "platforms": [
+    "Windows desktop"
+  ],
+  "policy": "Shared concepts with explicit per-release differences; platform and toolset differences must be labelled separately.",
+  "lessonMetadataRequired": [
+    "product",
+    "platform",
+    "versions",
+    "availability",
+    "changeNote",
+    "sourceTitle",
+    "sourceUrl",
+    "verifiedOn"
+  ],
+  "releaseHighlights": [
+    {
+      "version": "2024",
+      "topics": [
+        "Activity Insights",
+        "Smart Blocks placement and replacement",
+        "Markup Import and Markup Assist",
+        "Trace improvements"
+      ],
+      "source": "https://www.autodesk.com/customer-value/aec/autocad"
+    },
+    {
+      "version": "2025",
+      "topics": [
+        "Autodesk Docs drawing link sharing updates",
+        "Activity Insights updates",
+        "MLEADERLAYER system variable",
+        "BCONVERT behavior update"
+      ],
+      "source": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-WhatsNew/files/GUID-07450FCA-16CA-4D7A-8EA2-9CE842631D75.htm"
+    },
+    {
+      "version": "2026",
+      "topics": [
+        "Connected Support Files",
+        "What's Changed in Activity Insights",
+        "Smart Blocks Search and Convert",
+        "Smart Blocks Detect and Convert",
+        "Object layer system variables"
+      ],
+      "source": "https://help.autodesk.com/view/ACD/2026/ENU/index.html?contextId=WHATS_NEW_2026_ACD"
+    },
+    {
+      "version": "2027",
+      "topics": [
+        "Autodesk Assistant",
+        "Forma Data Management Checkout",
+        "Geometry Cleanup",
+        "Connected References",
+        "Connected Support Files"
+      ],
+      "source": "https://www.autodesk.com/products/autocad/product-details"
+    }
+  ]
+}
