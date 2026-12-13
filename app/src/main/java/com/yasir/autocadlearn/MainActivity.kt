@@ -147,7 +147,7 @@ private fun loadBundledLessons(context: Context): List<Lesson> {
                 command = name,
                 alias = item.optString("alias", "—"),
                 title = name.replace('_', ' ').lowercase().replaceFirstChar { it.uppercase() },
-                category = item.optString("category", "General").replaceFirstChar { it.uppercase() },
+                category = item.optString("category", "General").let { raw -> if (raw.firstOrNull()?.isDigit() == true || raw.contains("feature", true) || raw.contains("system variable", true)) "Version updates" else raw.replaceFirstChar { it.uppercase() } },
                 purpose = item.optString("purpose", "Lesson description not yet available."),
                 steps = stepsText.split(Regex("(?<=[.;])\\s+|\\s*;\\s*")).filter { it.isNotBlank() },
                 note = "Source: ${item.optString("sourceTitle", "Autodesk documentation")} · Verified: ${item.optString("verifiedOn", "date not recorded")}.",
@@ -185,7 +185,7 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
         (category == "All" || it.category == category) &&
-        (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category, it.note, it.where, it.avoid, it.troubleshooting).any { s -> s.contains(query, true) })
+        (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category, it.note, it.where, it.avoid, it.limitation, it.troubleshooting).plus(it.steps).any { s -> s.contains(query, true) })
     }
 
     MaterialTheme(colorScheme = darkColorScheme(
