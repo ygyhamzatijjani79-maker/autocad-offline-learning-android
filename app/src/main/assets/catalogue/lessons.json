@@ -3010,6 +3010,431 @@
       "purpose": "Enter or Space commonly confirms a prompt; at an idle command prompt, it can repeat the previous command.",
       "steps": "Use Enter or Space to accept a selection or prompt, or repeat the last command when idle.",
       "whenNotToUse": "The meaning depends on the current command prompt; read the command line before pressing."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "OSMODE",
+      "alias": "—",
+      "title": "Object Snap mode control",
+      "category": "Settings",
+      "purpose": "Stores the running Object Snap mode configuration used for precise point acquisition.",
+      "steps": "Enter OSMODE at the command line to inspect or set the running object snap mode configuration. Use the Drafting Settings dialog when you prefer visual controls.",
+      "whenNotToUse": "Do not overwrite a carefully configured snap combination without recording the existing value."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ORTHOMODE",
+      "alias": "—",
+      "title": "Ortho mode setting",
+      "category": "Settings",
+      "purpose": "Controls whether cursor movement is constrained to orthogonal directions.",
+      "steps": "Set ORTHOMODE to enable or disable Ortho, or use F8 as the interactive toggle.",
+      "whenNotToUse": "Use Polar Tracking instead when angled tracking increments are required."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "GRIDMODE",
+      "alias": "—",
+      "title": "Grid display setting",
+      "category": "Settings",
+      "purpose": "Controls visibility of the drafting grid in the drawing area.",
+      "steps": "Inspect GRIDMODE or toggle the grid with F7.",
+      "whenNotToUse": "The grid is a display aid and does not create printable geometry."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "SNAPMODE",
+      "alias": "—",
+      "title": "Snap spacing setting",
+      "category": "Settings",
+      "purpose": "Controls whether cursor movement is constrained to the configured snap interval.",
+      "steps": "Inspect SNAPMODE and configure the snap spacing in drafting settings; F9 toggles Snap mode.",
+      "whenNotToUse": "Do not confuse Snap mode with Object Snap; one constrains cursor increments, the other targets object points."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "DYNMODE",
+      "alias": "—",
+      "title": "Dynamic Input setting",
+      "category": "Settings",
+      "purpose": "Controls Dynamic Input behaviour near the cursor.",
+      "steps": "Inspect DYNMODE or toggle Dynamic Input with F12, then review drafting settings for its components.",
+      "whenNotToUse": "Dynamic Input is not a substitute for reading command-line prompts."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "PICKFIRST",
+      "alias": "—",
+      "title": "Preselection behaviour",
+      "category": "Settings",
+      "purpose": "Controls whether objects can be selected before starting certain commands.",
+      "steps": "Inspect PICKFIRST when a command does not accept a preselected object set.",
+      "whenNotToUse": "Changing selection behaviour may affect familiar command workflows."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "FILEDIA",
+      "alias": "—",
+      "title": "File dialog display",
+      "category": "Settings",
+      "purpose": "Controls whether file navigation dialogs are displayed for supported file operations.",
+      "steps": "Inspect FILEDIA if Open, Save or other file commands unexpectedly show command-line prompts instead of dialogs.",
+      "whenNotToUse": "Do not leave file dialogs disabled unintentionally; restore the intended setting after scripted workflows."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "INSUNITS",
+      "alias": "—",
+      "title": "Insertion units",
+      "category": "Settings",
+      "purpose": "Specifies the drawing units used for automatic scaling of inserted blocks, images and external references where supported.",
+      "steps": "Inspect INSUNITS and choose the intended unit system for the drawing workflow.",
+      "whenNotToUse": "Changing insertion units does not convert or resize all existing drawing geometry."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LUNITS",
+      "alias": "—",
+      "title": "Linear unit format",
+      "category": "Settings",
+      "purpose": "Controls the display format used for linear measurements.",
+      "steps": "Inspect LUNITS and choose the required format, such as decimal or architectural, according to the drawing standard.",
+      "whenNotToUse": "The display format is not the same as changing the physical size of objects."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LUPREC",
+      "alias": "—",
+      "title": "Linear precision",
+      "category": "Settings",
+      "purpose": "Controls the number of decimal places or precision displayed for linear values.",
+      "steps": "Inspect LUPREC and set a precision appropriate to the drawing and documentation standard.",
+      "whenNotToUse": "Displayed precision does not increase the geometric accuracy of existing objects."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "MIRRTEXT",
+      "alias": "—",
+      "title": "Text mirroring behaviour",
+      "category": "Settings",
+      "purpose": "Controls whether text objects are reversed when their associated geometry is mirrored.",
+      "steps": "Inspect MIRRTEXT before using MIRROR on geometry containing text.",
+      "whenNotToUse": "Check title blocks and annotations after mirroring; the intended reading direction depends on the drawing."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "PEDITACCEPT",
+      "alias": "—",
+      "title": "Polyline conversion prompt",
+      "category": "Settings",
+      "purpose": "Controls whether PEDIT automatically converts selected supported objects to polylines without the usual confirmation prompt.",
+      "steps": "Inspect PEDITACCEPT if PEDIT conversion prompts behave differently than expected.",
+      "whenNotToUse": "Automatic conversion can change object types; understand the effect before enabling it."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "SELECTIONPREVIEW",
+      "alias": "—",
+      "title": "Selection preview display",
+      "category": "Settings",
+      "purpose": "Controls highlighting or preview feedback when the cursor hovers over selectable objects.",
+      "steps": "Inspect SELECTIONPREVIEW and adjust selection preview settings if highlighting is distracting or absent.",
+      "whenNotToUse": "Preview feedback does not mean an object has been selected."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "PICKBOX",
+      "alias": "—",
+      "title": "Selection pickbox size",
+      "category": "Settings",
+      "purpose": "Controls the size of the pickbox cursor used for object selection.",
+      "steps": "Inspect PICKBOX and adjust its size if selecting small objects is difficult.",
+      "whenNotToUse": "A larger pickbox can make dense drawings harder to select precisely."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CURSORSIZE",
+      "alias": "—",
+      "title": "Crosshair cursor size",
+      "category": "Settings",
+      "purpose": "Controls the displayed size of the crosshair cursor in the drawing area.",
+      "steps": "Inspect CURSORSIZE and set a comfortable crosshair size for the screen.",
+      "whenNotToUse": "Cursor size is a display preference, not a drawing measurement."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ZOOMFACTOR",
+      "alias": "—",
+      "title": "Mouse wheel zoom increment",
+      "category": "Settings",
+      "purpose": "Controls the amount of zoom change associated with each mouse wheel step in supported workflows.",
+      "steps": "Inspect ZOOMFACTOR if mouse wheel zoom feels too sensitive or too slow.",
+      "whenNotToUse": "Changing the factor affects view navigation, not object scale."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "System variable reference for AutoCAD desktop. Values, availability and persistence can vary by release and product; inspect the current variable value and official help before changing production settings.",
+      "sourceTitle": "Autodesk AutoCAD Help — system variables reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "UCSFOLLOW",
+      "alias": "—",
+      "title": "UCS view-follow behaviour",
+      "category": "Settings",
+      "purpose": "Controls whether the plan view follows changes to the user coordinate system in the current viewport.",
+      "steps": "Inspect UCSFOLLOW when the view unexpectedly changes after switching UCS orientation.",
+      "whenNotToUse": "It changes view behaviour; it does not move or rotate existing geometry."
     }
   ]
 }
