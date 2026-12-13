@@ -13,12 +13,15 @@ An educational reference and visual simulator, **not** an AutoCAD clone or CAD e
 - Search and category filters
 - Lesson details: purpose, steps, interface location, when not to use, limitations, common notes and troubleshooting
 - Vector-rendered visual workspace demonstration
-- Bundled lesson catalogue under `app/src/main/assets/catalogue/`
+- 58 bundled lesson entries in `app/src/main/assets/catalogue/lessons.json`, loaded locally at runtime
+- Search across command names, aliases, descriptions, steps and troubleshooting text
+- Categories for drawing, modification, annotation, settings, files, inquiry and release updates
+- Dashboard lesson count updates with the selected version filter
 - No INTERNET permission in the Android manifest
 - GitHub Actions workflow to build and publish a debug APK artifact
 
 ## Accuracy and scope
-The first content milestone covers common drafting/modification workflows and selected release highlights. It is not yet an exhaustive reference for every command, system variable, menu, ribbon control, specialized toolset or platform. See [content policy](docs/content-policy.md) and [version coverage](docs/version-coverage.md). Release-specific behaviour must be verified against the exact product, platform and update.
+The current content milestone contains 58 lessons covering common drafting/modification workflows, annotation, settings, file/inquiry commands and selected release highlights. It is not yet an exhaustive reference for every command, system variable, menu, ribbon control, specialized toolset or platform. See [content policy](docs/content-policy.md) and [version coverage](docs/version-coverage.md). Release-specific behaviour must be verified against the exact product, platform and update.
 
 ## Build
 Open the project in Android Studio, use JDK 17 and Gradle 8.9, then run:
