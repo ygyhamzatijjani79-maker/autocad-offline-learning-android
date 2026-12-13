@@ -509,7 +509,7 @@ private fun WorkspaceScreen() {
             }
         }
         Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            CadPreview(Modifier.weight(1f).fillMaxHeight())
+            CadPreview(Modifier.weight(1f).fillMaxHeight(), gridOn)
             if (propertiesOpen) {
                 Column(Modifier.width(112.dp).fillMaxHeight().background(Panel, RoundedCornerShape(8.dp)).padding(8.dp)) {
                     Text("PROPERTIES", color = Red, fontSize = 9.sp, fontWeight = FontWeight.Bold)
@@ -548,18 +548,20 @@ private fun WorkspaceScreen() {
 }
 
 @Composable
-private fun CadPreview(modifier: Modifier = Modifier) {
+private fun CadPreview(modifier: Modifier = Modifier, showGrid: Boolean = true) {
     Canvas(modifier.background(Color(0xFF171C20))) {
-        val step = 34.dp.toPx()
-        var x = 0f
-        while (x < size.width) {
-            drawLine(Color(0xFF293239), Offset(x, 0f), Offset(x, size.height), 1f)
-            x += step
-        }
-        var y = 0f
-        while (y < size.height) {
-            drawLine(Color(0xFF293239), Offset(0f, y), Offset(size.width, y), 1f)
-            y += step
+        if (showGrid) {
+            val step = 34.dp.toPx()
+            var x = 0f
+            while (x < size.width) {
+                drawLine(Color(0xFF293239), Offset(x, 0f), Offset(x, size.height), 1f)
+                x += step
+            }
+            var y = 0f
+            while (y < size.height) {
+                drawLine(Color(0xFF293239), Offset(0f, y), Offset(size.width, y), 1f)
+                y += step
+            }
         }
         val cx = size.width * .5f
         val cy = size.height * .49f
