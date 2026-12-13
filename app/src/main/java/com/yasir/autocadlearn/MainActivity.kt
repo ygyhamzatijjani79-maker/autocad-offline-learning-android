@@ -142,11 +142,11 @@ fun AutoCadLearningApp() {
     var selected by remember { mutableStateOf<Lesson?>(null) }
     var tab by remember { mutableStateOf("Home") }
     var selectedVersion by remember { mutableStateOf("2027") }
-    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation")
+    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Version updates")
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
         (category == "All" || it.category == category) &&
-        (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category).any { s -> s.contains(query, true) })
+        (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category, it.note, it.where, it.avoid, it.troubleshooting).any { s -> s.contains(query, true) })
     }
 
     MaterialTheme(colorScheme = darkColorScheme(
@@ -355,7 +355,7 @@ private fun LibraryScreen(
         SearchBox(query, onQuery)
         Spacer(Modifier.height(10.dp))
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-            listOf("All", "Draw", "Modify", "Layers", "View", "Annotation").forEach { item ->
+            listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Version updates").forEach { item ->
                 FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
             }
         }
