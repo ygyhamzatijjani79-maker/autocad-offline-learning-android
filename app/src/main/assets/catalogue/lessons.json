@@ -1385,6 +1385,956 @@
       "sourceTitle": "Autodesk AutoCAD Help — command reference",
       "sourceUrl": "https://help.autodesk.com/",
       "verifiedOn": "2026-12-13"
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYISO",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Isolate selected object layers",
+      "purpose": "Hides or locks other layers so selected layer content can be inspected without unrelated geometry.",
+      "steps": "Start LAYISO, select an object on the layer to isolate, then press Enter. Review the isolation settings and restore layers with LAYUNISO when finished.",
+      "whenNotToUse": "Do not leave layers isolated accidentally; restore the normal layer display before continuing."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYUNISO",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Restore isolated layers",
+      "purpose": "Restores layers hidden or locked by a layer-isolation operation.",
+      "steps": "Start LAYUNISO to restore the layer state saved by LAYISO.",
+      "whenNotToUse": "It does not undo unrelated manual layer changes made after isolation."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYON",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Turn all layers on",
+      "purpose": "Turns on layers that were switched off.",
+      "steps": "Run LAYON and review the drawing for newly visible objects.",
+      "whenNotToUse": "Turning a layer on is not the same as thawing a frozen layer."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYOFF",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Turn selected layers off",
+      "purpose": "Turns off the layers of selected objects.",
+      "steps": "Run LAYOFF, select objects whose layers should be hidden, then press Enter.",
+      "whenNotToUse": "Avoid turning off required reference or plotting layers without checking."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYFRZ",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Freeze selected layers",
+      "purpose": "Freezes layers selected through their objects or layer controls.",
+      "steps": "Run LAYFRZ, select an object on each layer to freeze, and confirm.",
+      "whenNotToUse": "Frozen layers are excluded from regeneration in viewports; use freeze intentionally."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYTHW",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Thaw all layers",
+      "purpose": "Thaws frozen layers so their contents can display again.",
+      "steps": "Run LAYTHW, then inspect the drawing and viewport layer states.",
+      "whenNotToUse": "Thawing all layers may reveal construction or reference content that was intentionally hidden."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYLCK",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Lock selected layers",
+      "purpose": "Locks layers selected through their objects.",
+      "steps": "Run LAYLCK, select objects on the layers to protect, and confirm.",
+      "whenNotToUse": "Locked objects remain visible; locking is not hiding."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "LAYULK",
+      "alias": "—",
+      "category": "Layers",
+      "title": "Unlock selected layers",
+      "purpose": "Unlocks layers that were locked through the layer tools.",
+      "steps": "Run LAYULK and select an object on each layer to unlock.",
+      "whenNotToUse": "Check whether the layer should remain protected before unlocking."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "DIMLINEAR",
+      "alias": "—",
+      "category": "Annotation",
+      "title": "Create horizontal or vertical dimensions",
+      "purpose": "Creates a linear dimension measured along a horizontal or vertical direction.",
+      "steps": "Start DIMLINEAR, specify the two extension-line origin points, then place the dimension line.",
+      "whenNotToUse": "Use DIMALIGNED when the measurement must follow an angled object."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "DIMALIGNED",
+      "alias": "—",
+      "category": "Annotation",
+      "title": "Dimension along an angled object",
+      "purpose": "Creates a linear dimension aligned with the two selected points.",
+      "steps": "Start DIMALIGNED, pick the two endpoints with object snaps, then position the dimension line.",
+      "whenNotToUse": "Do not use it for a horizontal or vertical measurement when DIMLINEAR is intended."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "DIMRADIUS",
+      "alias": "—",
+      "category": "Annotation",
+      "title": "Dimension a radius",
+      "purpose": "Creates a radius dimension for a selected arc or circle.",
+      "steps": "Start DIMRADIUS, select the arc or circle, and position the dimension text and leader.",
+      "whenNotToUse": "Check dimension style and text placement for small-radius geometry."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "DIMDIAMETER",
+      "alias": "—",
+      "category": "Annotation",
+      "title": "Dimension a diameter",
+      "purpose": "Creates a diameter dimension for a selected circle or arc.",
+      "steps": "Start DIMDIAMETER, select the circle or arc, and place the dimension.",
+      "whenNotToUse": "Use DIMRADIUS when the drawing standard requires a radius value instead."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "DIMANGULAR",
+      "alias": "—",
+      "category": "Annotation",
+      "title": "Dimension an angle",
+      "purpose": "Creates an angular dimension between selected lines, arc segments or supported geometry.",
+      "steps": "Start DIMANGULAR, select the two lines or define the angle points, then place the arc dimension.",
+      "whenNotToUse": "Confirm the intended angle sector; supplementary angles can be easy to confuse."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "BOUNDARY",
+      "alias": "—",
+      "category": "Draw",
+      "title": "Generate a closed boundary",
+      "purpose": "Creates a region or polyline from an enclosed area.",
+      "steps": "Start BOUNDARY, choose the output object type, pick inside a closed area and confirm.",
+      "whenNotToUse": "Gaps, overlapping edges or complex island settings can prevent the expected boundary."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "REGION",
+      "alias": "—",
+      "category": "Draw",
+      "title": "Convert closed planar loops to regions",
+      "purpose": "Converts closed planar loops into region objects for supported solid-modelling operations.",
+      "steps": "Start REGION, select closed planar curves, and press Enter.",
+      "whenNotToUse": "Open, self-intersecting or non-coplanar geometry may fail to form a region."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "OVERKILL",
+      "alias": "—",
+      "category": "Modify",
+      "title": "Remove duplicate or overlapping geometry",
+      "purpose": "Finds and can remove duplicate or overlapping lines, arcs and other supported objects.",
+      "steps": "Save a backup, start OVERKILL, select the target geometry, review tolerances and options, then inspect the result.",
+      "whenNotToUse": "Do not accept broad cleanup settings without reviewing what will be combined or removed."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "QSELECT",
+      "alias": "—",
+      "category": "Selection",
+      "title": "Select objects by properties",
+      "purpose": "Builds a selection set using object type and property filters.",
+      "steps": "Start QSELECT, choose the object type and property criteria, review the selection and apply it.",
+      "whenNotToUse": "It selects by properties, not by visual similarity or geometric intent alone."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "SELECTSIMILAR",
+      "alias": "—",
+      "category": "Selection",
+      "title": "Select similar objects",
+      "purpose": "Selects objects that share relevant properties with a chosen object.",
+      "steps": "Select an object, start SELECTSIMILAR, then inspect the resulting selection set.",
+      "whenNotToUse": "Review the selection carefully; matching properties may include objects you did not intend to edit."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "GROUP",
+      "alias": "—",
+      "category": "Selection",
+      "title": "Group objects for coordinated selection",
+      "purpose": "Creates a named or unnamed group so related objects can be selected together.",
+      "steps": "Start GROUP, choose a group name and description if required, select objects, and finish.",
+      "whenNotToUse": "A group is not the same as a block; group members remain individual drawing objects."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "BEDIT",
+      "alias": "—",
+      "category": "Blocks",
+      "title": "Edit a block definition",
+      "purpose": "Opens the block editor to modify the definition of a selected or named block.",
+      "steps": "Start BEDIT, choose the block, edit its geometry, save the definition and close the editor.",
+      "whenNotToUse": "Changes to a block definition can affect every reference to that block in the drawing."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "BCLOSE",
+      "alias": "—",
+      "category": "Blocks",
+      "title": "Close the block editor",
+      "purpose": "Closes the Block Editor and returns to the drawing, with an option to save changes.",
+      "steps": "Run BCLOSE, choose whether to save changes, and return to the drawing.",
+      "whenNotToUse": "Do not discard changes unintentionally."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ATTDEF",
+      "alias": "—",
+      "category": "Blocks",
+      "title": "Create an attribute definition",
+      "purpose": "Defines an attribute tag, prompt and default value for use in block definitions.",
+      "steps": "Start ATTDEF, configure the tag, prompt, default and display options, then place the attribute definition before creating or editing a block.",
+      "whenNotToUse": "Attributes are not ordinary text; their values are attached to block references."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ATTSYNC",
+      "alias": "—",
+      "category": "Blocks",
+      "title": "Synchronize block attributes",
+      "purpose": "Updates block references to reflect changes in the attribute definitions of a block.",
+      "steps": "Start ATTSYNC, choose Name or Select, identify the block and confirm synchronization.",
+      "whenNotToUse": "Review existing attribute values and placement after synchronization."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "MVIEW",
+      "alias": "—",
+      "category": "Layouts",
+      "title": "Create a layout viewport",
+      "purpose": "Creates a floating viewport in a paper-space layout to display model space.",
+      "steps": "Switch to a layout, start MVIEW, specify viewport corners, activate it and set a suitable view scale.",
+      "whenNotToUse": "Avoid plotting viewport borders if the viewport layer is configured incorrectly."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "PAGESETUP",
+      "alias": "—",
+      "category": "Output",
+      "title": "Configure page setup",
+      "purpose": "Creates or modifies saved plotting settings for a layout or drawing.",
+      "steps": "Open PAGESETUP, choose a layout, select printer or PDF device, paper size, plot area, scale and plot style, then save.",
+      "whenNotToUse": "Printer drivers, paper sizes and plot-style tables can differ between computers."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "PDFIMPORT",
+      "alias": "—",
+      "category": "Files",
+      "title": "Import PDF content",
+      "purpose": "Imports supported geometry, fills, raster images and TrueType text from a PDF under supported conditions.",
+      "steps": "Start PDFIMPORT, choose the PDF and page, configure import options, place the result and inspect the geometry.",
+      "whenNotToUse": "Imported PDF content may need cleanup and is not guaranteed to become perfectly editable CAD geometry."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "ETRANSMIT",
+      "alias": "—",
+      "category": "Files",
+      "title": "Package drawing dependencies",
+      "purpose": "Creates a transmittal package containing a drawing and selected dependent files.",
+      "steps": "Save the drawing, start ETRANSMIT, review included references, fonts and plot files, then create the package.",
+      "whenNotToUse": "Check licensing and sharing permissions for included external resources."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "RECOVER",
+      "alias": "—",
+      "category": "Files",
+      "title": "Recover a damaged drawing",
+      "purpose": "Attempts to open and repair a drawing file that may contain database errors.",
+      "steps": "Start RECOVER, browse to the affected drawing, allow the check to complete and save a repaired copy.",
+      "whenNotToUse": "Recovery is not a substitute for backups; preserve the original damaged file."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "EXTRUDE",
+      "alias": "—",
+      "category": "3D",
+      "title": "Create a 3D solid or surface by extrusion",
+      "purpose": "Extends a planar profile or selected object along a direction or path to create 3D geometry.",
+      "steps": "Switch to a suitable 3D workspace, start EXTRUDE, select a closed profile and specify height or path.",
+      "whenNotToUse": "An open profile may create a surface rather than a solid depending on settings and object type."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "REVOLVE",
+      "alias": "—",
+      "category": "3D",
+      "title": "Create a revolved 3D form",
+      "purpose": "Revolves a profile around a specified axis to create a 3D solid or surface.",
+      "steps": "Start REVOLVE, select the profile, specify the axis and enter the revolution angle.",
+      "whenNotToUse": "Check that the axis and profile are positioned correctly before confirming."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "UNION",
+      "alias": "—",
+      "category": "3D",
+      "title": "Combine 3D solids",
+      "purpose": "Combines selected 3D solid objects into one composite solid where they overlap or meet as supported.",
+      "steps": "Start UNION, select the solids and press Enter.",
+      "whenNotToUse": "UNION operates on supported solid or region objects, not arbitrary open linework."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "SUBTRACT",
+      "alias": "—",
+      "category": "3D",
+      "title": "Subtract one solid from another",
+      "purpose": "Removes the volume of selected cutting solids from selected target solids.",
+      "steps": "Start SUBTRACT, select the target solids first and press Enter, then select the cutting solids and confirm.",
+      "whenNotToUse": "Selection order matters; keep a copy of the source solids when the operation is critical."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "INTERSECT",
+      "alias": "—",
+      "category": "3D",
+      "title": "Keep the common volume of solids",
+      "purpose": "Creates a solid from the shared volume of selected solids or regions.",
+      "steps": "Start INTERSECT, select the objects and press Enter.",
+      "whenNotToUse": "Only the overlapping volume remains; verify that the objects actually intersect."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "3DORBIT",
+      "alias": "—",
+      "category": "3D",
+      "title": "Orbit around a 3D model",
+      "purpose": "Changes the viewing direction around model geometry without changing the model itself.",
+      "steps": "Start 3DORBIT and drag to rotate the view; exit the orbit mode when finished.",
+      "whenNotToUse": "Orbit changes the camera/view, not the object's coordinates."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "BOX",
+      "alias": "—",
+      "category": "3D",
+      "title": "Create a box solid",
+      "purpose": "Creates a rectangular 3D solid from corner and height or dimension inputs.",
+      "steps": "Start BOX, specify the base corners or centre and dimensions, then set height.",
+      "whenNotToUse": "Check units and UCS orientation before entering dimensions."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "CYLINDER",
+      "alias": "—",
+      "category": "3D",
+      "title": "Create a cylinder solid",
+      "purpose": "Creates a cylindrical 3D solid from a base centre, radius and height or supported options.",
+      "steps": "Start CYLINDER, specify the base centre and radius, then enter height.",
+      "whenNotToUse": "Confirm the cylinder axis and current UCS before modelling."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "SPHERE",
+      "alias": "—",
+      "category": "3D",
+      "title": "Create a sphere solid",
+      "purpose": "Creates a 3D sphere using a centre point and radius or diameter.",
+      "steps": "Start SPHERE, specify the centre and radius or diameter.",
+      "whenNotToUse": "A sphere is a 3D solid; it is not a circle viewed in 2D."
+    },
+    {
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Standard AutoCAD command or workflow. Exact prompts, alias availability and ribbon location can vary by release, workspace, platform and user customization.",
+      "sourceTitle": "Autodesk AutoCAD Help — command reference",
+      "sourceUrl": "https://help.autodesk.com/",
+      "verifiedOn": "2026-12-13",
+      "name": "PRESSPULL",
+      "alias": "—",
+      "category": "3D",
+      "title": "Push or pull bounded areas",
+      "purpose": "Extrudes bounded areas or faces interactively to create or modify 3D geometry.",
+      "steps": "Start PRESSPULL, click inside a bounded area or on a face, then enter the extrusion distance.",
+      "whenNotToUse": "The boundary must be valid; overlapping or open edges can cause unexpected results."
     }
   ]
 }
