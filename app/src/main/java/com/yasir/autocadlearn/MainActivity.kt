@@ -227,6 +227,8 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
                     tab == "Settings" -> SettingsScreen(selectedVersion)
                     else -> HomeScreen(
                         query, { query = it }, category, { category = it }, selectedVersion, filtered,
+                        savedCount = bookmarks.size,
+                        completedCount = completed.size,
                         onSelect = { selected = it },
                         onOpenLibrary = { tab = "Library" },
                         onOpenWorkspace = { tab = "Workspace" }
@@ -287,7 +289,7 @@ private fun Header() {
 @Composable
 private fun HomeScreen(
     query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
-    selectedVersion: String, filtered: List<Lesson>, onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
+    selectedVersion: String, filtered: List<Lesson>, savedCount: Int, completedCount: Int, onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
 ) {
     LazyColumn(
         Modifier.fillMaxWidth(),
@@ -304,6 +306,12 @@ private fun HomeScreen(
             Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
                 StatCard("LESSONS", filtered.size.toString(), "In selected version", Modifier.weight(1f))
                 StatCard("CONNECTION", "NONE", "Works offline", Modifier.weight(1f))
+            }
+        }
+        item {
+            Row(horizontalArrangement = Arrangement.spacedBy(9.dp)) {
+                StatCard("BOOKMARKS", savedCount.toString(), "Saved lessons", Modifier.weight(1f))
+                StatCard("COMPLETED", completedCount.toString(), "Learning progress", Modifier.weight(1f))
             }
         }
         item {
