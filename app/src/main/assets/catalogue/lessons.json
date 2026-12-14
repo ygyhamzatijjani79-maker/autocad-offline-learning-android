@@ -7072,11 +7072,11 @@
       "verifiedOn": "2026-12-14"
     },
     {
-      "name": "SHELL",
+      "name": "SOLIDEDIT",
       "category": "3D",
-      "purpose": "Makes a hollow 3D solid by removing selected faces and setting wall thickness.",
-      "steps": "1) Start SOLIDEDIT; 2) Choose Body then Shell; 3) Select faces to remove; 4) Enter thickness.",
-      "whenNotToUse": "Very small thickness values may fail on tight geometry.",
+      "purpose": "Edits a 3D solid by changing its faces, edges or body. It also provides the Shell option to make a hollow solid.",
+      "steps": "1) Start SOLIDEDIT; 2) Choose Body; 3) Choose Shell; 4) Select faces to remove; 5) Enter the wall thickness; 6) Confirm the result.",
+      "whenNotToUse": "Use it only on a suitable 3D solid. Test the wall thickness on a copy because very small or large values may fail.",
       "products": [
         "AutoCAD"
       ],
