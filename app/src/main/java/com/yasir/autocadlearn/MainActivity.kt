@@ -1,6 +1,7 @@
 package com.yasir.autocadlearn
 
 import android.os.Bundle
+import android.graphics.BitmapFactory
 import android.content.pm.ActivityInfo
 import android.app.Activity
 import android.content.Context
@@ -10,6 +11,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -28,6 +30,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
@@ -226,37 +230,39 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
         writeLessonSet(context, COMPLETED_KEY, completed)
     }
 
-    BackHandler(enabled = selected != null || tab != "Home") { if (selected != null) selected = null else tab = "Home" }
-    MaterialTheme(colorScheme = darkColorScheme(
-        background = Bg, surface = Panel, primary = Red, onBackground = White,
-        onSurface = White, secondary = Green
-    )) {
-        Surface(Modifier.fillMaxSize(), color = Bg) {
-            Column(Modifier.fillMaxSize()) {
-                Header()
-                VersionSelector(selectedVersion) { selectedVersion = it }
-                when {
-                    selected != null -> LessonDetail(selected!!, selectedVersion, selected!!.command in bookmarks, selected!!.command in completed, { toggleBookmark(selected!!) }, { toggleCompleted(selected!!) }) { selected = null }
-                    tab == "Workspace" -> WorkspaceScreen()
-                    tab == "Library" -> LibraryScreen(query, { query = it }, category, { category = it }, selectedVersion, filtered) { selected = it }
-                    tab == "Settings" -> SettingsScreen(selectedVersion)
-                    else -> HomeScreen(
-                        query, { query = it }, category, { category = it }, selectedVersion, filtered,
-                        savedCount = bookmarks.size,
-                        completedCount = completed.size,
-                        onSelect = { selected = it },
-                        onOpenLibrary = { tab = "Library" },
-                        onOpenWorkspace = { tab = "Workspace" }
-                    )
-                }
-                Spacer(Modifier.weight(1f))
-                BottomBar(tab) { item ->
-                    selected = null
-                    when (item) {
-                        "Favorites" -> { tab = "Library"; category = "Saved" }
-                        "History" -> { tab = "Library"; category = "Completed" }
-                        "Settings" -> tab = "Settings"
-                        else -> tab = item
+    BackHandler(enabled = selected != null || tab != "Home") {
+        if (selected != null) selected = null else tab = "Home"
+    }
+    MaterialTheme(colorScheme = darkColorScheme(background=Bg,surface=Panel,primary=Red,onBackground=White,onSurface=White,secondary=Green)) {
+        Surface(Modifier.fillMaxSize(),color=Bg) {
+            if (tab == "Workspace" && selected == null) {
+                WorkspaceScreen(onExit={tab="Home"})
+            } else {
+                Column(Modifier.fillMaxSize()) {
+                    Header(onSettings={tab="Settings"})
+                    when {
+                        selected != null -> {
+                            VersionSelector(selectedVersion){selectedVersion=it}
+                            LessonDetail(selected!!,selectedVersion,selected!!.command in bookmarks,selected!!.command in completed,{toggleBookmark(selected!!)},{toggleCompleted(selected!!)}){selected=null}
+                        }
+                        tab == "Library" -> {
+                            VersionSelector(selectedVersion){selectedVersion=it}
+                            LibraryScreen(query,{query=it},category,{category=it},selectedVersion,filtered){selected=it}
+                        }
+                        tab == "Settings" -> SettingsScreen(selectedVersion)
+                        else -> HomeScreen(
+                            query,{query=it},category,{category=it},selectedVersion,filtered,
+                            onSelect={selected=it},onOpenLibrary={tab="Library"},onOpenWorkspace={tab="Workspace"},onSettings={tab="Settings"}
+                        )
+                    }
+                    BottomBar(tab){item->
+                        selected=null
+                        when(item) {
+                            "Favorites"->{tab="Library";category="Saved"}
+                            "History"->{tab="Library";category="Completed"}
+                            "About"->tab="Settings"
+                            else->tab=item
+                        }
                     }
                 }
             }
@@ -266,26 +272,30 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
 
 
 @Composable
-private fun Header() {
-    Row(Modifier.fillMaxWidth().background(Color(0xFF080B10)).padding(horizontal = 18.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.size(48.dp).background(Red, RoundedCornerShape(13.dp)), contentAlignment = Alignment.Center) {
-            Text("A", color = White, fontWeight = FontWeight.Black, fontSize = 34.sp)
+private fun Header(onSettings: () -> Unit) {
+    val context=LocalContext.current
+    val logo=remember {
+        runCatching { context.assets.open("images/autocad-logo.png").use { BitmapFactory.decodeStream(it).asImageBitmap() } }.getOrNull()
+    }
+    Row(Modifier.fillMaxWidth().background(Color(0xFF080B10)).padding(horizontal=17.dp,vertical=11.dp),verticalAlignment=Alignment.CenterVertically) {
+        if(logo!=null) Image(logo,contentDescription="AutoCAD mark",modifier=Modifier.size(68.dp),contentScale=ContentScale.Fit)
+        else Canvas(Modifier.size(68.dp)) {
+            val p=Path().apply{moveTo(size.width*.5f,size.height*.03f);lineTo(size.width*.98f,size.height*.93f);lineTo(size.width*.72f,size.height*.93f);lineTo(size.width*.5f,size.height*.48f);lineTo(size.width*.28f,size.height*.93f);lineTo(size.width*.02f,size.height*.93f);close()}
+            drawPath(p,Red)
+            val cut=Path().apply{moveTo(size.width*.5f,size.height*.59f);lineTo(size.width*.63f,size.height*.86f);lineTo(size.width*.37f,size.height*.86f);close()}
+            drawPath(cut,Color(0xFF080B10))
         }
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("Auto", color = White, fontWeight = FontWeight.Bold, fontSize = 21.sp)
-                Text("CAD", color = Red, fontWeight = FontWeight.Black, fontSize = 21.sp)
-            }
-            Text("COMPLETE LEARNING GUIDE", color = Muted, fontSize = 8.sp, letterSpacing = 1.2.sp)
-            Text("Learn  •  Practice  •  Master", color = White, fontSize = 10.sp)
+            Row(verticalAlignment=Alignment.CenterVertically){Text("Auto",color=White,fontWeight=FontWeight.Bold,fontSize=25.sp);Text("CAD",color=Red,fontWeight=FontWeight.Black,fontSize=25.sp)}
+            Text("Complete Learning Guide",color=White,fontSize=12.sp,fontWeight=FontWeight.SemiBold)
+            Text("Learn  •  Practice  •  Master",color=Muted,fontSize=10.sp)
         }
-        Column(horizontalAlignment = Alignment.End) {
-            Row(Modifier.background(Color(0xFF10251F), RoundedCornerShape(30.dp)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text("●", color = Green, fontSize = 10.sp); Spacer(Modifier.width(5.dp))
-                Text("100% OFFLINE", color = Green, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+        Column(horizontalAlignment=Alignment.End) {
+            Row(Modifier.background(Color(0xFF10251F),RoundedCornerShape(30.dp)).clickable{onSettings()}.padding(horizontal=10.dp,vertical=8.dp),verticalAlignment=Alignment.CenterVertically) {
+                Text("●",color=Green,fontSize=10.sp);Spacer(Modifier.width(5.dp));Text("100% Offline",color=Green,fontSize=10.sp,fontWeight=FontWeight.Bold)
             }
-            Text("LEARNING GUIDE", color = Muted, fontSize = 8.sp, modifier = Modifier.padding(top = 5.dp))
+            Text("⚙",color=White,fontSize=22.sp,modifier=Modifier.clickable{onSettings()}.padding(top=2.dp))
         }
     }
 }
