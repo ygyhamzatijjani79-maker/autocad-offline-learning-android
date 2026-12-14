@@ -550,7 +550,7 @@ private fun WorkspaceScreen() {
             }
         }
         Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            CadPreview(Modifier.weight(1f).fillMaxHeight(), gridOn)
+            CadPreview(Modifier.weight(1f).fillMaxHeight(), gridOn, demoTool)
             if (propertiesOpen) {
                 Column(Modifier.width(112.dp).fillMaxHeight().background(Panel, RoundedCornerShape(8.dp)).padding(8.dp)) {
                     Text("PROPERTIES", color = Red, fontSize = 9.sp, fontWeight = FontWeight.Bold)
@@ -589,7 +589,7 @@ private fun WorkspaceScreen() {
 }
 
 @Composable
-private fun CadPreview(modifier: Modifier = Modifier, showGrid: Boolean = true) {
+private fun CadPreview(modifier: Modifier = Modifier, showGrid: Boolean = true, activeTool: String = "LINE") {
     Canvas(modifier.background(Color(0xFF171C20))) {
         if (showGrid) {
             val step = 34.dp.toPx()
@@ -605,14 +605,82 @@ private fun CadPreview(modifier: Modifier = Modifier, showGrid: Boolean = true) 
             }
         }
         val cx = size.width * .5f
-        val cy = size.height * .49f
+        val cy = size.height * .48f
         val w = size.width * .48f
-        val h = size.height * .35f
-        drawRect(Color(0xFFE2E5E7), Offset(cx - w / 2, cy - h / 2), Size(w, h), style = Stroke(2.dp.toPx()))
-        drawLine(Color(0xFFE2E5E7), Offset(cx - w / 2, cy), Offset(cx + w / 2, cy), 1.5.dp.toPx())
-        drawLine(Color(0xFFE2E5E7), Offset(cx, cy - h / 2), Offset(cx, cy + h / 2), 1.5.dp.toPx())
-        drawCircle(Color(0xFFE34B42), 4.dp.toPx(), Offset(cx, cy))
-        drawCircle(Color(0xFF62B9E8), size.minDimension * .10f, Offset(cx, cy), style = Stroke(1.5.dp.toPx()))
+        val h = size.height * .34f
+        val stroke = 2.dp.toPx()
+        val white = Color(0xFFE2E5E7)
+        when (activeTool) {
+            "LINE" -> {
+                val path = Path().apply {
+                    moveTo(cx - w * .42f, cy + h * .35f)
+                    lineTo(cx - w * .12f, cy - h * .38f)
+                    lineTo(cx + w * .12f, cy + h * .18f)
+                    lineTo(cx + w * .42f, cy - h * .32f)
+                }
+                drawPath(path, white, style = Stroke(stroke))
+                drawCircle(Red, 4.dp.toPx(), Offset(cx - w * .42f, cy + h * .35f))
+                drawCircle(Green, 4.dp.toPx(), Offset(cx + w * .42f, cy - h * .32f))
+            }
+            "CIRCLE" -> {
+                drawCircle(white, minOf(w, h) * .48f, Offset(cx, cy), style = Stroke(stroke))
+                drawLine(Red, Offset(cx - 8.dp.toPx(), cy), Offset(cx + 8.dp.toPx(), cy), stroke)
+                drawLine(Red, Offset(cx, cy - 8.dp.toPx()), Offset(cx, cy + 8.dp.toPx()), stroke)
+            }
+            "RECTANG" -> drawRect(white, Offset(cx - w * .45f, cy - h * .45f), Size(w * .9f, h * .9f), style = Stroke(stroke))
+            "OFFSET" -> {
+                drawRect(white, Offset(cx - w * .38f, cy - h * .42f), Size(w * .76f, h * .84f), style = Stroke(stroke))
+                drawRect(Green, Offset(cx - w * .25f, cy - h * .29f), Size(w * .5f, h * .58f), style = Stroke(stroke))
+            }
+            "MOVE" -> {
+                drawRect(white, Offset(cx - w * .35f, cy - h * .25f), Size(w * .42f, h * .5f), style = Stroke(stroke))
+                drawRect(Green, Offset(cx + w * .02f, cy - h * .25f), Size(w * .42f, h * .5f), style = Stroke(stroke))
+                drawLine(Red, Offset(cx - w * .05f, cy), Offset(cx + w * .05f, cy), stroke)
+                drawLine(Red, Offset(cx + w * .05f, cy), Offset(cx + w * .01f, cy - 5.dp.toPx()), stroke)
+                drawLine(Red, Offset(cx + w * .05f, cy), Offset(cx + w * .01f, cy + 5.dp.toPx()), stroke)
+            }
+            "DIM" -> {
+                drawRect(white, Offset(cx - w * .38f, cy - h * .28f), Size(w * .76f, h * .56f), style = Stroke(stroke))
+                val dy = cy + h * .52f
+                drawLine(Green, Offset(cx - w * .38f, dy), Offset(cx + w * .38f, dy), stroke)
+                drawLine(Green, Offset(cx - w * .38f, dy), Offset(cx - w * .31f, dy - 4.dp.toPx()), stroke)
+                drawLine(Green, Offset(cx - w * .38f, dy), Offset(cx - w * .31f, dy + 4.dp.toPx()), stroke)
+                drawLine(Green, Offset(cx + w * .38f, dy), Offset(cx + w * .31f, dy - 4.dp.toPx()), stroke)
+                drawLine(Green, Offset(cx + w * .38f, dy), Offset(cx + w * .31f, dy + 4.dp.toPx()), stroke)
+            }
+            "HATCH" -> {
+                val left = cx - w * .4f
+                val top = cy - h * .4f
+                val boxW = w * .8f
+                val boxH = h * .8f
+                drawRect(white, Offset(left, top), Size(boxW, boxH), style = Stroke(stroke))
+                for (i in 0..8) {
+                    val offset = i * boxW / 8f
+                    drawLine(Red, Offset(left + offset, top + boxH), Offset((left + offset + boxH).coerceAtMost(left + boxW), top + (boxH - offset).coerceAtLeast(top)), 1.dp.toPx())
+                }
+            }
+            "3DORBIT" -> {
+                val top = Offset(cx, cy - h * .45f)
+                val left = Offset(cx - w * .34f, cy - h * .2f)
+                val right = Offset(cx + w * .34f, cy - h * .2f)
+                val mid = Offset(cx, cy + h * .05f)
+                val lowLeft = Offset(cx - w * .34f, cy + h * .3f)
+                val lowRight = Offset(cx + w * .34f, cy + h * .3f)
+                drawLine(white, top, left, stroke); drawLine(white, top, right, stroke)
+                drawLine(white, left, mid, stroke); drawLine(white, right, mid, stroke)
+                drawLine(white, left, lowLeft, stroke); drawLine(white, right, lowRight, stroke)
+                drawLine(white, mid, Offset(cx, cy + h * .55f), stroke)
+                drawLine(white, lowLeft, Offset(cx, cy + h * .55f), stroke)
+                drawLine(white, lowRight, Offset(cx, cy + h * .55f), stroke)
+                drawLine(Green, Offset(cx - w * .42f, cy + h * .48f), Offset(cx + w * .42f, cy + h * .48f), 1.dp.toPx())
+            }
+            else -> {
+                drawRect(white, Offset(cx - w / 2, cy - h / 2), Size(w, h), style = Stroke(stroke))
+                drawLine(white, Offset(cx - w / 2, cy), Offset(cx + w / 2, cy), 1.5.dp.toPx())
+                drawLine(white, Offset(cx, cy - h / 2), Offset(cx, cy + h / 2), 1.5.dp.toPx())
+                drawCircle(Color(0xFF62B9E8), size.minDimension * .10f, Offset(cx, cy), style = Stroke(1.5.dp.toPx()))
+            }
+        }
         drawLine(Red, Offset(22f, size.height - 28f), Offset(62f, size.height - 28f), 2.dp.toPx(), cap = StrokeCap.Round)
         drawLine(Green, Offset(22f, size.height - 28f), Offset(22f, size.height - 68f), 2.dp.toPx(), cap = StrokeCap.Round)
     }
