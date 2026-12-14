@@ -5763,6 +5763,531 @@
       "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
       "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "GEOMETRYCLEANUPCLOSE",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Closes the Geometry Cleanup palette.",
+      "steps": "Enter GEOMETRYCLEANUPCLOSE at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "GEOMETRYCLEANUPOPEN",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Opens the Geometry Cleanup palette to review potential geometry errors.",
+      "steps": "Enter GEOMETRYCLEANUPOPEN at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "GEOMETRYERRORREVIEWCLOSE",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Closes the Geometry Cleanup review window.",
+      "steps": "Enter GEOMETRYERRORREVIEWCLOSE at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PUSHTOFORMAOPEN",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Opens the Push to Forma Data Management palette for publishing supported layouts as PDFs.",
+      "steps": "Enter PUSHTOFORMAOPEN at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PUSHTOFORMASTATE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Indicates whether the Push to Forma Data Management palette is open or closed.",
+      "steps": "Enter PUSHTOFORMASTATE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHECKOUT",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Checks out selected geometry for editing in the Trace workflow while a collaborator has the drawing open.",
+      "steps": "Enter CHECKOUT at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHECKOUTDISPLAYMODE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls the visibility of checked-out objects in the trace and drawing.",
+      "steps": "Enter CHECKOUTDISPLAYMODE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHECKOUTFADECTL",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls fading when Trace mode is inactive.",
+      "steps": "Enter CHECKOUTFADECTL at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "GEOMETRYCLEANUPSTATE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Indicates whether the Geometry Cleanup palette is open or closed.",
+      "steps": "Enter GEOMETRYCLEANUPSTATE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "GEOMETRYCLEANUPZOOMPAN",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls automatic zooming to highlighted geometry from the Geometry Cleanup list.",
+      "steps": "Enter GEOMETRYCLEANUPZOOMPAN at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "LAYOUTSPATIALFILTERS",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls skipping regeneration of entities outside all viewports when switching layouts.",
+      "steps": "Enter LAYOUTSPATIALFILTERS at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2027"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "DETECTREVIEWNEXT",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Displays the next set of detected objects for supported Smart Blocks workflows.",
+      "steps": "Enter DETECTREVIEWNEXT at the command line in a supported AutoCAD 2026 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "DETECTREVIEWPREV",
+      "alias": "—",
+      "category": "Version updates",
+      "purpose": "Displays the previous set of detected objects for supported Smart Blocks workflows.",
+      "steps": "Enter DETECTREVIEWPREV at the command line in a supported AutoCAD 2026 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BLOCKEXCLUDECOLOR",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Sets the highlight colour for instances excluded from block conversion.",
+      "steps": "Enter BLOCKEXCLUDECOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BLOCKINCLUDECOLOR",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Sets the highlight colour for instances eligible for block conversion.",
+      "steps": "Enter BLOCKINCLUDECOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BLOCKTARGETCOLOR",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Sets the highlight colour for the target instance used to create a block definition.",
+      "steps": "Enter BLOCKTARGETCOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2026"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ACTIVITYINSIGHTSSTATE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Indicates whether the Activity Insights palette is open or closed.",
+      "steps": "Enter ACTIVITYINSIGHTSSTATE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ACTIVITYINSIGHTSSUPPORT",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Enables or disables Activity Insights functionality where supported.",
+      "steps": "Enter ACTIVITYINSIGHTSSUPPORT at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "AUTOPLACEMENT",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls whether placement suggestions appear when inserting a block.",
+      "steps": "Enter AUTOPLACEMENT at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BLOCKCREATEMODE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls the behaviour of selected objects after creating a block.",
+      "steps": "Enter BLOCKCREATEMODE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COUNTCHECK",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls error checking for the Count feature.",
+      "steps": "Enter COUNTCHECK at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COUNTCOLOR",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Sets the highlight colour used for counted objects.",
+      "steps": "Enter COUNTCOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "REVCLOUDPROPERTIES",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls approximate chord length for revision cloud arcs.",
+      "steps": "Enter REVCLOUDPROPERTIES at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "TRIMEXTENDMODE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls the default input mode used by TRIM and EXTEND.",
+      "steps": "Enter TRIMEXTENDMODE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2025"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SETVAR",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Lists or changes values of AutoCAD system variables.",
+      "steps": "Enter SETVAR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
+      "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024"
+      ],
+      "availability": "Release-specific reference for AutoCAD 2024; verify availability in the exact edition and update.",
+      "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "verifiedOn": "2026-12-14"
     }
   ],
   "commandIndexNote": "Quick-reference records are not all full tutorials. Commands, Express Tools, aliases, keyboard shortcuts, system variables and custom macros are separate inventories. Verify product/platform availability in Autodesk Help."
