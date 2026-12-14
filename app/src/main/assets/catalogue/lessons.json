@@ -13,7 +13,7 @@
     "2026",
     "2027"
   ],
-  "note": "Shared command fundamentals are presented across the selected releases. Release-specific feature entries must be checked against the installed product, platform and update. This catalogue is educational, not an executable CAD command engine.",
+  "note": "Offline reference library for AutoCAD desktop releases 2024–2027. Shared workflows and release-tagged features are separated. This is a growing educational catalogue, not a claim to list every command, alias, shortcut, system variable, toolset or platform feature. Always check the exact product, edition, platform and update.",
   "lessons": [
     {
       "name": "LINE",
@@ -6288,7 +6288,1595 @@
       "sourceTitle": "Autodesk New AutoCAD Commands and System Variables Reference",
       "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "XLINE",
+      "category": "Draw",
+      "purpose": "Draws a line that continues forever in both directions.",
+      "steps": "1) Start XLINE; 2) Choose a point; 3) Choose another point to set its direction.",
+      "whenNotToUse": "Do not use it when you need a line with a fixed start and end.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "RAY",
+      "category": "Draw",
+      "purpose": "Draws a line that starts at one point and continues forever in one direction.",
+      "steps": "1) Start RAY; 2) Pick the start point; 3) Pick a second point for its direction.",
+      "whenNotToUse": "Use LINE when the line must stop at a fixed point.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "DONUT",
+      "category": "Draw",
+      "purpose": "Draws a filled ring or a solid circle.",
+      "steps": "1) Start DONUT; 2) Enter inside diameter; 3) Enter outside diameter; 4) Pick the centre points.",
+      "whenNotToUse": "Use CIRCLE if you need a simple circle outline.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "MLINE",
+      "category": "Draw",
+      "purpose": "Draws two or more parallel line parts at the same time.",
+      "steps": "1) Start MLINE; 2) Choose a start point; 3) Add more points; 4) Press Enter to finish.",
+      "whenNotToUse": "Set the multline style and scale before using it for wall work.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "POLYGON",
+      "category": "Draw",
+      "purpose": "Draws a regular shape with equal sides, such as a triangle or hexagon.",
+      "steps": "1) Start POLYGON; 2) Enter the number of sides; 3) Choose centre or edge; 4) Set the size.",
+      "whenNotToUse": "Use PLINE for a shape with different side lengths.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "WIPEOUT",
+      "category": "Draw",
+      "purpose": "Hides objects behind a filled mask area.",
+      "steps": "1) Start WIPEOUT; 2) Pick boundary points; 3) Close the boundary.",
+      "whenNotToUse": "Use carefully because it can hide drawing details.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "DRAWORDER",
+      "category": "Modify",
+      "purpose": "Changes which objects appear in front of or behind other objects.",
+      "steps": "1) Start DRAWORDER; 2) Select objects; 3) Choose Front, Back or another order option.",
+      "whenNotToUse": "It changes display order, not object position.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "REVERSE",
+      "category": "Modify",
+      "purpose": "Reverses the direction of a line, polyline or other supported curve.",
+      "steps": "1) Start REVERSE; 2) Select the object; 3) Press Enter.",
+      "whenNotToUse": "It changes direction, not the object's location.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "TEXT",
+      "category": "Annotation",
+      "purpose": "Adds a single-line text label.",
+      "steps": "1) Start TEXT; 2) Set the start point and height; 3) Set rotation; 4) Type the words.",
+      "whenNotToUse": "Use MTEXT for paragraphs or text with several lines.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "DIM",
+      "category": "Annotation",
+      "purpose": "Creates dimensions using the dimension type you choose.",
+      "steps": "1) Start DIM; 2) Select the points or object; 3) Place the dimension; 4) Press Enter to finish.",
+      "whenNotToUse": "Check dimension style and drawing scale before adding many dimensions.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "TABLE",
+      "category": "Annotation",
+      "purpose": "Creates a table with rows and columns in the drawing.",
+      "steps": "1) Start TABLE; 2) Set rows and columns; 3) Set cell size; 4) Enter the data.",
+      "whenNotToUse": "Use a spreadsheet when the data needs complex calculations.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "FIELD",
+      "category": "Annotation",
+      "purpose": "Adds text that can show drawing information or values that update when supported fields are refreshed.",
+      "steps": "1) Start FIELD; 2) Choose a field type; 3) Choose its format; 4) Place it in text.",
+      "whenNotToUse": "A field may need an update or regeneration to show the latest value.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "TOLERANCE",
+      "category": "Annotation",
+      "purpose": "Adds a geometric tolerance frame to show an allowed variation.",
+      "steps": "1) Start TOLERANCE; 2) Set the symbol and values; 3) Place the frame.",
+      "whenNotToUse": "Use it only when the design or engineering standard requires it.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "REVCLOUD",
+      "category": "Annotation",
+      "purpose": "Draws a cloud shape around an area that needs attention or revision.",
+      "steps": "1) Start REVCLOUD; 2) Choose a drawing method; 3) Trace around the area; 4) Finish.",
+      "whenNotToUse": "Do not use it as a replacement for a formal revision note.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "LAYLOCK",
+      "category": "Layers",
+      "purpose": "Locks the layer of a selected object to help prevent changes.",
+      "steps": "1) Start LAYLOCK; 2) Select an object; 3) Confirm the layer is locked.",
+      "whenNotToUse": "Locked layers are not suitable for objects you need to edit now.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "LAYWALK",
+      "category": "Layers",
+      "purpose": "Lets you review objects one layer at a time.",
+      "steps": "1) Start LAYWALK; 2) Choose a layer in the list; 3) Review its objects; 4) Close the tool.",
+      "whenNotToUse": "Use it to inspect layers, not to change object geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "XATTACH",
+      "category": "Blocks",
+      "purpose": "Attaches another drawing as an external reference.",
+      "steps": "1) Start XATTACH; 2) Choose a DWG file; 3) Set insertion, scale and rotation; 4) Place it.",
+      "whenNotToUse": "Use INSERT when you want to bring drawing content into the current file as a block.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "XCLIP",
+      "category": "Blocks",
+      "purpose": "Hides parts of an external reference or block outside a boundary.",
+      "steps": "1) Start XCLIP; 2) Select the reference; 3) Create or choose a boundary; 4) Confirm.",
+      "whenNotToUse": "The hidden part is clipped from view, not deleted from the source drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "REFEDIT",
+      "category": "Blocks",
+      "purpose": "Edits a block or external reference while it is shown in the current drawing.",
+      "steps": "1) Start REFEDIT; 2) Select the reference; 3) Edit the allowed objects; 4) Save or discard changes.",
+      "whenNotToUse": "Use it carefully because the source reference may be changed.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ID",
+      "category": "Inquiry",
+      "purpose": "Shows the exact X, Y and Z coordinates of a point.",
+      "steps": "1) Start ID; 2) Pick a point; 3) Read the coordinates in the command line.",
+      "whenNotToUse": "Use LIST when you need details about an object.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "LIST",
+      "category": "Inquiry",
+      "purpose": "Shows details about selected drawing objects.",
+      "steps": "1) Start LIST; 2) Select an object; 3) Press Enter; 4) Read its properties.",
+      "whenNotToUse": "It reports information; it does not edit the object.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "MEASUREGEOM",
+      "category": "Inquiry",
+      "purpose": "Measures distances, radius, angle, area and volume using one tool.",
+      "steps": "1) Start MEASUREGEOM; 2) Choose a measurement type; 3) Select points or objects; 4) Read the result.",
+      "whenNotToUse": "Choose the correct measurement type before selecting.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "MASSPROP",
+      "category": "Inquiry",
+      "purpose": "Reports volume, area, centre of gravity and other mass properties for supported 3D solids or regions.",
+      "steps": "1) Start MASSPROP; 2) Select a solid or region; 3) Press Enter; 4) Read the report.",
+      "whenNotToUse": "It is not a substitute for checking material density or engineering assumptions.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "QSAVE",
+      "category": "Files",
+      "purpose": "Saves changes to the current drawing file.",
+      "steps": "1) Type QSAVE; 2) Press Enter; 3) Wait for the save to finish.",
+      "whenNotToUse": "If the drawing has never been named, AutoCAD may ask for a file name.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SAVEAS",
+      "category": "Files",
+      "purpose": "Saves the drawing with a new name, location or file type.",
+      "steps": "1) Start SAVEAS; 2) Choose a folder; 3) Enter a file name; 4) Choose the file type; 5) Save.",
+      "whenNotToUse": "Check the file format before sending the drawing to another person.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "OPEN",
+      "category": "Files",
+      "purpose": "Opens an existing drawing file.",
+      "steps": "1) Start OPEN; 2) Choose the drawing; 3) Open it; 4) Check for missing references.",
+      "whenNotToUse": "Do not overwrite the original file when testing an unfamiliar drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "NEW",
+      "category": "Files",
+      "purpose": "Starts a new drawing using a template.",
+      "steps": "1) Start NEW; 2) Choose a template; 3) Begin the new drawing.",
+      "whenNotToUse": "Choose a template with the correct units and drawing standard.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "EXPORT",
+      "category": "Output",
+      "purpose": "Exports drawing information to another supported file format.",
+      "steps": "1) Start EXPORT; 2) Choose a format; 3) Set file name and options; 4) Export.",
+      "whenNotToUse": "Check the target format because some drawing data may not transfer.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PUBLISH",
+      "category": "Output",
+      "purpose": "Prints or exports several sheets together.",
+      "steps": "1) Start PUBLISH; 2) Add or choose sheets; 3) Set output options; 4) Publish.",
+      "whenNotToUse": "Check every sheet and page setup before publishing a full set.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "REGENALL",
+      "category": "View",
+      "purpose": "Refreshes the display in all viewports.",
+      "steps": "1) Type REGENALL; 2) Press Enter; 3) Wait for all views to refresh.",
+      "whenNotToUse": "Use it when several viewports need a refresh.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PLAN",
+      "category": "View",
+      "purpose": "Looks straight down at the current coordinate plane.",
+      "steps": "1) Start PLAN; 2) Choose Current UCS or another option; 3) Review the view.",
+      "whenNotToUse": "It changes the view direction, not the model itself.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SWEEP",
+      "category": "3D",
+      "purpose": "Moves a profile along a path to create a 3D shape.",
+      "steps": "1) Start SWEEP; 2) Select the profile; 3) Select the path; 4) Review alignment; 5) Confirm.",
+      "whenNotToUse": "Use a clean path and a suitable profile.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "LOFT",
+      "category": "3D",
+      "purpose": "Creates a 3D form between two or more cross-section shapes.",
+      "steps": "1) Start LOFT; 2) Select sections in order; 3) Choose guide or path options if needed; 4) Confirm.",
+      "whenNotToUse": "Sections should be selected in the correct order.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SLICE",
+      "category": "3D",
+      "purpose": "Cuts a 3D solid into parts using a cutting plane or surface.",
+      "steps": "1) Start SLICE; 2) Select the solid; 3) Define the cutting plane; 4) Choose which side to keep.",
+      "whenNotToUse": "Check the cutting plane before accepting.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SHELL",
+      "category": "3D",
+      "purpose": "Makes a hollow 3D solid by removing selected faces and setting wall thickness.",
+      "steps": "1) Start SOLIDEDIT; 2) Choose Body then Shell; 3) Select faces to remove; 4) Enter thickness.",
+      "whenNotToUse": "Very small thickness values may fail on tight geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "FILLETEDGE",
+      "category": "3D",
+      "purpose": "Rounds the edge of a 3D solid.",
+      "steps": "1) Start FILLETEDGE; 2) Select edges; 3) Set the radius; 4) Preview and confirm.",
+      "whenNotToUse": "Check the radius; a large radius may fail.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "VISUALSTYLES",
+      "category": "3D",
+      "purpose": "Changes how 3D objects are shown, such as wireframe or shaded views.",
+      "steps": "1) Start VISUALSTYLES; 2) Choose a style; 3) Review the model display.",
+      "whenNotToUse": "Visual styles change the display, not the model geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=%2A",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CELTSCALE",
+      "category": "Settings",
+      "purpose": "Sets the linetype scale for new objects.",
+      "steps": "Enter CELTSCALE and set the value before drawing new objects.",
+      "whenNotToUse": "It affects new objects, not every existing object.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PSLTSCALE",
+      "category": "Settings",
+      "purpose": "Controls linetype scaling in paper-space viewports.",
+      "steps": "Enter PSLTSCALE; review the value; set the required mode; run REGENALL.",
+      "whenNotToUse": "Check model and paper-space appearance after changing it.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "MSLTSCALE",
+      "category": "Settings",
+      "purpose": "Controls linetype display scaling in model space based on annotation scale.",
+      "steps": "Enter MSLTSCALE; review its value; change only if your drawing standard requires it.",
+      "whenNotToUse": "It is not the same as LTSCALE.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "AUNITS",
+      "category": "Settings",
+      "purpose": "Sets the display format for angles.",
+      "steps": "Enter AUNITS; choose the angle format; check the displayed angle.",
+      "whenNotToUse": "It changes angle display, not the geometry.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "AUPREC",
+      "category": "Settings",
+      "purpose": "Sets the number of decimal places shown for angles.",
+      "steps": "Enter AUPREC; choose a precision; check an angle value.",
+      "whenNotToUse": "It changes display precision only.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "MEASUREMENT",
+      "category": "Settings",
+      "purpose": "Chooses metric or imperial hatch and linetype definitions for the drawing.",
+      "steps": "Enter MEASUREMENT; choose the required measurement system; reload definitions if needed.",
+      "whenNotToUse": "Do not confuse it with changing the geometry units.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PICKADD",
+      "category": "Settings",
+      "purpose": "Controls how new selections are added to an existing selection set.",
+      "steps": "Enter PICKADD; review the current setting; test selecting more than one object.",
+      "whenNotToUse": "Changing it can make selection feel different.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "PICKAUTO",
+      "category": "Settings",
+      "purpose": "Controls automatic window selection when you pick in an empty area.",
+      "steps": "Enter PICKAUTO; review its value; test clicking in empty space.",
+      "whenNotToUse": "Do not change it if you are still learning selection windows.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "POLARMODE",
+      "category": "Settings",
+      "purpose": "Controls Polar Tracking angle settings.",
+      "steps": "Enter POLARMODE; review the angle increments; test with Polar Tracking.",
+      "whenNotToUse": "Use the angle increments that match the task.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SNAPUNIT",
+      "category": "Settings",
+      "purpose": "Sets the spacing used by Snap mode.",
+      "steps": "Enter SNAPUNIT; set the X and Y spacing; test cursor movement.",
+      "whenNotToUse": "Choose spacing that fits the drawing scale.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "UCSICON",
+      "category": "Settings",
+      "purpose": "Controls the display of the UCS icon.",
+      "steps": "Enter UCSICON; choose the display option; check the drawing area.",
+      "whenNotToUse": "It changes the icon display, not the coordinate system itself.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "TILEMODE",
+      "category": "Settings",
+      "purpose": "Controls whether the drawing is in model-tab mode or paper-space layout mode.",
+      "steps": "Enter TILEMODE; read the current value; use the Model and Layout tabs for normal switching.",
+      "whenNotToUse": "Do not change it without understanding model space and layouts.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CMDDIA",
+      "category": "Settings",
+      "purpose": "Controls dialog boxes for some commands.",
+      "steps": "Enter CMDDIA; set the required mode; test the command again.",
+      "whenNotToUse": "Some commands may use command-line prompts when dialogs are off.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "SELECTIONCYCLING",
+      "category": "Settings",
+      "purpose": "Controls the selection list when objects overlap.",
+      "steps": "Enter SELECTIONCYCLING; enable it when overlapping objects are hard to select.",
+      "whenNotToUse": "Turn it off if the selection list becomes distracting.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "HIGHLIGHT",
+      "category": "Settings",
+      "purpose": "Controls highlighting of selected objects.",
+      "steps": "Enter HIGHLIGHT; review its value; test selecting an object.",
+      "whenNotToUse": "It affects display feedback, not the selection itself.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "GRIPS",
+      "category": "Settings",
+      "purpose": "Controls whether grips appear on selected objects.",
+      "steps": "Enter GRIPS; set the required mode; select an object to test.",
+      "whenNotToUse": "Grips can be useful, but too many may slow work in a complex drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "FRAME",
+      "category": "Settings",
+      "purpose": "Controls display of frames around attached images, underlays and wipeouts in supported workflows.",
+      "steps": "Enter FRAME; review the value; use IMAGEFRAME or related controls when you need a specific object type.",
+      "whenNotToUse": "Do not assume one frame setting controls every object in every release.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B343ABDE-6FD8-4BC6-BD6B-E40DCE7D3332.htm",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "F6",
+      "alias": "F6",
+      "category": "Shortcuts",
+      "purpose": "Turns Dynamic UCS on or off in supported AutoCAD desktop versions.",
+      "steps": "Press F6 to toggle Dynamic UCS.",
+      "whenNotToUse": "Availability and behaviour can differ by product and version.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=GUID-ACAA0279-047D-458E-889F-60BBFDD40489",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+0",
+      "category": "Shortcuts",
+      "purpose": "Turns Clean Screen mode on or off.",
+      "steps": "Press Ctrl+0 to hide or show selected interface panels.",
+      "whenNotToUse": "It does not close the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+A",
+      "category": "Shortcuts",
+      "purpose": "Selects all selectable objects in the current drawing area.",
+      "steps": "Press Ctrl+A when a command is not asking for a different selection.",
+      "whenNotToUse": "Check locked and frozen layers if some objects are not selected.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+X",
+      "category": "Shortcuts",
+      "purpose": "Cuts selected objects to the clipboard.",
+      "steps": "Select objects; press Ctrl+X; paste them where needed.",
+      "whenNotToUse": "The selected objects are removed from the current drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+N",
+      "category": "Shortcuts",
+      "purpose": "Starts a new drawing.",
+      "steps": "Press Ctrl+N and choose a template if asked.",
+      "whenNotToUse": "Choose the correct template and units.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+SHIFT+S",
+      "category": "Shortcuts",
+      "purpose": "Opens Save As.",
+      "steps": "Press Ctrl+Shift+S; choose a folder, name and file type; save.",
+      "whenNotToUse": "Check the selected file type before confirming.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+J",
+      "category": "Shortcuts",
+      "purpose": "Repeats the previous command in supported AutoCAD desktop workflows.",
+      "steps": "Press Ctrl+J to repeat the last command.",
+      "whenNotToUse": "You can also press Enter or Space in many command-line workflows.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+L",
+      "category": "Shortcuts",
+      "purpose": "Turns Ortho mode on or off.",
+      "steps": "Press Ctrl+L to toggle Ortho mode.",
+      "whenNotToUse": "It is not the same as locking a layer.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+G",
+      "category": "Shortcuts",
+      "purpose": "Turns the grid display on or off.",
+      "steps": "Press Ctrl+G to toggle the grid.",
+      "whenNotToUse": "It does not turn Snap mode on or off.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+B",
+      "category": "Shortcuts",
+      "purpose": "Turns Snap mode on or off.",
+      "steps": "Press Ctrl+B to toggle Snap mode.",
+      "whenNotToUse": "It is not the same as Object Snap.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+U",
+      "category": "Shortcuts",
+      "purpose": "Turns Polar Tracking on or off.",
+      "steps": "Press Ctrl+U to toggle Polar Tracking.",
+      "whenNotToUse": "Check angle increments in Drafting Settings.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+W",
+      "category": "Shortcuts",
+      "purpose": "Turns Selection Cycling on or off in supported versions.",
+      "steps": "Press Ctrl+W when overlapping objects are difficult to select.",
+      "whenNotToUse": "The exact shortcut can depend on the current customization.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+R",
+      "category": "Shortcuts",
+      "purpose": "Cycles through viewports in a layout or tiled model view.",
+      "steps": "Press Ctrl+R to move focus between viewports.",
+      "whenNotToUse": "It does not switch between drawing files.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+PAGE UP",
+      "category": "Shortcuts",
+      "purpose": "Moves to the previous layout tab.",
+      "steps": "Press Ctrl+Page Up to select the previous layout.",
+      "whenNotToUse": "It works when layout tabs are available.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CTRL+PAGE DOWN",
+      "category": "Shortcuts",
+      "purpose": "Moves to the next layout tab.",
+      "steps": "Press Ctrl+Page Down to select the next layout.",
+      "whenNotToUse": "It works when layout tabs are available.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Core learning reference for AutoCAD desktop. Check the selected release and edition for exact options.",
+      "sourceTitle": "Autodesk AutoCAD Help — command and feature reference",
+      "sourceUrl": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-B6A9C126-230D-47F5-8973-464BC80E3736",
+      "verifiedOn": "2026-12-14"
     }
   ],
-  "commandIndexNote": "Quick-reference records are not all full tutorials. Commands, Express Tools, aliases, keyboard shortcuts, system variables and custom macros are separate inventories. Verify product/platform availability in Autodesk Help."
+  "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
 }
