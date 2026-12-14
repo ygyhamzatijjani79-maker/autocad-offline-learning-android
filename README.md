@@ -7,21 +7,22 @@ An educational reference and visual simulator, **not** an AutoCAD clone or CAD e
 
 ## Included in this development milestone
 - Kotlin + Jetpack Compose Android application
-- Dark AutoCAD-inspired dashboard and navigation
+- Redesigned premium AutoCAD-inspired dashboard: branded header, release selector, CAD/architecture hero banner, search field, eight category tiles, featured lesson panel and five-tab navigation
 - Version selector for AutoCAD 2024, 2025, 2026 and 2027, plus an all-versions view
 - Shared command lessons and release-tagged feature lessons
 - Search and category filters
 - Lesson details: purpose, steps, interface location, when not to use, limitations, common notes and troubleshooting
 - Vector-rendered visual workspace with selectable ribbon tabs, simulated command prompts, status toggles and a properties-palette preview
-- 140 bundled lesson entries in `app/src/main/assets/catalogue/lessons.json`, loaded locally at runtime
+- 237 bundled offline catalogue entries in `app/src/main/assets/catalogue/lessons.json`, including 97 additional Autodesk 2027 command-reference entries added in this milestone
 - Search across command names, aliases, descriptions, steps and troubleshooting text
-- Categories for drawing, modification, layers, annotation, settings, blocks, files, inquiry, selection, layouts, 3D, keyboard shortcuts and release updates
+- Categories for drawing, modification, layers, annotation, settings, blocks, files, inquiry, selection, layouts, 3D, keyboard shortcuts, customization, 2D constraints, interface utilities and release updates
+- Hardware Back handling for returning from lesson and secondary screens
 - Dashboard lesson count updates with the selected version filter
 - No INTERNET permission in the Android manifest
 - GitHub Actions workflow to build and publish a debug APK artifact
 
 ## Accuracy and scope
-The current content milestone contains 140 lessons, including common drafting/modification workflows, layer management, dimensions, selection, layouts, plotting, PDF/file handling, 3D modelling, 27 Windows keyboard/function-key references, 17 system-variable references and selected release highlights. It is not yet an exhaustive reference for every command, system variable, menu, ribbon control, specialized toolset or platform. See [content policy](docs/content-policy.md) and [version coverage](docs/version-coverage.md). Release-specific behaviour must be verified against the exact product, platform and update.
+The current content milestone contains 237 offline entries: guided lessons, 97 additional command quick references, Windows keyboard/function-key references, system-variable references and selected release highlights. The quick-reference records are not all full tutorials. This is not yet an exhaustive reference for every AutoCAD command, system variable, alias, menu, ribbon control, Express Tool, specialized toolset or platform. Command aliases and shortcuts can be customized; do not interpret the inventory as a claim of 5,000 built-in shortcuts. See [content policy](docs/content-policy.md) and [version coverage](docs/version-coverage.md). Release-specific behaviour must be verified against the exact product, platform and update.
 
 ## Build
 Open the project in Android Studio, use JDK 17 and Gradle 8.9, then run:
