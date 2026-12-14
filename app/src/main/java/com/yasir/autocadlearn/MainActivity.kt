@@ -200,7 +200,7 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     val context = androidx.compose.ui.platform.LocalContext.current
     var bookmarks by remember { mutableStateOf(readLessonSet(context, BOOKMARKS_KEY)) }
     var completed by remember { mutableStateOf(readLessonSet(context, COMPLETED_KEY)) }
-    val categories = listOf("All", "Saved", "Completed", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates")
+    val categories = listOf("All", "Saved", "Completed", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates", "Customization", "2D Constraints", "Utilities", "Interface")
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
         (category == "All" || (category == "Saved" && it.command in bookmarks) || (category == "Completed" && it.command in completed) || it.category == category) &&
@@ -485,7 +485,7 @@ private fun LibraryScreen(
         SearchBox(query, onQuery)
         Spacer(Modifier.height(10.dp))
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-            listOf("All", "Saved", "Completed", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates").forEach { item ->
+            listOf("All", "Saved", "Completed", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates", "Customization", "2D Constraints", "Utilities", "Interface").forEach { item ->
                 FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
             }
         }
