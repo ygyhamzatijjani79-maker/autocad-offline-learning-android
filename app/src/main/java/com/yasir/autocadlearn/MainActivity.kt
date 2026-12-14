@@ -27,6 +27,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.border
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -268,22 +270,38 @@ private fun VersionSelector(selected: String, onSelect: (String) -> Unit) {
 
 @Composable
 private fun Header() {
-    Row(
-        Modifier.fillMaxWidth().background(Panel).padding(horizontal = 18.dp, vertical = 16.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Box(Modifier.size(38.dp).background(Red, RoundedCornerShape(10.dp)), contentAlignment = Alignment.Center) {
-            Text("A", color = White, fontWeight = FontWeight.Black, fontSize = 25.sp)
+    Row(Modifier.fillMaxWidth().background(Color(0xFF080B10)).padding(horizontal = 18.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(48.dp).background(Red, RoundedCornerShape(13.dp)), contentAlignment = Alignment.Center) {
+            Text("A", color = White, fontWeight = FontWeight.Black, fontSize = 34.sp)
         }
-        Spacer(Modifier.width(11.dp))
+        Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
-            Text("AUTOCAD", color = White, fontWeight = FontWeight.Black, letterSpacing = 1.5.sp, fontSize = 17.sp)
-            Text("COMPLETE LEARNING GUIDE", color = Muted, fontSize = 9.sp, letterSpacing = 1.1.sp)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Auto", color = White, fontWeight = FontWeight.Bold, fontSize = 21.sp)
+                Text("CAD", color = Red, fontWeight = FontWeight.Black, fontSize = 21.sp)
+            }
+            Text("COMPLETE LEARNING GUIDE", color = Muted, fontSize = 8.sp, letterSpacing = 1.2.sp)
+            Text("Learn  •  Practice  •  Master", color = White, fontSize = 10.sp)
         }
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.size(7.dp).background(Green, RoundedCornerShape(50)))
-            Spacer(Modifier.width(5.dp))
-            Text("OFFLINE", color = Green, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+        Column(horizontalAlignment = Alignment.End) {
+            Row(Modifier.background(Color(0xFF10251F), RoundedCornerShape(30.dp)).padding(horizontal = 10.dp, vertical = 7.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text("●", color = Green, fontSize = 10.sp); Spacer(Modifier.width(5.dp))
+                Text("100% OFFLINE", color = Green, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+            }
+            Text("LEARNING GUIDE", color = Muted, fontSize = 8.sp, modifier = Modifier.padding(top = 5.dp))
+        }
+    }
+}
+
+@Composable
+private fun VersionSelector(selected: String, onSelect: (String) -> Unit) {
+    Row(Modifier.fillMaxWidth().background(Color(0xFF101318)).horizontalScroll(rememberScrollState()).padding(horizontal = 14.dp, vertical = 9.dp), horizontalArrangement = Arrangement.spacedBy(7.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text("VERSION", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+        listOf("All", "2024", "2025", "2026", "2027").forEach { version ->
+            val active = selected == version
+            Box(Modifier.border(1.dp, if (active) Red else Color(0xFF454B56), RoundedCornerShape(10.dp)).background(if (active) Red else Color.Transparent, RoundedCornerShape(10.dp)).clickable { onSelect(version) }.padding(horizontal = 17.dp, vertical = 9.dp)) {
+                Text(version, color = White, fontSize = 13.sp, fontWeight = if (active) FontWeight.Bold else FontWeight.Medium)
+            }
         }
     }
 }
@@ -422,21 +440,13 @@ private fun CadThumbnail(modifier: Modifier = Modifier) {
 
 @Composable
 private fun SearchBox(value: String, onValue: (String) -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(12.dp)).padding(horizontal = 14.dp, vertical = 13.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Text("⌕", color = Muted, fontSize = 20.sp)
-        Spacer(Modifier.width(9.dp))
-        BasicTextField(
-            value = value, onValueChange = onValue, singleLine = true,
-            textStyle = androidx.compose.ui.text.TextStyle(color = White, fontSize = 14.sp),
-            modifier = Modifier.weight(1f),
-            decorationBox = { inner ->
-                if (value.isEmpty()) Text("Search commands, tools, shortcuts...", color = Muted, fontSize = 13.sp)
-                inner()
-            }
-        )
+    Row(Modifier.fillMaxWidth().height(48.dp).background(Panel2, RoundedCornerShape(13.dp)).border(1.dp, Color(0xFF454B56), RoundedCornerShape(13.dp)).padding(start = 13.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text("⌕", color = Muted, fontSize = 23.sp); Spacer(Modifier.width(9.dp))
+        BasicTextField(value = value, onValueChange = onValue, singleLine = true, textStyle = androidx.compose.ui.text.TextStyle(color = White, fontSize = 13.sp), modifier = Modifier.weight(1f), decorationBox = { inner ->
+            if (value.isEmpty()) Text("Search tools, commands or tutorials...", color = Muted, fontSize = 11.sp)
+            inner()
+        })
+        Box(Modifier.fillMaxHeight().width(50.dp).background(Red), contentAlignment = Alignment.Center) { Text("⌕", color = White, fontSize = 25.sp, fontWeight = FontWeight.Bold) }
     }
 }
 
@@ -451,13 +461,11 @@ private fun StatCard(label: String, value: String, note: String, modifier: Modif
 
 @Composable
 private fun CategoryCard(icon: String, title: String, subtitle: String, modifier: Modifier, onClick: () -> Unit) {
-    Column(
-        modifier.fillMaxWidth().background(Panel, RoundedCornerShape(12.dp)).clickable(onClick = onClick).padding(13.dp)
-    ) {
-        Text(icon, color = Red, fontSize = 21.sp, fontWeight = FontWeight.Bold)
-        Spacer(Modifier.height(5.dp))
-        Text(title, color = White, fontSize = 13.sp, fontWeight = FontWeight.Bold)
-        Text(subtitle, color = Muted, fontSize = 10.sp)
+    Column(modifier.height(96.dp).background(Color(0xFF191D24), RoundedCornerShape(11.dp)).border(1.dp, Color(0xFF454B56), RoundedCornerShape(11.dp)).clickable(onClick = onClick).padding(horizontal = 5.dp, vertical = 8.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+        Text(icon, color = Red, fontSize = 20.sp, fontWeight = FontWeight.Black)
+        Spacer(Modifier.height(4.dp))
+        Text(title, color = White, fontSize = 9.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        Text(subtitle, color = Muted, fontSize = 7.sp, maxLines = 2, lineHeight = 9.sp)
     }
 }
 
@@ -765,15 +773,18 @@ private fun SettingsScreen(selectedVersion: String) {
 
 @Composable
 private fun BottomBar(current: String, onSelect: (String) -> Unit) {
-    Row(Modifier.fillMaxWidth().background(Panel).navigationBarsPadding().padding(vertical = 9.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
-        listOf("Home", "Library", "Workspace", "Settings").forEach { item ->
-            Column(Modifier.clickable { onSelect(item) }.padding(horizontal = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(
-                    when (item) { "Home" -> "⌂"; "Library" -> "▤"; "Workspace" -> "▦"; else -> "⚙" },
-                    color = if (current == item) Red else Muted, fontSize = 18.sp
-                )
-                Text(item, color = if (current == item) White else Muted, fontSize = 9.sp)
+    val items = listOf(Triple("Home", "⌂", "Home"), Triple("Library", "▤", "My Learning"), Triple("Favorites", "★", "Favorites"), Triple("History", "◷", "History"), Triple("Settings", "▦", "About"))
+    Row(Modifier.fillMaxWidth().background(Color(0xFF11151C)).navigationBarsPadding().padding(top = 7.dp, bottom = 5.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
+        items.forEach { (tab, glyph, label) ->
+            Column(Modifier.weight(1f).clickable { onSelect(tab) }.padding(vertical = 3.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(glyph, color = if (current == tab) Red else Muted, fontSize = 21.sp)
+                Text(label, color = if (current == tab) White else Muted, fontSize = 8.sp, maxLines = 1)
+                Spacer(Modifier.height(3.dp))
+                Box(Modifier.width(34.dp).height(2.dp).background(if (current == tab) Red else Color.Transparent, RoundedCornerShape(2.dp)))
             }
         }
     }
+}
+
+
 }
