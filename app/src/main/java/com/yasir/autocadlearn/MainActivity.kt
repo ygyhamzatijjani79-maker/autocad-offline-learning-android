@@ -411,6 +411,48 @@ private fun SearchBox(value:String,onValue:(String)->Unit) {
 }
 
 @Composable
+private fun CategoryCard(icon:String,title:String,subtitle:String,modifier:Modifier,onClick:()->Unit) {
+    Column(modifier.height(112.dp).background(Color(0xFF191D24),RoundedCornerShape(11.dp)).border(1.dp,Color(0xFF454B56),RoundedCornerShape(11.dp)).clickable(onClick=onClick).padding(horizontal=5.dp,vertical=8.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.Center) {
+        Text(icon,color=Red,fontSize=23.sp,fontWeight=FontWeight.Black)
+        Spacer(Modifier.height(5.dp))
+        Text(title,color=White,fontSize=10.sp,fontWeight=FontWeight.Bold,maxLines=1)
+        Text(subtitle,color=Muted,fontSize=8.sp,maxLines=2,lineHeight=10.sp)
+    }
+}
+
+@Composable
+private fun CadThumbnail(modifier:Modifier=Modifier) {
+    Column(modifier.background(Color(0xFF080D16),RoundedCornerShape(9.dp)).border(1.dp,Color(0xFF454B56),RoundedCornerShape(9.dp)).padding(5.dp)) {
+        Row(Modifier.fillMaxWidth().background(Color(0xFF202B3A)).padding(4.dp),horizontalArrangement=Arrangement.spacedBy(4.dp)) {
+            listOf("Home","Insert","Annotate","View").forEach{Text(it,color=White,fontSize=6.sp)}
+        }
+        Canvas(Modifier.weight(1f).fillMaxWidth()) {
+            val cell=16f
+            for(x in 0..(size.width/cell).toInt())drawLine(Color(0x223C75A8),Offset(x*cell,0f),Offset(x*cell,size.height),.6f)
+            for(y in 0..(size.height/cell).toInt())drawLine(Color(0x223C75A8),Offset(0f,y*cell),Offset(size.width,y*cell),.6f)
+            val p=Path().apply {
+                moveTo(size.width*.12f,size.height*.18f);lineTo(size.width*.86f,size.height*.18f);lineTo(size.width*.86f,size.height*.82f);lineTo(size.width*.12f,size.height*.82f);close()
+                moveTo(size.width*.12f,size.height*.48f);lineTo(size.width*.86f,size.height*.48f)
+                moveTo(size.width*.45f,size.height*.18f);lineTo(size.width*.45f,size.height*.82f)
+                moveTo(size.width*.65f,size.height*.48f);lineTo(size.width*.65f,size.height*.82f)
+            }
+            drawPath(p,Color(0xFFE3EAF2),style=Stroke(2f))
+        }
+        Text("Command: _LINE   Specify first point:",color=Color(0xFFE1E8EF),fontSize=6.sp,modifier=Modifier.fillMaxWidth().background(Color(0xFF252D38)).padding(3.dp))
+    }
+}
+
+@Composable
+private fun LessonRow(lesson:Lesson,onClick:()->Unit) {
+    Row(Modifier.fillMaxWidth().background(Panel,RoundedCornerShape(12.dp)).clickable(onClick=onClick).padding(13.dp),verticalAlignment=Alignment.CenterVertically) {
+        Box(Modifier.size(42.dp).background(Panel2,RoundedCornerShape(9.dp)),contentAlignment=Alignment.Center){Text(lesson.alias,color=Red,fontWeight=FontWeight.Bold,fontSize=13.sp)}
+        Spacer(Modifier.width(12.dp))
+        Column(Modifier.weight(1f)){Text(lesson.command,color=White,fontSize=14.sp,fontWeight=FontWeight.Bold);Text(lesson.title,color=Muted,fontSize=11.sp)}
+        Text("›",color=Muted,fontSize=24.sp)
+    }
+}
+
+@Composable
 private fun LibraryScreen(
     query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
     selectedVersion: String, filtered: List<Lesson>, onSelect: (Lesson) -> Unit
