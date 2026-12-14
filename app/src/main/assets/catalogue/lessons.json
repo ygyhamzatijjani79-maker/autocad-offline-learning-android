@@ -3435,6 +3435,2335 @@
       "purpose": "Controls whether the plan view follows changes to the user coordinate system in the current viewport.",
       "steps": "Inspect UCSFOLLOW when the view unexpectedly changes after switching UCS orientation.",
       "whenNotToUse": "It changes view behaviour; it does not move or rotate existing geometry."
+    },
+    {
+      "name": "3DALIGN",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Aligns objects with other objects in 2D and 3D.",
+      "steps": "This is a quick-reference entry. Type 3DALIGN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DARRAY",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Creates nonassociative rectangular or polar arrays in 3D.",
+      "steps": "This is a quick-reference entry. Type 3DARRAY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DCLIP",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Controls clipping planes in a 3D view.",
+      "steps": "This is a quick-reference entry. Type 3DCLIP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DCORBIT",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Rotates the view in 3D space with continuous motion.",
+      "steps": "This is a quick-reference entry. Type 3DCORBIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DDISTANCE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Starts an interactive 3D view and changes apparent viewing distance.",
+      "steps": "This is a quick-reference entry. Type 3DDISTANCE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DFACE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Creates triangular or quadrilateral 3D face objects.",
+      "steps": "This is a quick-reference entry. Type 3DFACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DFLY",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Navigates a 3D drawing interactively in a flying view.",
+      "steps": "This is a quick-reference entry. Type 3DFLY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DFORBIT",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Rotates a 3D view without constraining roll.",
+      "steps": "This is a quick-reference entry. Type 3DFORBIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DMESH",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Creates a free-form polygon mesh.",
+      "steps": "This is a quick-reference entry. Type 3DMESH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DMOVE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Displays the 3D Move gizmo for directional movement.",
+      "steps": "This is a quick-reference entry. Type 3DMOVE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DOSNAP",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Sets running object snap modes for 3D objects.",
+      "steps": "This is a quick-reference entry. Type 3DOSNAP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DPAN",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Shifts a 3D view without changing viewing direction or magnification.",
+      "steps": "This is a quick-reference entry. Type 3DPAN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DPOLY",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Creates a 3D polyline.",
+      "steps": "This is a quick-reference entry. Type 3DPOLY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DPRINT",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Prepares drawing geometry and settings for 3D printing.",
+      "steps": "This is a quick-reference entry. Type 3DPRINT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DROTATE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Displays the 3D Rotate gizmo.",
+      "steps": "This is a quick-reference entry. Type 3DROTATE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DSCALE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Displays the 3D Scale gizmo.",
+      "steps": "This is a quick-reference entry. Type 3DSCALE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DWALK",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Navigates a 3D drawing interactively in a walking view.",
+      "steps": "This is a quick-reference entry. Type 3DWALK at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "3DZOOM",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Zooms in and out in a perspective view.",
+      "steps": "This is a quick-reference entry. Type 3DZOOM at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ACISIN",
+      "alias": "—",
+      "category": "Files",
+      "purpose": "Imports an ACIS SAT file as supported 3D geometry.",
+      "steps": "This is a quick-reference entry. Type ACISIN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ACISOUT",
+      "alias": "—",
+      "category": "Files",
+      "purpose": "Exports supported solids, regions or bodies to ACIS SAT.",
+      "steps": "This is a quick-reference entry. Type ACISOUT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ADDSELECTED",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Creates a new object using the selected object's type and general properties.",
+      "steps": "This is a quick-reference entry. Type ADDSELECTED at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ADJUST",
+      "alias": "—",
+      "category": "Files",
+      "purpose": "Adjusts fade, contrast and monochrome settings of supported underlays or images.",
+      "steps": "This is a quick-reference entry. Type ADJUST at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ALIGN",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Aligns selected objects using one, two or three point pairs.",
+      "steps": "This is a quick-reference entry. Type ALIGN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ANALYSISCURVATURE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Displays a colour gradient to evaluate surface curvature.",
+      "steps": "This is a quick-reference entry. Type ANALYSISCURVATURE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ANALYSISDRAFT",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Displays a gradient analysis of draft angles on a 3D model.",
+      "steps": "This is a quick-reference entry. Type ANALYSISDRAFT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ANALYSISZEBRA",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Projects stripes onto a 3D model to inspect surface continuity.",
+      "steps": "This is a quick-reference entry. Type ANALYSISZEBRA at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ANIPATH",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Creates an animation path for a camera or view through a 3D model.",
+      "steps": "This is a quick-reference entry. Type ANIPATH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ANNORESET",
+      "alias": "—",
+      "category": "Annotation",
+      "purpose": "Resets alternate scale representations of selected annotative objects.",
+      "steps": "This is a quick-reference entry. Type ANNORESET at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ANNOUPDATE",
+      "alias": "—",
+      "category": "Annotation",
+      "purpose": "Updates annotative objects to match their current styles.",
+      "steps": "This is a quick-reference entry. Type ANNOUPDATE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "APERTURE",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Controls the size of the object snap target box.",
+      "steps": "This is a quick-reference entry. Type APERTURE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "APPLOAD",
+      "alias": "—",
+      "category": "Customization",
+      "purpose": "Loads and unloads supported applications and startup programs.",
+      "steps": "This is a quick-reference entry. Type APPLOAD at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ARCTEXT",
+      "alias": "—",
+      "category": "Annotation",
+      "purpose": "Places text along an arc using Express Tools.",
+      "steps": "This is a quick-reference entry. Type ARCTEXT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ARRAYEDIT",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Edits associative array objects and their source objects.",
+      "steps": "This is a quick-reference entry. Type ARRAYEDIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ARRAYPATH",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Distributes copies along a selected path.",
+      "steps": "This is a quick-reference entry. Type ARRAYPATH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ARRAYPOLAR",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Distributes copies around a centre point or axis.",
+      "steps": "This is a quick-reference entry. Type ARRAYPOLAR at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ARRAYRECT",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Distributes copies in rows, columns and levels.",
+      "steps": "This is a quick-reference entry. Type ARRAYRECT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ATTDISP",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Controls visibility overrides for block attributes.",
+      "steps": "This is a quick-reference entry. Type ATTDISP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ATTEDIT",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Edits attribute information in a block reference.",
+      "steps": "This is a quick-reference entry. Type ATTEDIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ATTEXT",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Extracts block attribute data to a file.",
+      "steps": "This is a quick-reference entry. Type ATTEXT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ATTIPEDIT",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Edits the text value of a selected block attribute.",
+      "steps": "This is a quick-reference entry. Type ATTIPEDIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "ATTREDEF",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Redefines a block and updates associated attributes.",
+      "steps": "This is a quick-reference entry. Type ATTREDEF at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "AUTOCONSTRAIN",
+      "alias": "—",
+      "category": "2D Constraints",
+      "purpose": "Applies geometric constraints to selected objects based on their relationships.",
+      "steps": "This is a quick-reference entry. Type AUTOCONSTRAIN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "AUTOPUBLISH",
+      "alias": "—",
+      "category": "Output",
+      "purpose": "Publishes drawings automatically to configured output locations.",
+      "steps": "This is a quick-reference entry. Type AUTOPUBLISH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BASE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Sets the insertion base point for the current drawing.",
+      "steps": "This is a quick-reference entry. Type BASE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BATTMAN",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Manages attributes in a selected block definition.",
+      "steps": "This is a quick-reference entry. Type BATTMAN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BCOUNT",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Reports the number of instances of each block in a selection or drawing.",
+      "steps": "This is a quick-reference entry. Type BCOUNT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BLOCKPALETTE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Opens the Blocks palette for inserting blocks and drawings.",
+      "steps": "This is a quick-reference entry. Type BLOCKPALETTE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BLOCKREPLACE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Replaces instances of a block with another block using Express Tools.",
+      "steps": "This is a quick-reference entry. Type BLOCKREPLACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BMPOUT",
+      "alias": "—",
+      "category": "Files",
+      "purpose": "Saves selected objects as a bitmap image.",
+      "steps": "This is a quick-reference entry. Type BMPOUT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BREAKATPOINT",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Splits an object into two objects at a specified point.",
+      "steps": "This is a quick-reference entry. Type BREAKATPOINT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BREP",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Removes history from supported 3D solids and composite solids.",
+      "steps": "This is a quick-reference entry. Type BREP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BREPLACE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Replaces selected block references with a different block.",
+      "steps": "This is a quick-reference entry. Type BREPLACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BSAVE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Saves the current block definition in the Block Editor.",
+      "steps": "This is a quick-reference entry. Type BSAVE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BSAVEAS",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Saves a copy of a block definition under a new name.",
+      "steps": "This is a quick-reference entry. Type BSAVEAS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BTABLE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Stores variations of a dynamic block in a Block Properties Table.",
+      "steps": "This is a quick-reference entry. Type BTABLE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BTESTBLOCK",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Opens a test window for previewing a dynamic block.",
+      "steps": "This is a quick-reference entry. Type BTESTBLOCK at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BURST",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Explodes blocks while preserving their layer and converting attribute values to text.",
+      "steps": "This is a quick-reference entry. Type BURST at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BVHIDE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Hides objects in a dynamic block visibility state.",
+      "steps": "This is a quick-reference entry. Type BVHIDE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BVSHOW",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Shows objects in a dynamic block visibility state.",
+      "steps": "This is a quick-reference entry. Type BVSHOW at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "BVSTATE",
+      "alias": "—",
+      "category": "Blocks",
+      "purpose": "Creates, sets or deletes dynamic block visibility states.",
+      "steps": "This is a quick-reference entry. Type BVSTATE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CAL",
+      "alias": "—",
+      "category": "Inquiry",
+      "purpose": "Evaluates mathematical and geometric expressions at the command prompt.",
+      "steps": "This is a quick-reference entry. Type CAL at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CAMERA",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Sets a camera and target to create a perspective view.",
+      "steps": "This is a quick-reference entry. Type CAMERA at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CENTERLINE",
+      "alias": "—",
+      "category": "Annotation",
+      "purpose": "Creates associative centreline geometry for selected lines.",
+      "steps": "This is a quick-reference entry. Type CENTERLINE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CENTERMARK",
+      "alias": "—",
+      "category": "Annotation",
+      "purpose": "Creates a centre mark for a selected circle or arc.",
+      "steps": "This is a quick-reference entry. Type CENTERMARK at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHAMFEREDGE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Bevels edges of 3D solids and surfaces.",
+      "steps": "This is a quick-reference entry. Type CHAMFEREDGE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHANGE",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Changes selected object properties from the command line.",
+      "steps": "This is a quick-reference entry. Type CHANGE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHECKSTANDARDS",
+      "alias": "—",
+      "category": "Utilities",
+      "purpose": "Checks a drawing for standards violations.",
+      "steps": "This is a quick-reference entry. Type CHECKSTANDARDS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHPROP",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Changes properties of selected objects.",
+      "steps": "This is a quick-reference entry. Type CHPROP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CHSPACE",
+      "alias": "—",
+      "category": "Layouts",
+      "purpose": "Moves selected objects between model space and paper space on a layout.",
+      "steps": "This is a quick-reference entry. Type CHSPACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CLEANSCREENON",
+      "alias": "—",
+      "category": "Interface",
+      "purpose": "Hides toolbars and dockable windows to maximize the drawing area.",
+      "steps": "This is a quick-reference entry. Type CLEANSCREENON at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CLEANSCREENOFF",
+      "alias": "—",
+      "category": "Interface",
+      "purpose": "Restores the display state before Clean Screen was enabled.",
+      "steps": "This is a quick-reference entry. Type CLEANSCREENOFF at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CLIP",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Crops supported blocks, xrefs, images, viewports or underlays to a boundary.",
+      "steps": "This is a quick-reference entry. Type CLIP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CLOSE",
+      "alias": "—",
+      "category": "Files",
+      "purpose": "Closes the current drawing.",
+      "steps": "This is a quick-reference entry. Type CLOSE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CLOSEALL",
+      "alias": "—",
+      "category": "Files",
+      "purpose": "Closes all open drawings.",
+      "steps": "This is a quick-reference entry. Type CLOSEALL at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COLOR",
+      "alias": "—",
+      "category": "Settings",
+      "purpose": "Sets the colour for new objects.",
+      "steps": "This is a quick-reference entry. Type COLOR at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COMMANDLINE",
+      "alias": "—",
+      "category": "Interface",
+      "purpose": "Displays the command window.",
+      "steps": "This is a quick-reference entry. Type COMMANDLINE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COMMANDLINEHIDE",
+      "alias": "—",
+      "category": "Interface",
+      "purpose": "Hides the command window.",
+      "steps": "This is a quick-reference entry. Type COMMANDLINEHIDE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COMPARE",
+      "alias": "—",
+      "category": "Utilities",
+      "purpose": "Compares a drawing with the current drawing and highlights differences.",
+      "steps": "This is a quick-reference entry. Type COMPARE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Creates a 3D solid cone.",
+      "steps": "This is a quick-reference entry. Type CONE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONSTRAINTBAR",
+      "alias": "—",
+      "category": "2D Constraints",
+      "purpose": "Shows or hides geometric constraint bars.",
+      "steps": "This is a quick-reference entry. Type CONSTRAINTBAR at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONSTRAINTSETTINGS",
+      "alias": "—",
+      "category": "2D Constraints",
+      "purpose": "Controls display settings for geometric constraints.",
+      "steps": "This is a quick-reference entry. Type CONSTRAINTSETTINGS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONVERTCTB",
+      "alias": "—",
+      "category": "Output",
+      "purpose": "Converts a colour-dependent plot style table to a named plot style table.",
+      "steps": "This is a quick-reference entry. Type CONVERTCTB at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONVERTPOLY",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Converts legacy 2D polylines to optimized lightweight polylines or back.",
+      "steps": "This is a quick-reference entry. Type CONVERTPOLY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONVTOMESH",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Converts supported 3D objects into mesh objects.",
+      "steps": "This is a quick-reference entry. Type CONVTOMESH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONVTONURBS",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Converts 3D solids and surfaces into NURBS surfaces.",
+      "steps": "This is a quick-reference entry. Type CONVTONURBS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONVTOSOLID",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Converts eligible objects to 3D solids.",
+      "steps": "This is a quick-reference entry. Type CONVTOSOLID at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CONVTOSURFACE",
+      "alias": "—",
+      "category": "3D",
+      "purpose": "Converts eligible objects to 3D surfaces.",
+      "steps": "This is a quick-reference entry. Type CONVTOSURFACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COPYBASE",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Copies selected objects to the clipboard using a specified base point.",
+      "steps": "This is a quick-reference entry. Type COPYBASE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COPYCLIP",
+      "alias": "—",
+      "category": "Modify",
+      "purpose": "Copies selected objects to the clipboard.",
+      "steps": "This is a quick-reference entry. Type COPYCLIP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COUNT",
+      "alias": "—",
+      "category": "Inquiry",
+      "purpose": "Counts and highlights instances of a selected object or block.",
+      "steps": "This is a quick-reference entry. Type COUNT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COUNTAREA",
+      "alias": "—",
+      "category": "Inquiry",
+      "purpose": "Defines an area in which to count instances of an object or block.",
+      "steps": "This is a quick-reference entry. Type COUNTAREA at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "COUNTTABLE",
+      "alias": "—",
+      "category": "Inquiry",
+      "purpose": "Inserts a table containing block names and their counts.",
+      "steps": "This is a quick-reference entry. Type COUNTTABLE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CUI",
+      "alias": "—",
+      "category": "Customization",
+      "purpose": "Manages and customizes user interface elements.",
+      "steps": "This is a quick-reference entry. Type CUI at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CUIEXPORT",
+      "alias": "—",
+      "category": "Customization",
+      "purpose": "Exports customized interface settings to a CUIx file.",
+      "steps": "This is a quick-reference entry. Type CUIEXPORT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CUIIMPORT",
+      "alias": "—",
+      "category": "Customization",
+      "purpose": "Imports customization settings from a CUIx file.",
+      "steps": "This is a quick-reference entry. Type CUIIMPORT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CUILOAD",
+      "alias": "—",
+      "category": "Customization",
+      "purpose": "Loads a customization file.",
+      "steps": "This is a quick-reference entry. Type CUILOAD at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
+    },
+    {
+      "name": "CUIUNLOAD",
+      "alias": "—",
+      "category": "Customization",
+      "purpose": "Unloads a customization file.",
+      "steps": "This is a quick-reference entry. Type CUIUNLOAD at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
+      "whenNotToUse": "Do not treat this short index description as a full procedure. Review the complete command documentation and test unfamiliar operations on a copy of the drawing.",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
+      "sourceTitle": "Autodesk AutoCAD 2027 Commands Reference",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=*",
+      "verifiedOn": "2026-12-14"
     }
-  ]
+  ],
+  "commandIndexNote": "Quick-reference records are not all full tutorials. Commands, Express Tools, aliases, keyboard shortcuts, system variables and custom macros are separate inventories. Verify product/platform availability in Autodesk Help."
 }
