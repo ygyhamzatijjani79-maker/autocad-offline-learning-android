@@ -328,8 +328,8 @@ private fun HomeScreen(
             Column(verticalArrangement=Arrangement.spacedBy(8.dp)) {
                 Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                     CategoryCard("›_", "Commands", "All AutoCAD commands", Modifier.weight(1f)) {onCategory("All");onOpenLibrary()}
-                    CategoryCard("🔧", "Tools", "Tools & features", Modifier.weight(1f)) {onCategory("Draw");onOpenLibrary()}
-                    CategoryCard("⌨", "Shortcuts", "Keys & aliases", Modifier.weight(1f)) {onCategory("Shortcuts");onOpenLibrary()}
+                    CategoryCard("⚒", "Tools", "Tools & features", Modifier.weight(1f)) {onCategory("Draw");onOpenLibrary()}
+                    CategoryCard("▤", "Shortcuts", "Keys & aliases", Modifier.weight(1f)) {onCategory("Shortcuts");onOpenLibrary()}
                     CategoryCard("⚙", "Settings", "System settings", Modifier.weight(1f)) {onCategory("Settings");onOpenLibrary()}
                 }
                 Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
@@ -426,7 +426,6 @@ private fun LibraryScreen(
                 FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
             }
         }
-        Text("${filtered.size} lessons", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(vertical = 8.dp))
         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp), contentPadding = PaddingValues(bottom = 16.dp)) {
             items(filtered) { LessonRow(it) { onSelect(it) } }
         }
