@@ -38,6 +38,19 @@ private val White = Color(0xFFF2F3F4)
 private val Muted = Color(0xFF9AA3AA)
 private val Green = Color(0xFF65C99A)
 
+private const val PROGRESS_PREFS = "autocad_learning_progress"
+private const val BOOKMARKS_KEY = "bookmarked_lessons"
+private const val COMPLETED_KEY = "completed_lessons"
+
+private fun readLessonSet(context: Context, key: String): Set<String> =
+    context.getSharedPreferences(PROGRESS_PREFS, Context.MODE_PRIVATE)
+        .getStringSet(key, emptySet())?.toSet() ?: emptySet()
+
+private fun writeLessonSet(context: Context, key: String, values: Set<String>) {
+    context.getSharedPreferences(PROGRESS_PREFS, Context.MODE_PRIVATE)
+        .edit().putStringSet(key, values.toSet()).apply()
+}
+
 data class Lesson(
     val command: String,
     val alias: String,
@@ -181,11 +194,22 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     var selected by remember { mutableStateOf<Lesson?>(null) }
     var tab by remember { mutableStateOf("Home") }
     var selectedVersion by remember { mutableStateOf("2027") }
-    val categories = listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates")
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var bookmarks by remember { mutableStateOf(readLessonSet(context, BOOKMARKS_KEY)) }
+    var completed by remember { mutableStateOf(readLessonSet(context, COMPLETED_KEY)) }
+    val categories = listOf("All", "Saved", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates")
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
-        (category == "All" || it.category == category) &&
+        (category == "All" || (category == "Saved" && it.command in bookmarks) || it.category == category) &&
         (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category, it.note, it.where, it.avoid, it.limitation, it.troubleshooting).plus(it.steps).any { s -> s.contains(query, true) })
+    }
+    fun toggleBookmark(lesson: Lesson) {
+        bookmarks = if (lesson.command in bookmarks) bookmarks - lesson.command else bookmarks + lesson.command
+        writeLessonSet(context, BOOKMARKS_KEY, bookmarks)
+    }
+    fun toggleCompleted(lesson: Lesson) {
+        completed = if (lesson.command in completed) completed - lesson.command else completed + lesson.command
+        writeLessonSet(context, COMPLETED_KEY, completed)
     }
 
     MaterialTheme(colorScheme = darkColorScheme(
@@ -197,7 +221,7 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
                 Header()
                 VersionSelector(selectedVersion) { selectedVersion = it }
                 when {
-                    selected != null -> LessonDetail(selected!!, selectedVersion) { selected = null }
+                    selected != null -> LessonDetail(selected!!, selectedVersion, selected!!.command in bookmarks, selected!!.command in completed, { toggleBookmark(selected!!) }, { toggleCompleted(selected!!) }) { selected = null }
                     tab == "Workspace" -> WorkspaceScreen()
                     tab == "Library" -> LibraryScreen(query, { query = it }, category, { category = it }, selectedVersion, filtered) { selected = it }
                     tab == "Settings" -> SettingsScreen(selectedVersion)
@@ -394,7 +418,7 @@ private fun LibraryScreen(
         SearchBox(query, onQuery)
         Spacer(Modifier.height(10.dp))
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-            listOf("All", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Version updates").forEach { item ->
+            listOf("All", "Saved", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates").forEach { item ->
                 FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
             }
         }
@@ -406,7 +430,7 @@ private fun LibraryScreen(
 }
 
 @Composable
-private fun LessonDetail(lesson: Lesson, selectedVersion: String, onBack: () -> Unit) {
+private fun LessonDetail(lesson: Lesson, selectedVersion: String, isBookmarked: Boolean, isCompleted: Boolean, onToggleBookmark: () -> Unit, onToggleCompleted: () -> Unit, onBack: () -> Unit) {
     LazyColumn(
         Modifier.fillMaxSize().padding(horizontal = 18.dp),
         contentPadding = PaddingValues(vertical = 20.dp),
@@ -417,6 +441,15 @@ private fun LessonDetail(lesson: Lesson, selectedVersion: String, onBack: () -> 
             Spacer(Modifier.height(12.dp))
             Text(lesson.command, color = White, fontSize = 29.sp, fontWeight = FontWeight.ExtraBold)
             Text("Alias shown: ${lesson.alias}     •     ${lesson.category}", color = Red, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(10.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(onClick = onToggleBookmark, modifier = Modifier.weight(1f)) {
+                    Text(if (isBookmarked) "★ SAVED" else "☆ SAVE LESSON", fontSize = 10.sp)
+                }
+                Button(onClick = onToggleCompleted, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = if (isCompleted) Green else Red)) {
+                    Text(if (isCompleted) "✓ COMPLETED" else "MARK COMPLETE", fontSize = 10.sp, color = White)
+                }
+            }
         }
         item { InfoPanel("WHAT IT DOES", lesson.purpose) }
         item { InfoPanel("ALIASES & SHORTCUTS", "The alias shown here is a learning reference, not a guarantee that every installation uses the same shortcut. Command aliases can be changed in the PGP file or by user profile; ribbon locations and keyboard shortcuts can also differ by platform, workspace and release. Type the full command name if an alias does not work.") }
@@ -584,6 +617,7 @@ private fun SettingsScreen(selectedVersion: String) {
         InfoPanel("OFFLINE MODE", "All lessons in this app are designed to be stored on your device. No internet connection is required to read the bundled learning content.")
         InfoPanel("AUTOCAD VERSION", "Selected learning path: $selectedVersion. Choose a release from the selector above. Release-specific feature lessons are separated from shared command fundamentals.")
         InfoPanel("LEARNING CONTENT", "Text lessons and vector illustrations only. No video lessons and no live CAD editing.")
+        InfoPanel("YOUR LEARNING PROGRESS", "Saved lessons and completed lessons are stored locally on this device. Bookmarks: ${readLessonSet(androidx.compose.ui.platform.LocalContext.current, BOOKMARKS_KEY).size}. Completed: ${readLessonSet(androidx.compose.ui.platform.LocalContext.current, COMPLETED_KEY).size}. No account or cloud sync is used.")
         InfoPanel("APP VERSION", "Early development build 0.1.0")
     }
 }
