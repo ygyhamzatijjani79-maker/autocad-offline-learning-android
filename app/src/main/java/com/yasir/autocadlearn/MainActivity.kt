@@ -1,6 +1,8 @@
 package com.yasir.autocadlearn
 
 import android.os.Bundle
+import android.content.pm.ActivityInfo
+import android.app.Activity
 import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject
@@ -11,6 +13,8 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -27,6 +31,13 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.border
 import androidx.compose.ui.text.font.FontWeight
@@ -550,100 +561,178 @@ private fun InfoPanel(title: String, body: String) {
     }
 }
 
+private data class DemoEntity(val type: String, val start: Offset, val end: Offset)
+
 @Composable
-private fun WorkspaceScreen() {
-    var demoTool by remember { mutableStateOf("LINE") }
-    var activeRibbon by remember { mutableStateOf("Home") }
-    var gridOn by remember { mutableStateOf(true) }
-    var snapOn by remember { mutableStateOf(false) }
-    var orthoOn by remember { mutableStateOf(false) }
-    var osnapOn by remember { mutableStateOf(true) }
-    var propertiesOpen by remember { mutableStateOf(false) }
-    val ribbonTools = when (activeRibbon) {
-        "Insert" -> listOf("BLOCK", "INSERT", "XREF", "PDFIMPORT")
-        "Annotate" -> listOf("DIM", "MTEXT", "HATCH", "MLEADER")
-        "View" -> listOf("ZOOM", "PAN", "3DORBIT", "REGEN")
-        else -> listOf("LINE", "CIRCLE", "RECTANG", "MOVE", "TRIM", "OFFSET", "LAYER")
+private fun WorkspaceScreen(onExit: () -> Unit) {
+    val activity = LocalContext.current as? Activity
+    DisposableEffect(Unit) {
+        val previous = activity?.requestedOrientation ?: ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+        activity?.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+        onDispose { activity?.requestedOrientation = previous }
     }
-    val prompt = when (demoTool) {
-        "LINE" -> "Specify first point:"
-        "CIRCLE" -> "Specify circle centre:"
-        "RECTANG" -> "Specify first corner:"
-        "MOVE" -> "Select objects:"
-        "TRIM" -> "Select cutting edges:"
-        "OFFSET" -> "Specify offset distance:"
-        "DIM" -> "Specify first extension line origin:"
-        "MTEXT" -> "Specify first corner:"
-        "HATCH" -> "Pick internal point or select boundary:"
-        "INSERT", "BLOCK" -> "Select block definition:"
-        "3DORBIT" -> "Press Esc or Enter to exit:"
-        "ZOOM" -> "Specify corner or enter option:"
-        "PAN" -> "Specify displacement:"
-        "LAYER" -> "Layer Properties Manager"
-        else -> "Follow the command prompt:"
+    var ribbon by remember { mutableStateOf("Home") }
+    var tool by remember { mutableStateOf("LINE") }
+    var grid by remember { mutableStateOf(true) }
+    var snap by remember { mutableStateOf(false) }
+    var ortho by remember { mutableStateOf(false) }
+    var osnap by remember { mutableStateOf(true) }
+    var properties by remember { mutableStateOf(true) }
+    var command by remember { mutableStateOf("") }
+    var prompt by remember { mutableStateOf("Type a command or choose a ribbon tool.") }
+    var zoom by remember { mutableFloatStateOf(1f) }
+    var pan by remember { mutableStateOf(Offset.Zero) }
+    var shapes by remember { mutableStateOf(listOf<DemoEntity>()) }
+    var saveDialog by remember { mutableStateOf(false) }
+    val keyboard = LocalSoftwareKeyboardController.current
+    val tools = when (ribbon) {
+        "Insert" -> listOf("INSERT","BLOCK","XREF","PDFIMPORT","ATTACH","WBLOCK")
+        "Annotate" -> listOf("DIM","MTEXT","HATCH","MLEADER","TABLE","CENTERLINE")
+        "View" -> listOf("ZOOM","PAN","3DORBIT","REGEN","UCS","VIEW")
+        "Manage" -> listOf("LAYER","PROPERTIES","UNITS","OPTIONS","OPEN","SAVE")
+        else -> listOf("LINE","PLINE","CIRCLE","RECTANG","ARC","MOVE","COPY","ROTATE","OFFSET","TRIM","ERASE")
     }
-    Column(Modifier.fillMaxSize().padding(12.dp)) {
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) {
-                Text("VISUAL WORKSPACE", color = White, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
-                Text("AutoCAD-style interface • view-only simulation", color = Green, fontSize = 10.sp)
-            }
-            TextButton(onClick = { propertiesOpen = !propertiesOpen }) {
-                Text(if (propertiesOpen) "HIDE PROPERTIES" else "PROPERTIES", color = Red, fontSize = 9.sp)
+    fun execute(raw: String) {
+        val cmd = raw.trim().uppercase().substringBefore(" ")
+        command = ""; keyboard?.hide()
+        when (cmd) {
+            "L","LINE" -> { tool="LINE"; prompt="LINE — drag to specify start and end points." }
+            "C","CIRCLE" -> { tool="CIRCLE"; prompt="CIRCLE — drag from centre to radius." }
+            "REC","RECTANG","RECTANGLE" -> { tool="RECTANG"; prompt="RECTANG — drag opposite corners." }
+            "PL","PLINE","POLYLINE" -> { tool="PLINE"; prompt="PLINE — drag a segment in this practice demo." }
+            "M","MOVE" -> { tool="MOVE"; prompt="MOVE — drag to move the last object." }
+            "CO","COPY" -> { tool="COPY"; prompt="COPY — drag to duplicate the last object." }
+            "E","ERASE","DELETE" -> { tool="ERASE"; shapes=shapes.dropLast(1); prompt="ERASE — last practice object erased." }
+            "Z","ZOOM" -> { tool="ZOOM"; zoom=(zoom*1.25f).coerceAtMost(4f); prompt="ZOOM — use + / − or Extents." }
+            "P","PAN" -> { tool="PAN"; prompt="PAN — drag the canvas to move the view." }
+            "RO","ROTATE" -> { tool="ROTATE"; prompt="ROTATE — drag to preview rotation." }
+            "O","OFFSET" -> { tool="OFFSET"; prompt="OFFSET — choose an object for offset preview." }
+            "TR","TRIM" -> { tool="TRIM"; prompt="TRIM — tap to remove the last practice object." }
+            "LA","LAYER" -> { ribbon="Manage"; prompt="Layer Properties Manager — learning simulation." }
+            "PR","PROPERTIES" -> { properties=!properties; prompt="Properties palette toggled." }
+            "U","UNDO" -> { shapes=shapes.dropLast(1); prompt="UNDO — last practice action reversed." }
+            "REDO" -> prompt="REDO — redo history is not included in this demo."
+            "N","NEW" -> { shapes=emptyList(); prompt="NEW — blank practice drawing." }
+            "S","SAVE","QSAVE" -> { saveDialog=true; prompt="SAVE — practice workflow only; no file is written." }
+            "OPEN" -> prompt="OPEN — sample file browser preview; no DWG is loaded."
+            "H","HATCH" -> { tool="HATCH"; prompt="HATCH — hatch preview selected." }
+            "DIM" -> { tool="DIM"; prompt="DIM — dimension preview selected." }
+            "HELP","F1" -> prompt="Try LINE, CIRCLE, RECTANG, MOVE, COPY, ERASE, ZOOM, PAN, NEW or SAVE."
+            else -> prompt="Unknown demo command: " + cmd + " — type HELP for commands."
+        }
+    }
+    if (saveDialog) AlertDialog(
+        onDismissRequest={saveDialog=false},
+        title={Text("Save drawing")},
+        text={Text("This is a learning simulator. You can practise the Save workflow, but no DWG/DXF file will be created or stored.")},
+        confirmButton={TextButton(onClick={saveDialog=false}){Text("OK")}},
+        dismissButton={TextButton(onClick={saveDialog=false}){Text("CANCEL")}}
+    )
+
+    Column(Modifier.fillMaxSize().background(Color(0xFF20252B)).padding(3.dp)) {
+        Row(Modifier.fillMaxWidth().height(34.dp).background(Color(0xFF15191E)), verticalAlignment=Alignment.CenterVertically) {
+            Text("A",color=Red,fontSize=25.sp,fontWeight=FontWeight.Black,modifier=Modifier.padding(horizontal=10.dp))
+            Text("AutoCAD",color=White,fontSize=14.sp,fontWeight=FontWeight.Bold)
+            Text("  •  PRACTICE DRAWING",color=Muted,fontSize=8.sp,modifier=Modifier.weight(1f))
+            TextButton(onClick=onExit){Text("✕ EXIT",color=Red,fontSize=10.sp)}
+        }
+        Row(Modifier.fillMaxWidth().height(27.dp).background(Color(0xFF292F36)),verticalAlignment=Alignment.CenterVertically) {
+            listOf("File","Edit","View","Insert","Format","Tools","Draw","Dimension","Modify","Window","Help").forEach { menu ->
+                Text(menu,color=White,fontSize=8.sp,modifier=Modifier.clickable {
+                    when(menu){"File"->ribbon="Manage";"View"->ribbon="View";"Insert"->ribbon="Insert";"Draw"->ribbon="Home";"Dimension"->ribbon="Annotate"}
+                }.padding(horizontal=5.dp,vertical=5.dp))
             }
         }
-        Spacer(Modifier.height(8.dp))
-        Row(Modifier.fillMaxWidth().background(Panel2, RoundedCornerShape(topStart = 10.dp, topEnd = 10.dp)).padding(horizontal = 7.dp, vertical = 9.dp), horizontalArrangement = Arrangement.spacedBy(18.dp)) {
-            listOf("Home", "Insert", "Annotate", "View").forEach { tab ->
-                Text(tab.uppercase(), color = if (activeRibbon == tab) Red else Muted, fontSize = 10.sp, fontWeight = FontWeight.Bold, modifier = Modifier.clickable { activeRibbon = tab })
+        Row(Modifier.fillMaxWidth().background(Color(0xFF353B43)).padding(horizontal=10.dp,vertical=5.dp),horizontalArrangement=Arrangement.spacedBy(18.dp)) {
+            listOf("Home","Insert","Annotate","View","Manage").forEach { tab ->
+                Text(tab.uppercase(),color=if(ribbon==tab)Red else White,fontSize=9.sp,fontWeight=FontWeight.Bold,modifier=Modifier.clickable{ribbon=tab})
             }
         }
-        Row(Modifier.fillMaxWidth().background(Panel).horizontalScroll(rememberScrollState()).padding(7.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            ribbonTools.forEach { tool ->
-                FilterChip(
-                    selected = demoTool == tool,
-                    onClick = { demoTool = tool },
-                    label = { Text(tool, fontSize = 9.sp) },
-                    colors = FilterChipDefaults.filterChipColors(selectedContainerColor = Red, selectedLabelColor = White)
-                )
-            }
-        }
-        Row(Modifier.weight(1f).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            CadPreview(Modifier.weight(1f).fillMaxHeight(), gridOn, demoTool)
-            if (propertiesOpen) {
-                Column(Modifier.width(112.dp).fillMaxHeight().background(Panel, RoundedCornerShape(8.dp)).padding(8.dp)) {
-                    Text("PROPERTIES", color = Red, fontSize = 9.sp, fontWeight = FontWeight.Bold)
-                    Spacer(Modifier.height(8.dp))
-                    Text("General", color = White, fontSize = 10.sp, fontWeight = FontWeight.Bold)
-                    listOf("Colour", "Layer", "Linetype", "Lineweight", "Transparency").forEach {
-                        Text(it, color = Muted, fontSize = 9.sp, modifier = Modifier.padding(top = 8.dp))
-                        Text("ByLayer", color = White, fontSize = 9.sp)
+        Row(Modifier.fillMaxWidth().height(46.dp).background(Color(0xFF252A31)).horizontalScroll(rememberScrollState()).padding(4.dp),horizontalArrangement=Arrangement.spacedBy(5.dp)) {
+            tools.forEach { item ->
+                Column(Modifier.width(52.dp).fillMaxHeight().clip(RoundedCornerShape(4.dp)).background(if(tool==item)Red else Color.Transparent).clickable {
+                    when(item) {
+                        "SAVE"->saveDialog=true
+                        "OPEN"->prompt="OPEN — sample file browser preview."
+                        "PROPERTIES"->properties=!properties
+                        "ZOOM"->{tool=item;zoom=(zoom*1.2f).coerceAtMost(4f)}
+                        else->{tool=item;prompt=item+" — use the practice drawing area."}
                     }
+                }.padding(2.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.Center) {
+                    Text(when(item){"LINE"->"╱";"CIRCLE"->"◯";"RECTANG"->"□";"MOVE"->"✥";"COPY"->"▣";"ERASE"->"⌫";"ZOOM"->"⌕";"PAN"->"✋";"SAVE"->"▣";else->"◇"},color=White,fontSize=16.sp)
+                    Text(item,color=if(tool==item)White else Muted,fontSize=7.sp,maxLines=1)
                 }
             }
         }
-        Row(Modifier.fillMaxWidth().background(Panel2).padding(horizontal = 5.dp, vertical = 4.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-            listOf("GRID" to gridOn, "SNAP" to snapOn, "ORTHO" to orthoOn, "OSNAP" to osnapOn).forEach { (label, enabled) ->
-                Text(label, color = if (enabled) Green else Muted, fontSize = 8.sp, fontWeight = FontWeight.Bold, modifier = Modifier.clickable {
-                    when (label) {
-                        "GRID" -> gridOn = !gridOn
-                        "SNAP" -> snapOn = !snapOn
-                        "ORTHO" -> orthoOn = !orthoOn
-                        "OSNAP" -> osnapOn = !osnapOn
+        Row(Modifier.weight(1f).fillMaxWidth()) {
+            Column(Modifier.weight(1f).fillMaxHeight()) {
+                Canvas(Modifier.weight(1f).fillMaxWidth().background(Color(0xFF101820))
+                    .pointerInput(tool,zoom,pan) {
+                        detectTapGestures {
+                            when(tool) {
+                                "ERASE","TRIM"->{shapes=shapes.dropLast(1);prompt=tool+" — last practice object removed."}
+                                "HATCH"->prompt="HATCH — enclosed area preview selected."
+                                "DIM"->prompt="DIM — dimension preview selected."
+                            }
+                        }
                     }
-                }.padding(horizontal = 4.dp, vertical = 5.dp))
+                    .pointerInput(tool,zoom,pan) {
+                        var start=Offset.Zero; var last=Offset.Zero
+                        detectDragGestures(onDragStart={start=it;last=it},onDrag={change,_->change.consume();last=change.position},onDragEnd={
+                            val p1=Offset((start.x-pan.x)/zoom,(start.y-pan.y)/zoom)
+                            val p2=Offset((last.x-pan.x)/zoom,(last.y-pan.y)/zoom)
+                            when(tool) {
+                                "PAN"->{pan=pan+(last-start);prompt="PAN — view moved."}
+                                "LINE","PLINE","RECTANG","CIRCLE","ARC"->{shapes=shapes+DemoEntity(if(tool=="PLINE")"LINE" else tool,p1,p2);prompt=tool+" — object drawn on practice canvas."}
+                                "MOVE"->{if(shapes.isNotEmpty())shapes=shapes.dropLast(1)+shapes.last().let{it.copy(start=it.start+(p2-p1),end=it.end+(p2-p1))};prompt="MOVE — last object moved."}
+                                "COPY"->{if(shapes.isNotEmpty())shapes=shapes+shapes.last().let{it.copy(start=it.start+(p2-p1),end=it.end+(p2-p1))};prompt="COPY — practice copy created."}
+                                "ROTATE"->prompt="ROTATE — preview completed."
+                                "OFFSET"->prompt="OFFSET — preview completed."
+                                "ZOOM"->{zoom=(zoom*1.2f).coerceAtMost(4f);prompt="ZOOM — magnification changed."}
+                            }
+                        })
+                    }) {
+                    drawRect(Color(0xFF101820),Offset.Zero,size)
+                    if(grid){val step=28f*zoom;var x=pan.x%step;while(x<size.width){drawLine(Color(0xFF293744),Offset(x,0f),Offset(x,size.height),.7f);x+=step};var y=pan.y%step;while(y<size.height){drawLine(Color(0xFF293744),Offset(0f,y),Offset(size.width,y),.7f);y+=step}}
+                    withTransform({translate(pan.x,pan.y);scale(zoom,zoom,Offset.Zero)}) {
+                        shapes.forEach { item ->
+                            when(item.type) {
+                                "LINE"->drawLine(Color(0xFFE8ECEF),item.start,item.end,2f)
+                                "RECTANG"->drawRect(Color(0xFFE8ECEF),Offset(minOf(item.start.x,item.end.x),minOf(item.start.y,item.end.y)),Size(kotlin.math.abs(item.end.x-item.start.x),kotlin.math.abs(item.end.y-item.start.y)),style=Stroke(2f))
+                                "CIRCLE"->drawCircle(Color(0xFFE8ECEF),(item.end-item.start).getDistance(),item.start,style=Stroke(2f))
+                                "ARC"->drawLine(Color(0xFFE8ECEF),item.start,item.end,2f)
+                            }
+                        }
+                    }
+                    drawLine(Red,Offset(20f,size.height-22f),Offset(53f,size.height-22f),3f)
+                    drawLine(Green,Offset(20f,size.height-22f),Offset(20f,size.height-55f),3f)
+                }
+                Row(Modifier.fillMaxWidth().height(27.dp).background(Color(0xFF30363E)),horizontalArrangement=Arrangement.SpaceEvenly,verticalAlignment=Alignment.CenterVertically) {
+                    listOf("GRID" to grid,"SNAP" to snap,"ORTHO" to ortho,"OSNAP" to osnap).forEach{(name,on)->
+                        Text(name,color=if(on)Green else Muted,fontSize=8.sp,fontWeight=FontWeight.Bold,modifier=Modifier.clickable{when(name){"GRID"->grid=!grid;"SNAP"->snap=!snap;"ORTHO"->ortho=!ortho;"OSNAP"->osnap=!osnap}}.padding(4.dp))
+                    }
+                    Text("MODEL",color=White,fontSize=8.sp)
+                }
+                Row(Modifier.fillMaxWidth().height(32.dp).background(Color(0xFF15191E)),verticalAlignment=Alignment.CenterVertically) {
+                    Text("Command:",color=Green,fontSize=9.sp,modifier=Modifier.padding(start=7.dp))
+                    BasicTextField(command,{command=it},Modifier.weight(1f).padding(horizontal=7.dp),singleLine=true,textStyle=androidx.compose.ui.text.TextStyle(color=White,fontSize=10.sp),keyboardOptions=KeyboardOptions(imeAction=ImeAction.Done),keyboardActions=KeyboardActions(onDone={execute(command)}),decorationBox={inner->if(command.isEmpty())Text(prompt,color=Muted,fontSize=9.sp,maxLines=1);inner()})
+                    TextButton(onClick={execute(command)}){Text("ENTER",color=Red,fontSize=8.sp)}
+                }
             }
-            Text("MODEL", color = White, fontSize = 8.sp)
+            if(properties) Column(Modifier.width(138.dp).fillMaxHeight().background(Color(0xFF252A31)).padding(8.dp)) {
+                Row(verticalAlignment=Alignment.CenterVertically){Text("PROPERTIES",color=Red,fontSize=9.sp,fontWeight=FontWeight.Bold,modifier=Modifier.weight(1f));Text("×",color=White,modifier=Modifier.clickable{properties=false})}
+                listOf("General","Colour","ByLayer","Layer","0","Linetype","Continuous","Lineweight","Default","Practice objects: "+shapes.size).forEach{Text(it,color=if(it=="General")White else Muted,fontSize=8.sp,modifier=Modifier.padding(top=10.dp))}
+            }
         }
-        Row(Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(bottomStart = 10.dp, bottomEnd = 10.dp)).padding(10.dp)) {
-            Text("Command: " + demoTool + "  |  " + prompt, color = Green, fontSize = 10.sp)
+        Row(Modifier.fillMaxWidth().height(28.dp).background(Color(0xFF15191E)),verticalAlignment=Alignment.CenterVertically) {
+            Text("MODEL",color=White,fontSize=8.sp,modifier=Modifier.padding(horizontal=12.dp))
+            Text("LAYOUT1",color=Muted,fontSize=8.sp,modifier=Modifier.padding(horizontal=10.dp))
+            Spacer(Modifier.weight(1f))
+            TextButton(onClick={zoom=(zoom*1.2f).coerceAtMost(4f)}){Text("+",color=White)}
+            TextButton(onClick={zoom=(zoom/1.2f).coerceAtLeast(.25f)}){Text("−",color=White)}
+            TextButton(onClick={zoom=1f;pan=Offset.Zero}){Text("EXTENTS",color=White,fontSize=8.sp)}
+            Text("PRACTICE ONLY — NO DWG FILE",color=Green,fontSize=8.sp,modifier=Modifier.padding(horizontal=8.dp))
         }
-        if (propertiesOpen) {
-            Spacer(Modifier.height(7.dp))
-            Text("Properties palette preview: values are illustrative and cannot modify drawing objects.", color = Muted, fontSize = 9.sp)
-        }
-        Spacer(Modifier.height(7.dp))
-        Text("Choose a ribbon tab and tool to preview the interface. Canvas, ribbon and command line are demonstrations only; no CAD commands are executed and no drawing file is created.", color = Muted, fontSize = 10.sp)
     }
 }
 
