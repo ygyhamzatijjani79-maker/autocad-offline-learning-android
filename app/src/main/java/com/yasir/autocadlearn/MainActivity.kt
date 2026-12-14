@@ -379,7 +379,7 @@ private fun HomeScreen(
 @Composable
 private fun HeroBanner() {
     val context=LocalContext.current
-    val bitmap=remember { runCatching { context.assets.open("images/learning-hero.jpg").use{BitmapFactory.decodeStream(it).asImageBitmap()} }.getOrNull() }
+    val bitmap=remember { runCatching { context.assets.open("images/learning-hero.png").use{BitmapFactory.decodeStream(it).asImageBitmap()} }.getOrNull() }
     Box(Modifier.fillMaxWidth().height(158.dp).clip(RoundedCornerShape(15.dp)).border(1.dp,Color(0xFF454B56),RoundedCornerShape(15.dp)).background(Color(0xFF071426))) {
         if(bitmap!=null) Image(bitmap,contentDescription="AutoCAD learning companion architectural building banner",modifier=Modifier.fillMaxSize(),contentScale=ContentScale.Crop)
         else {
