@@ -255,28 +255,6 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
 
 
 @Composable
-private fun VersionSelector(selected: String, onSelect: (String) -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().background(Bg).horizontalScroll(rememberScrollState()).padding(horizontal = 14.dp, vertical = 9.dp),
-        horizontalArrangement = Arrangement.spacedBy(7.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Text("VERSION", color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold)
-        listOf("All", "2024", "2025", "2026", "2027").forEach { version ->
-            FilterChip(
-                selected = selected == version,
-                onClick = { onSelect(version) },
-                label = { Text(if (version == "All") "All" else version) },
-                colors = FilterChipDefaults.filterChipColors(
-                    selectedContainerColor = Red,
-                    selectedLabelColor = White
-                )
-            )
-        }
-    }
-}
-
-@Composable
 private fun Header() {
     Row(Modifier.fillMaxWidth().background(Color(0xFF080B10)).padding(horizontal = 18.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(48.dp).background(Red, RoundedCornerShape(13.dp)), contentAlignment = Alignment.Center) {
@@ -794,5 +772,3 @@ private fun BottomBar(current: String, onSelect: (String) -> Unit) {
     }
 }
 
-
-}
