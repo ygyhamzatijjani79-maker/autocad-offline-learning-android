@@ -315,79 +315,61 @@ private fun VersionSelector(selected: String, onSelect: (String) -> Unit) {
 
 @Composable
 private fun HomeScreen(
-    query: String, onQuery: (String) -> Unit, category: String, onCategory: (String) -> Unit,
-    selectedVersion: String, filtered: List<Lesson>, savedCount: Int, completedCount: Int,
-    onSelect: (Lesson) -> Unit, onOpenLibrary: () -> Unit, onOpenWorkspace: () -> Unit
+    query:String,onQuery:(String)->Unit,category:String,onCategory:(String)->Unit,
+    selectedVersion:String,filtered:List<Lesson>,onSelect:(Lesson)->Unit,
+    onOpenLibrary:()->Unit,onOpenWorkspace:()->Unit,onSettings:()->Unit
 ) {
-    val featured = filtered.firstOrNull { it.command == "LINE" } ?: filtered.firstOrNull()
-    LazyColumn(Modifier.fillMaxWidth(), contentPadding = PaddingValues(start = 14.dp, end = 14.dp, top = 12.dp, bottom = 20.dp), verticalArrangement = Arrangement.spacedBy(13.dp)) {
-        item { HeroBanner(selectedVersion) }
-        item { SearchBox(query, onQuery) }
+    val featured=filtered.firstOrNull{it.command=="LINE"}?:filtered.firstOrNull()
+    LazyColumn(Modifier.fillMaxSize(),contentPadding=PaddingValues(start=14.dp,end=14.dp,top=10.dp,bottom=18.dp),verticalArrangement=Arrangement.spacedBy(13.dp)) {
+        item { HeroBanner() }
+        item { SearchBox(query,onQuery) }
         item {
-            Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-                StatCard("LESSONS IN VIEW", filtered.size.toString(), "Selected release", Modifier.weight(1f))
-                StatCard("YOUR PROGRESS", completedCount.toString() + " DONE", savedCount.toString() + " saved", Modifier.weight(1f))
-            }
-        }
-        item {
-            Text("LEARNING CATEGORIES", color = White, fontSize = 13.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(bottom = 7.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
-                Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-                    CategoryCard("›_", "Commands", "Command reference", Modifier.weight(1f)) { onCategory("All"); onOpenLibrary() }
-                    CategoryCard("🔧", "Tools", "Drawing tools", Modifier.weight(1f)) { onCategory("Draw"); onOpenLibrary() }
-                    CategoryCard("⌨", "Shortcuts", "Keys & aliases", Modifier.weight(1f)) { onCategory("Shortcuts"); onOpenLibrary() }
-                    CategoryCard("⚙", "Settings", "System variables", Modifier.weight(1f)) { onCategory("Settings"); onOpenLibrary() }
+            Text("LEARNING CATEGORIES",color=White,fontSize=13.sp,fontWeight=FontWeight.Bold)
+            Column(verticalArrangement=Arrangement.spacedBy(8.dp)) {
+                Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+                    CategoryCard("›_", "Commands", "All AutoCAD commands", Modifier.weight(1f)) {onCategory("All");onOpenLibrary()}
+                    CategoryCard("🔧", "Tools", "Tools & features", Modifier.weight(1f)) {onCategory("Draw");onOpenLibrary()}
+                    CategoryCard("⌨", "Shortcuts", "Keys & aliases", Modifier.weight(1f)) {onCategory("Shortcuts");onOpenLibrary()}
+                    CategoryCard("⚙", "Settings", "System settings", Modifier.weight(1f)) {onCategory("Settings");onOpenLibrary()}
                 }
-                Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-                    CategoryCard("▣", "2D Drawing", "Drafting", Modifier.weight(1f)) { onCategory("Draw"); onOpenLibrary() }
-                    CategoryCard("◇", "3D Modeling", "3D concepts", Modifier.weight(1f)) { onCategory("3D"); onOpenLibrary() }
-                    CategoryCard("▱", "Layers", "Layer control", Modifier.weight(1f)) { onCategory("Layers"); onOpenLibrary() }
-                    CategoryCard("▦", "More Topics", "Explore all", Modifier.weight(1f)) { onCategory("All"); onOpenLibrary() }
+                Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+                    CategoryCard("▣", "2D Drawing", "Drafting techniques", Modifier.weight(1f)) {onCategory("Draw");onOpenLibrary()}
+                    CategoryCard("◇", "3D Modeling", "3D design concepts", Modifier.weight(1f)) {onCategory("3D");onOpenLibrary()}
+                    CategoryCard("▱", "Layers", "Layer management", Modifier.weight(1f)) {onCategory("Layers");onOpenLibrary()}
+                    CategoryCard("▦", "More Topics", "Explore all topics", Modifier.weight(1f)) {onCategory("All");onOpenLibrary()}
                 }
             }
         }
         item {
-            Card(modifier = Modifier.fillMaxWidth().border(1.dp, Color(0xFF454B56), RoundedCornerShape(15.dp)), colors = CardDefaults.cardColors(containerColor = Color(0xFF11151C)), shape = RoundedCornerShape(15.dp)) {
-                Column(Modifier.padding(12.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Box(Modifier.width(4.dp).height(22.dp).background(Red, RoundedCornerShape(3.dp)))
+            Card(Modifier.fillMaxWidth().border(1.dp,Color(0xFF454B56),RoundedCornerShape(14.dp)),shape=RoundedCornerShape(14.dp),colors=CardDefaults.cardColors(containerColor=Color(0xFF11151C))) {
+                Column(Modifier.padding(11.dp)) {
+                    Row(verticalAlignment=Alignment.CenterVertically) {
+                        Box(Modifier.width(4.dp).height(22.dp).background(Red,RoundedCornerShape(3.dp)))
                         Spacer(Modifier.width(8.dp))
-                        Text("FEATURED LESSONS", color = White, fontWeight = FontWeight.Bold, fontSize = 14.sp, modifier = Modifier.weight(1f))
-                        Text("VIEW ALL  →", color = Red, fontSize = 10.sp, fontWeight = FontWeight.Bold, modifier = Modifier.clickable { onOpenLibrary() })
+                        Text("FEATURED LESSONS",color=White,fontWeight=FontWeight.Bold,fontSize=14.sp,modifier=Modifier.weight(1f))
+                        Text("View All  →",color=Red,fontSize=11.sp,fontWeight=FontWeight.Bold,modifier=Modifier.clickable{onOpenLibrary()})
                     }
                     Spacer(Modifier.height(9.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                        CadThumbnail(Modifier.weight(1.1f).height(132.dp))
+                    Row(horizontalArrangement=Arrangement.spacedBy(10.dp),verticalAlignment=Alignment.CenterVertically) {
+                        CadThumbnail(Modifier.weight(1.08f).height(132.dp))
                         Column(Modifier.weight(1f)) {
-                            Text(if (featured == null) "AutoCAD Learning Path" else "The " + featured.command + " Command", color = White, fontSize = 14.sp, fontWeight = FontWeight.Bold)
-                            Text(featured?.purpose ?: "Build your AutoCAD skills from beginner to advanced.", color = Muted, fontSize = 10.sp, lineHeight = 14.sp)
-                            listOf("Function & purpose", "Step-by-step guide", "Visual demonstration", "Examples & tips").forEach {
-                                Row(Modifier.padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                                    Text("●", color = Red, fontSize = 9.sp); Spacer(Modifier.width(5.dp)); Text(it, color = White, fontSize = 9.sp)
-                                }
+                            Text(if(featured==null)"AutoCAD Learning Path" else "The "+featured.command+" Command",color=White,fontSize=14.sp,fontWeight=FontWeight.Bold)
+                            Text(featured?.purpose?:"Build AutoCAD skills from basics to advanced.",color=Muted,fontSize=10.sp,lineHeight=14.sp,maxLines=3)
+                            listOf("Function & purpose","Step-by-step guide","Visual demonstration","Examples & tips").forEach {
+                                Row(Modifier.padding(top=4.dp),verticalAlignment=Alignment.CenterVertically){Text("✓",color=Red,fontSize=11.sp,fontWeight=FontWeight.Bold);Spacer(Modifier.width(5.dp));Text(it,color=White,fontSize=9.sp)}
                             }
                             Spacer(Modifier.height(8.dp))
-                            Button(onClick = { if (featured != null) onSelect(featured) else onOpenLibrary() }, modifier = Modifier.fillMaxWidth().height(37.dp), shape = RoundedCornerShape(22.dp), colors = ButtonDefaults.buttonColors(containerColor = Red), contentPadding = PaddingValues(horizontal = 8.dp, vertical = 0.dp)) {
-                                Text("▶  START LEARNING", fontSize = 9.sp, fontWeight = FontWeight.Bold)
-                            }
+                            Button(onClick={if(featured!=null)onSelect(featured) else onOpenLibrary()},modifier=Modifier.fillMaxWidth().height(36.dp),shape=RoundedCornerShape(24.dp),colors=ButtonDefaults.buttonColors(containerColor=Red),contentPadding=PaddingValues(5.dp)){Text("▶  START LEARNING",fontSize=9.sp,fontWeight=FontWeight.Bold)}
                         }
                     }
                 }
             }
         }
         item {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("CONTINUE LEARNING", color = White, fontWeight = FontWeight.Bold, fontSize = 13.sp, modifier = Modifier.weight(1f))
-                Text("VIEW ALL  →", color = Red, fontSize = 10.sp, modifier = Modifier.clickable { onOpenLibrary() })
-            }
-        }
-        items(filtered.take(5)) { lesson -> LessonRow(lesson) { onSelect(lesson) } }
-        item {
-            Card(colors = CardDefaults.cardColors(containerColor = Panel), shape = RoundedCornerShape(14.dp)) {
-                Column(Modifier.padding(14.dp)) {
-                    Text("INTERACTIVE AUTOCAD WORKSPACE", color = Red, fontSize = 10.sp, fontWeight = FontWeight.Bold)
-                    Text("Explore the ribbon, drawing area and command line", color = White, fontSize = 13.sp, fontWeight = FontWeight.Bold)
-                    Button(onClick = onOpenWorkspace, colors = ButtonDefaults.buttonColors(containerColor = Red)) { Text("OPEN WORKSPACE") }
+            Card(Modifier.fillMaxWidth().clickable{onOpenWorkspace()},shape=RoundedCornerShape(12.dp),colors=CardDefaults.cardColors(containerColor=Panel)) {
+                Row(Modifier.padding(13.dp),verticalAlignment=Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)){Text("INTERACTIVE AUTOCAD WORKSPACE",color=Red,fontSize=10.sp,fontWeight=FontWeight.Bold);Text("Practise drawing commands in a landscape simulator.",color=White,fontSize=11.sp)}
+                    Text("OPEN  →",color=Red,fontWeight=FontWeight.Bold,fontSize=10.sp)
                 }
             }
         }
@@ -395,102 +377,36 @@ private fun HomeScreen(
 }
 
 @Composable
-private fun HeroBanner(version: String) {
-    Box(Modifier.fillMaxWidth().height(142.dp).clip(RoundedCornerShape(14.dp)).background(Color(0xFF071426)).border(1.dp, Color(0xFF454B56), RoundedCornerShape(14.dp))) {
-        Canvas(Modifier.fillMaxSize()) {
-            val w = size.width; val h = size.height
-            for (x in 0..18) drawLine(Color(0x183C8ACB), Offset(x * w / 18f, 0f), Offset(x * w / 18f, h), 1f)
-            for (y in 0..8) drawLine(Color(0x183C8ACB), Offset(0f, y * h / 8f), Offset(w, y * h / 8f), 1f)
-            val bx = w * .53f; val by = h * .18f
-            drawRect(Color(0xFF142D4A), Offset(bx, by), Size(w * .43f, h * .66f))
-            for (r in 0..3) for (c in 0..5) {
-                val x = bx + c * w * .071f; val y = by + r * h * .145f
-                drawRect(Color(0xFF1D466B), Offset(x, y), Size(w * .058f, h * .115f))
-                drawRect(Color(0xFFB6CDE0), Offset(x, y), Size(w * .058f, h * .115f), style = Stroke(1f))
-                drawRect(Color(0x44F5A34A), Offset(x + 3, y + 3), Size(w * .047f, h * .095f))
+private fun HeroBanner() {
+    val context=LocalContext.current
+    val bitmap=remember { runCatching { context.assets.open("images/learning-hero.jpg").use{BitmapFactory.decodeStream(it).asImageBitmap()} }.getOrNull() }
+    Box(Modifier.fillMaxWidth().height(158.dp).clip(RoundedCornerShape(15.dp)).border(1.dp,Color(0xFF454B56),RoundedCornerShape(15.dp)).background(Color(0xFF071426))) {
+        if(bitmap!=null) Image(bitmap,contentDescription="AutoCAD learning companion architectural building banner",modifier=Modifier.fillMaxSize(),contentScale=ContentScale.Crop)
+        else {
+            Canvas(Modifier.fillMaxSize()) {
+                for(x in 0..18)drawLine(Color(0x223C8ACB),Offset(x*size.width/18f,0f),Offset(x*size.width/18f,size.height),1f)
+                for(y in 0..7)drawLine(Color(0x223C8ACB),Offset(0f,y*size.height/7f),Offset(size.width,y*size.height/7f),1f)
+                val bx=size.width*.52f;val by=size.height*.12f
+                drawRect(Color(0xFF142D4A),Offset(bx,by),Size(size.width*.46f,size.height*.76f))
+                for(r in 0..3)for(c in 0..5){val x=bx+c*size.width*.075f;val y=by+r*size.height*.17f;drawRect(Color(0xFF254E72),Offset(x,y),Size(size.width*.06f,size.height*.13f));drawRect(Color(0xFF9CB9D1),Offset(x,y),Size(size.width*.06f,size.height*.13f),style=Stroke(1f))}
+                drawLine(Red,Offset(bx,by),Offset(size.width*.98f,by),3f)
             }
-            drawLine(Red, Offset(bx, by), Offset(w * .96f, by), 3f)
-            drawLine(Red, Offset(bx, h * .83f), Offset(w * .96f, h * .83f), 3f)
-        }
-        Column(Modifier.align(Alignment.CenterStart).fillMaxWidth(.61f).padding(start = 16.dp, top = 8.dp, bottom = 8.dp)) {
-            Text("YOUR COMPLETE", color = White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
-            Text("AutoCAD Learning", color = Red, fontSize = 20.sp, fontWeight = FontWeight.Black)
-            Text("COMPANION", color = White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(6.dp))
-            Text("From Basics to Advanced • " + version + " • 100% Offline", color = White, fontSize = 9.sp, fontWeight = FontWeight.SemiBold)
-        }
-    }
-}
-
-@Composable
-private fun CadThumbnail(modifier: Modifier = Modifier) {
-    Column(modifier.background(Color(0xFF080D16), RoundedCornerShape(9.dp)).border(1.dp, Color(0xFF454B56), RoundedCornerShape(9.dp)).padding(5.dp)) {
-        Row(Modifier.fillMaxWidth().background(Color(0xFF202B3A)).padding(4.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            listOf("Home", "Insert", "Annotate").forEach { Text(it, color = White, fontSize = 6.sp) }
-        }
-        Canvas(Modifier.weight(1f).fillMaxWidth()) {
-            val cell = 16f
-            for (x in 0..(size.width / cell).toInt()) drawLine(Color(0x223C75A8), Offset(x * cell, 0f), Offset(x * cell, size.height), .6f)
-            for (y in 0..(size.height / cell).toInt()) drawLine(Color(0x223C75A8), Offset(0f, y * cell), Offset(size.width, y * cell), .6f)
-            val p = Path().apply {
-                moveTo(size.width * .12f, size.height * .18f); lineTo(size.width * .86f, size.height * .18f)
-                lineTo(size.width * .86f, size.height * .82f); lineTo(size.width * .12f, size.height * .82f); close()
-                moveTo(size.width * .12f, size.height * .48f); lineTo(size.width * .86f, size.height * .48f)
-                moveTo(size.width * .45f, size.height * .18f); lineTo(size.width * .45f, size.height * .82f)
-                moveTo(size.width * .65f, size.height * .48f); lineTo(size.width * .65f, size.height * .82f)
+            Column(Modifier.align(Alignment.CenterStart).fillMaxWidth(.64f).padding(15.dp)) {
+                Text("Your Complete",color=White,fontSize=18.sp,fontWeight=FontWeight.Bold)
+                Text("AutoCAD Learning",color=Red,fontSize=20.sp,fontWeight=FontWeight.Black)
+                Text("Companion",color=White,fontSize=18.sp,fontWeight=FontWeight.Bold)
+                Text("From Basics to Advanced • 100% Offline",color=White,fontSize=9.sp,fontWeight=FontWeight.SemiBold)
             }
-            drawPath(p, Color(0xFFE3EAF2), style = Stroke(2f))
         }
-        Text("Command: _LINE   Specify first point:", color = Color(0xFFE1E8EF), fontSize = 6.sp, modifier = Modifier.fillMaxWidth().background(Color(0xFF252D38)).padding(3.dp))
     }
 }
 
 @Composable
-private fun SearchBox(value: String, onValue: (String) -> Unit) {
-    Row(Modifier.fillMaxWidth().height(48.dp).background(Panel2, RoundedCornerShape(13.dp)).border(1.dp, Color(0xFF454B56), RoundedCornerShape(13.dp)).padding(start = 13.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text("⌕", color = Muted, fontSize = 23.sp); Spacer(Modifier.width(9.dp))
-        BasicTextField(value = value, onValueChange = onValue, singleLine = true, textStyle = androidx.compose.ui.text.TextStyle(color = White, fontSize = 13.sp), modifier = Modifier.weight(1f), decorationBox = { inner ->
-            if (value.isEmpty()) Text("Search tools, commands or tutorials...", color = Muted, fontSize = 11.sp)
-            inner()
-        })
-        Box(Modifier.fillMaxHeight().width(50.dp).background(Red), contentAlignment = Alignment.Center) { Text("⌕", color = White, fontSize = 25.sp, fontWeight = FontWeight.Bold) }
-    }
-}
-
-@Composable
-private fun StatCard(label: String, value: String, note: String, modifier: Modifier) {
-    Column(modifier.background(Panel, RoundedCornerShape(12.dp)).padding(13.dp)) {
-        Text(label, color = Muted, fontSize = 9.sp, fontWeight = FontWeight.Bold)
-        Text(value, color = White, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold)
-        Text(note, color = Muted, fontSize = 10.sp)
-    }
-}
-
-@Composable
-private fun CategoryCard(icon: String, title: String, subtitle: String, modifier: Modifier, onClick: () -> Unit) {
-    Column(modifier.height(96.dp).background(Color(0xFF191D24), RoundedCornerShape(11.dp)).border(1.dp, Color(0xFF454B56), RoundedCornerShape(11.dp)).clickable(onClick = onClick).padding(horizontal = 5.dp, vertical = 8.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-        Text(icon, color = Red, fontSize = 20.sp, fontWeight = FontWeight.Black)
-        Spacer(Modifier.height(4.dp))
-        Text(title, color = White, fontSize = 9.sp, fontWeight = FontWeight.Bold, maxLines = 1)
-        Text(subtitle, color = Muted, fontSize = 7.sp, maxLines = 2, lineHeight = 9.sp)
-    }
-}
-
-@Composable
-private fun LessonRow(lesson: Lesson, onClick: () -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().background(Panel, RoundedCornerShape(12.dp)).clickable(onClick = onClick).padding(13.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Box(Modifier.size(42.dp).background(Panel2, RoundedCornerShape(9.dp)), contentAlignment = Alignment.Center) {
-            Text(lesson.alias, color = Red, fontWeight = FontWeight.Bold, fontSize = 13.sp)
-        }
-        Spacer(Modifier.width(12.dp))
-        Column(Modifier.weight(1f)) {
-            Text(lesson.command, color = White, fontSize = 14.sp, fontWeight = FontWeight.Bold)
-            Text(lesson.title, color = Muted, fontSize = 11.sp)
-        }
-        Text("›", color = Muted, fontSize = 24.sp)
+private fun SearchBox(value:String,onValue:(String)->Unit) {
+    Row(Modifier.fillMaxWidth().height(54.dp).background(Color(0xFF252A31),RoundedCornerShape(14.dp)).border(1.dp,Color(0xFF555B65),RoundedCornerShape(14.dp)).clip(RoundedCornerShape(14.dp)),verticalAlignment=Alignment.CenterVertically) {
+        Text("⌕",color=Muted,fontSize=26.sp,modifier=Modifier.padding(start=14.dp,end=10.dp))
+        BasicTextField(value,onValue,singleLine=true,modifier=Modifier.weight(1f),textStyle=androidx.compose.ui.text.TextStyle(color=White,fontSize=13.sp),decorationBox={inner->if(value.isEmpty())Text("Search for tools, commands, or tutorials...",color=Muted,fontSize=11.sp);inner()})
+        Box(Modifier.fillMaxHeight().width(58.dp).background(Red).clickable{}.padding(8.dp),contentAlignment=Alignment.Center){Text("⌕",color=White,fontSize=27.sp,fontWeight=FontWeight.Bold)}
     }
 }
 
