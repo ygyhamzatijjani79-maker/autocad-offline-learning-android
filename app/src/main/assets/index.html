@@ -7976,36 +7976,39 @@ function searchItems(q){category='Commands';$('catalogueTitle').textContent='Sea
 function renderList(){if(!$('lessonList'))return;let q=($('listSearch').value||'').toLowerCase();let items=filtered().filter(x=>[x.name,x.alias,x.purpose,x.category,x.steps,x.whenToUse,x.whenNotToUse,x.practice].flat().join(' ').toLowerCase().includes(q));$('lessonList').innerHTML=items.slice(0,400).map(x=>'<button class="item" onclick="openLessonByName(\''+x.name+'\')"><span><strong>'+x.name+'</strong><small>'+simplePurpose(x)+'</small></span><span class="pill">'+(x.alias||'')+' →</span></button>').join('')||'<p>No matching lesson found.</p>'}
 function simplePurpose(x){let n=x.name;const map={LINE:'Draw a straight line from one point to another.',PLINE:'Draw many connected line parts. They stay as one object.',CIRCLE:'Draw a round shape.',RECTANG:'Draw a rectangle with four sides.',ARC:'Draw part of a circle.',MOVE:'Move an object to a new place.',COPY:'Make a copy and keep the first object.',ROTATE:'Turn an object around a point.',MIRROR:'Make a flipped copy of an object.',OFFSET:'Make a parallel copy at a set distance.',TRIM:'Cut off the part you do not need.',EXTEND:'Make a line longer until it meets another line.',ERASE:'Remove an object from your drawing.',HATCH:'Fill a closed area with a pattern.',ZOOM:'Make the drawing look bigger or smaller on screen.',PAN:'Move the view without moving the drawing.',LAYER:'Put drawing objects into groups you can show or hide.',BLOCK:'Join objects so you can use them together.'};return map[n]||x.purpose||'Use '+n+' to work with your drawing.'}
 function openLessonByName(name){current=data.find(x=>x.name===name)||{name,alias:'',category:'Tool',purpose:'Learn this AutoCAD tool.',steps:'',whenNotToUse:''};recent=[name,...recent.filter(x=>x!==name)].slice(0,30);localStorage.recent=JSON.stringify(recent);renderDetail();showPage('detail')}
+
 function renderDetail(){
-let x=current;
-let isShortcut=(x.category||'')==='Shortcuts';
-let shortcut=x.alias||'No short alias listed';
-let beginner={
-LINE:['Type L and press Enter.','Tap the first point.','Tap the next point.','Press Enter to finish.'],
-PLINE:['Type PL and press Enter.','Tap the start point.','Tap each next point to make connected parts.','Press Enter to finish.'],
-CIRCLE:['Type C and press Enter.','Tap the centre point.','Enter a radius or tap to set the size.'],
-RECTANG:['Type REC and press Enter.','Tap the first corner.','Tap the opposite corner.'],
-MOVE:['Type M and press Enter.','Select the object and press Enter.','Choose a base point.','Choose where to move it.'],
-COPY:['Type CO and press Enter.','Select the object and press Enter.','Choose a base point.','Choose where to place the copy.'],
-ERASE:['Type E and press Enter.','Select the object.','Press Enter to remove it.'],
-OFFSET:['Type O and press Enter.','Enter the gap distance.','Select the object.','Tap the side for the new copy.']
-};
-let steps=beginner[x.name]||(Array.isArray(x.steps)?x.steps:(typeof x.steps==='string'?x.steps.split(/;|\\. /).filter(Boolean):[]));
-let meaning=x.purpose||simplePurpose(x);
-let detail='';
-if(isShortcut){
- detail='<h3>How to use this key</h3><div class="step">'+(x.steps||'Press this key in AutoCAD.')+'</div><h3>Remember</h3><p>This is a keyboard shortcut. It is different from a short command alias typed at the Command Line.</p>';
-}else{
- detail='<h3>How to use it</h3>'+steps.map((s,i)=>'<div class="step"><b>Step '+(i+1)+':</b> '+s+'</div>').join('')+
- '<h3>When should you use it?</h3><p>'+(x.whenToUse||'Use it when this task is needed in your drawing.')+'</p>'+
- '<h3>When should you avoid it?</h3><p>'+(x.whenNotToUse||'Check the result before continuing. Use another tool if it better matches the task.')+'</p>'+
- '<h3>Practice</h3><p>'+(x.practice||'Open AutoCAD on your computer and repeat the steps on a copy of a practice drawing.')+'</p>';
-}
-$('detailContent').innerHTML='<div style="color:var(--red);font-weight:bold">'+(x.category||'AUTOCAD')+'</div><h1>'+x.name+'</h1><p class="meaning">'+meaning+'</p>'+
-(isShortcut?'':('<h3>Command alias</h3><p><span class="kbd">'+shortcut+'</span> '+(x.alias?'Type this alias at the Command Line, then press Enter.':'No default alias is listed here. Type the full command name, then press Enter.')+'</p>'))+
-'<h3>What does it do?</h3><p>'+meaning+'</p>'+detail+
-'<button class="primary" style="background:#303944" onclick="toggleFavorite(\\''+x.name+'\\')">'+(favorites.includes(x.name)?'★ Saved to Favorites':'☆ Add to Favorites')+'</button>'+
-'<button class="primary" style="background:#303944" onclick="markDone(\\''+x.name+'\\')">✓ Mark as learned</button>';
+ const x=current;
+ const isShortcut=(x.category||'')==='Shortcuts';
+ const shortcut=x.alias||'No short alias listed';
+ const beginner={
+  LINE:['Type L and press Enter.','Tap the first point.','Tap the next point.','Press Enter to finish.'],
+  PLINE:['Type PL and press Enter.','Tap the start point.','Tap each next point to make connected parts.','Press Enter to finish.'],
+  CIRCLE:['Type C and press Enter.','Tap the centre point.','Enter a radius or tap to set the size.'],
+  RECTANG:['Type REC and press Enter.','Tap the first corner.','Tap the opposite corner.'],
+  MOVE:['Type M and press Enter.','Select the object and press Enter.','Choose a base point.','Choose where to move it.'],
+  COPY:['Type CO and press Enter.','Select the object and press Enter.','Choose a base point.','Choose where to place the copy.'],
+  ERASE:['Type E and press Enter.','Select the object.','Press Enter to remove it.'],
+  OFFSET:['Type O and press Enter.','Enter the gap distance.','Select the object.','Tap the side for the new copy.']
+ };
+ const steps=beginner[x.name]||(Array.isArray(x.steps)?x.steps:(typeof x.steps==='string'?x.steps.split(/;|\\. /).filter(Boolean):[]));
+ const meaning=x.purpose||simplePurpose(x);
+ let detail='';
+ if(isShortcut){
+  detail='<h3>How to use this key</h3><div class="step">'+(x.steps||'Press this key in AutoCAD.')+'</div><h3>Remember</h3><p>This is a keyboard shortcut. It is different from a short command alias typed at the Command Line.</p>';
+ }else{
+  detail='<h3>How to use it</h3>'+steps.map((s,i)=>'<div class="step"><b>Step '+(i+1)+':</b> '+s+'</div>').join('')+
+   '<h3>When should you use it?</h3><p>'+(x.whenToUse||'Use it when this task is needed in your drawing.')+'</p>'+
+   '<h3>When should you avoid it?</h3><p>'+(x.whenNotToUse||'Check the result before continuing. Use another tool if it better matches the task.')+'</p>'+
+   '<h3>Practice</h3><p>'+(x.practice||'Open AutoCAD on your computer and repeat the steps on a copy of a practice drawing.')+'</p>';
+ }
+ $('detailContent').innerHTML='<div style="color:var(--red);font-weight:bold">'+(x.category||'AUTOCAD')+'</div><h1>'+x.name+'</h1><p class="meaning">'+meaning+'</p>'+
+  (isShortcut?'':('<h3>Command alias</h3><p><span class="kbd">'+shortcut+'</span> '+(x.alias?'Type this alias at the Command Line, then press Enter.':'No default alias is listed here. Type the full command name, then press Enter.')+'</p>'))+
+  '<h3>What does it do?</h3><p>'+meaning+'</p>'+detail+
+  '<button id="favoriteToggle" class="primary" style="background:#303944">'+(favorites.includes(x.name)?'★ Saved to Favorites':'☆ Add to Favorites')+'</button>'+
+  '<button id="markLearned" class="primary" style="background:#303944">✓ Mark as learned</button>';
+ $('favoriteToggle').addEventListener('click',()=>toggleFavorite(x.name));
+ $('markLearned').addEventListener('click',()=>markDone(x.name));
 }
 function toggleFavorite(n){favorites=favorites.includes(n)?favorites.filter(x=>x!==n):[n,...favorites];localStorage.favorites=JSON.stringify(favorites);updateStats();renderDetail()}
 function markDone(n){if(!completed.includes(n))completed.push(n);localStorage.completed=JSON.stringify(completed);updateStats();alert('Lesson marked as learned.')}
