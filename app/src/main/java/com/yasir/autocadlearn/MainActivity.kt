@@ -200,10 +200,10 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
     val context = androidx.compose.ui.platform.LocalContext.current
     var bookmarks by remember { mutableStateOf(readLessonSet(context, BOOKMARKS_KEY)) }
     var completed by remember { mutableStateOf(readLessonSet(context, COMPLETED_KEY)) }
-    val categories = listOf("All", "Saved", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates")
+    val categories = listOf("All", "Saved", "Completed", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates")
     val filtered = lessons.filter {
         (selectedVersion == "All" || selectedVersion in it.versions) &&
-        (category == "All" || (category == "Saved" && it.command in bookmarks) || it.category == category) &&
+        (category == "All" || (category == "Saved" && it.command in bookmarks) || (category == "Completed" && it.command in completed) || it.category == category) &&
         (query.isBlank() || listOf(it.command, it.alias, it.title, it.purpose, it.category, it.note, it.where, it.avoid, it.limitation, it.troubleshooting).plus(it.steps).any { s -> s.contains(query, true) })
     }
     fun toggleBookmark(lesson: Lesson) {
@@ -239,7 +239,15 @@ fun AutoCadLearningApp(lessons: List<Lesson> = emptyList()) {
                     )
                 }
                 Spacer(Modifier.weight(1f))
-                BottomBar(tab) { tab = it; selected = null }
+                BottomBar(tab) { item ->
+                    selected = null
+                    when (item) {
+                        "Favorites" -> { tab = "Library"; category = "Saved" }
+                        "History" -> { tab = "Library"; category = "Completed" }
+                        "Settings" -> tab = "Settings"
+                        else -> tab = item
+                    }
+                }
             }
         }
     }
@@ -499,7 +507,7 @@ private fun LibraryScreen(
         SearchBox(query, onQuery)
         Spacer(Modifier.height(10.dp))
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(7.dp)) {
-            listOf("All", "Saved", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates").forEach { item ->
+            listOf("All", "Saved", "Completed", "Draw", "Modify", "Layers", "View", "Annotation", "Settings", "Blocks", "Output", "Files", "Inquiry", "Selection", "Layouts", "3D", "Shortcuts", "Version updates").forEach { item ->
                 FilterChip(selected = category == item, onClick = { onCategory(item) }, label = { Text(item) })
             }
         }
