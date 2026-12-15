@@ -13572,6 +13572,928 @@
       ],
       "verifiedOn": "2026-12-15",
       "changeNote": "Introduced in AutoCAD 2027.1; AutoCAD LT availability added in 2027.1.1."
+    },
+    {
+      "name": "COUNTLIST",
+      "kind": "command",
+      "category": "Inquiry",
+      "purpose": "Opens the Count palette to view and manage counted blocks.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COUNTLIST at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COUNTLIST when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run COUNTLIST under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "COUNTLISTCLOSE",
+      "kind": "command",
+      "category": "Inquiry",
+      "purpose": "Closes the Count palette.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COUNTLISTCLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COUNTLISTCLOSE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run COUNTLISTCLOSE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "COUNTNAVNEXT",
+      "kind": "command",
+      "category": "Inquiry",
+      "purpose": "Zooms to the next object in the current count result.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COUNTNAVNEXT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COUNTNAVNEXT when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run COUNTNAVNEXT under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; use while a count result is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "COUNTNAVPREV",
+      "kind": "command",
+      "category": "Inquiry",
+      "purpose": "Zooms to the previous object in the current count result.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COUNTNAVPREV at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COUNTNAVPREV when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run COUNTNAVPREV under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; use while a count result is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "TRACEBACK",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Displays the host drawing at full saturation while dimming trace geometry.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACEBACK at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACEBACK when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run TRACEBACK under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; use while a trace is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "TRACEFRONT",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Displays the active trace at full saturation while dimming the host drawing geometry.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACEFRONT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACEFRONT when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run TRACEFRONT under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; use while a trace is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "TRACEPALETTEOPEN",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Opens the Trace palette to view traces available in the current drawing.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACEPALETTEOPEN at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACEPALETTEOPEN when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run TRACEPALETTEOPEN under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "TRACEPALETTECLOSE",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Closes the Trace palette.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACEPALETTECLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACEPALETTECLOSE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run TRACEPALETTECLOSE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "PUSHTODOCSOPEN",
+      "kind": "command",
+      "category": "Output",
+      "purpose": "Opens the Push to Autodesk Docs palette to select AutoCAD layouts for PDF upload to Autodesk Docs.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "obsoleteVersion": "2027",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type PUSHTODOCSOPEN at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use PUSHTODOCSOPEN when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run PUSHTODOCSOPEN under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; replaced by Push to Forma Data Management commands in 2027.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "PUSHTODOCSCLOSE",
+      "kind": "command",
+      "category": "Output",
+      "purpose": "Closes the Push to Autodesk Docs palette.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "obsoleteVersion": "2027",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type PUSHTODOCSCLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use PUSHTODOCSCLOSE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run PUSHTODOCSCLOSE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; replaced by Push to Forma Data Management commands in 2027.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "SHARE",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Shares a link to a copy of the current drawing for viewing or editing in the AutoCAD web app; the copy includes xrefs and images.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type SHARE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use SHARE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run SHARE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "CUTBASE",
+      "kind": "command",
+      "category": "Modify",
+      "purpose": "Copies selected objects to the Clipboard with a specified base point, then removes them from the drawing.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type CUTBASE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use CUTBASE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run CUTBASE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "SELECTCOUNT",
+      "kind": "command",
+      "category": "Inquiry",
+      "purpose": "Finds objects within the active count that match the properties of selected objects and adds them to the selection set.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type SELECTCOUNT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use SELECTCOUNT when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run SELECTCOUNT under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; only available while a count is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "TRACEEDIT",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Changes the active trace to edit mode.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACEEDIT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACEEDIT when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run TRACEEDIT under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; use while a trace is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "TRACEVIEW",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Changes the active trace to view mode.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACEVIEW at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACEVIEW when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run TRACEVIEW under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; use while a trace is active.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "DETECTCONVERT",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Displays the Convert dialog to convert highlighted detected instances into blocks.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type DETECTCONVERT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use DETECTCONVERT when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run DETECTCONVERT under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "DETECTREMOVE",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Removes selected instances from the current Detect result set.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type DETECTREMOVE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use DETECTREMOVE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run DETECTREMOVE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "DETECTPRIMARY",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Specifies the detected instance from which a new block definition is created.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type DETECTPRIMARY at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use DETECTPRIMARY when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run DETECTPRIMARY under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "-BSEARCH",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "At the Command prompt, converts selected entities and identical instances into blocks.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -BSEARCH at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use -BSEARCH when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run -BSEARCH under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "ACTIVITYINSIGHTSCLOSE",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Closes the Activity Insights palette.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type ACTIVITYINSIGHTSCLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use ACTIVITYINSIGHTSCLOSE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run ACTIVITYINSIGHTSCLOSE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD in 2024; became available in AutoCAD LT in 2025.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "ASSISTANTCLOSE",
+      "kind": "command",
+      "category": "Interface",
+      "purpose": "Closes Autodesk Assistant.",
+      "introducedVersion": "2024.1",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type ASSISTANTCLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use ASSISTANTCLOSE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run ASSISTANTCLOSE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; introduced in the 2024.1 update.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024.1; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "FADEMARKUP",
+      "kind": "command",
+      "category": "Annotation",
+      "purpose": "Fades individual markups so they are less visible on a trace.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type FADEMARKUP at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use FADEMARKUP when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run FADEMARKUP under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "-FADEMARKUP",
+      "kind": "command",
+      "category": "Annotation",
+      "purpose": "Command-line version for fading individual markups on a trace.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -FADEMARKUP at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use -FADEMARKUP when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run -FADEMARKUP under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "-BREPLACE",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "At the Command prompt, replaces an existing block reference with a specified block.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -BREPLACE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use -BREPLACE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run -BREPLACE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "BLOCKSDATAOPTION",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Displays the Data Collection Consent dialog box.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type BLOCKSDATAOPTION at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use BLOCKSDATAOPTION when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run BLOCKSDATAOPTION under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "PUSHTOFORMACLOSE",
+      "kind": "command",
+      "category": "Output",
+      "purpose": "Closes the Push to Forma Data Management palette.",
+      "introducedVersion": "2027",
+      "versions": [
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type PUSHTOFORMACLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use PUSHTOFORMACLOSE when you need the function described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
+      "practice": "In a copy of a practice drawing, run PUSHTOFORMACLOSE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2027; availability and workflow prerequisites are noted above."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
