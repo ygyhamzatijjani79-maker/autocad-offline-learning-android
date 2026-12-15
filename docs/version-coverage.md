@@ -1,46 +1,70 @@
 # Multi-version coverage policy
 
-## Releases in the initial coverage set
+## Requested release coverage
 
-The first planned comparison set is **AutoCAD 2024, 2025, 2026, and 2027**. The app is a learning guide, so it will explain shared fundamentals once and attach release-specific notes to the relevant lessons.
+The intended coverage is **AutoCAD 2021–2028**, with AutoCAD 2021 as the baseline/default data set because the user supplied the most extensive local source package for that release.
 
-| Release | Catalogue treatment | Verified examples of release-specific topics |
+| Release | Status as checked 2026-12-15 | Library treatment |
 |---|---|---|
-| AutoCAD 2024 | Baseline release for the first version-comparison set | 2024 updates include Activity Insights, Smart Blocks placement/replacement, Markup Import/Assist and Trace enhancements. |
-| AutoCAD 2025 | Compare changes against 2024 | 2025.1 documentation describes updates to sharing Autodesk Docs drawing links, Activity Insights, multileader layer assignment, and BCONVERT behavior. |
-| AutoCAD 2026 | Compare changes against 2025 | 2026 documentation highlights Connected Support Files, What's Changed in Activity Insights, Smart Blocks search/convert and detect/convert improvements, plus layer-related system variables for some object types. |
-| AutoCAD 2027 | Newest release in this initial set; label cloud-connected capabilities clearly | Autodesk lists Autodesk Assistant, Forma Data Management/Checkout, Geometry Cleanup, Connected References and Connected Support Files among 2027 highlights. Availability can depend on subscription, platform, region, and cloud access. |
+| 2021 | Official release and local source package inspected | Baseline: import verified SVF, CUIX, PGP and MLN data, then enrich from Autodesk documentation. |
+| 2022 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
+| 2023 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
+| 2024 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
+| 2025 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
+| 2026 | Official Autodesk Help release documentation available | Include 2026.1 and 2026.1.1 updates as distinct release/update events where Autodesk documents them. |
+| 2027 | Official Autodesk Help release documentation available | Include 2027 and 2027.1/1.1 updates as distinct release/update events where documented. |
+| 2028 | Not listed in Autodesk's available AutoCAD release catalog as checked 2026-12-15 | Pending only. Do not invent 2028 features, commands, API versions, or compatibility. Add after official Autodesk publication. |
 
-These are examples, not exhaustive release notes. The catalogue must not imply that a cloud-connected feature is available offline merely because the lesson itself is stored offline.
+## Baseline and version history
 
-## Lesson compatibility metadata
+AutoCAD 2021 is the default baseline, not a claim that every feature remains unchanged in later releases. Each logical item should have one canonical identity and a version history:
 
-Every command, setting, interface walkthrough, or feature lesson should carry:
+- introducedIn
+- lastVerifiedIn
+- availableIn
+- updatedIn
+- deprecatedIn
+- removedIn
+- replacedBy
+- productScope
+- platformScope
+- editionScope
+- sourceReferences
 
-- `product`: AutoCAD, AutoCAD LT, or named specialized toolset
-- `platform`: Windows, macOS, web, or mobile
-- `versions`: explicit release years verified for that lesson
-- `availability`: built-in, subscription/entitlement-dependent, toolset-specific, platform-specific, or cloud-connected
-- `change_note`: what changed, where relevant
-- `source_title` and `source_url`: Autodesk reference used for verification
-- `verified_on`: date the documentation was checked
+If an item exists in 2021 and changes in 2024, keep one canonical record with a 2021 description and a 2024 change event. If it is removed in 2025, the record remains searchable and must say it is unavailable in 2025 and later verified versions.
 
-## How the app should explain differences
+## Source and category separation
 
-1. Show a shared lesson for concepts that remain materially consistent.
-2. Add a visible version selector or release badges when a workflow differs.
-3. Show the exact changed prompt, option, ribbon location, system variable, or limitation.
-4. Mark uncertain or unverified behavior as needing verification; do not guess.
-5. Keep Windows desktop instructions separate from Mac, web/mobile, AutoCAD LT, and specialized toolsets.
-6. Explain file/API compatibility separately from the product's marketing year.
+Keep these data types separate:
+- Commands
+- Tools / UI controls
+- Command aliases from PGP
+- Keyboard shortcuts and temporary override keys
+- System variables
+- Settings and styles
+- Menu macros
+- AutoLISP functions
+- ActiveX API
+- Managed .NET API
+- ObjectARX API
+- DXF reference and group codes
+- Release notes and change events
 
-## Important distinctions
+A Ribbon button or Toolbar button is a UI placement/control linked to an underlying command or macro; it must not be misrepresented as a second native command. Keep its placement metadata separately.
 
-- A command name, command alias, function key, ribbon button, system variable, and user-defined shortcut are different kinds of reference entries.
-- Alias files and custom keyboard shortcuts can be changed by users; the app must label defaults separately from customizable entries.
-- Product-year names are not always the same as internal release/API identifiers. For example, Autodesk documents R26.0 as AutoCAD 2027, R25.1 as 2026, R25.0 as 2025, and R24.3 as 2024.
-- AutoCAD specialized toolsets (such as Architecture, Mechanical, Electrical, Map 3D, Plant 3D) need their own coverage labels; they must not be mixed into base AutoCAD instructions without warning.
+## Per-version comparison behavior
 
-## Offline boundary
+When a learner selects a release, the record should show only the behavior and UI path verified for that release. If a command, option, variable, API member, or workflow did not exist in that release, show an explicit “Not available in AutoCAD [year]” state. Do not display later-release instructions as if they applied to the selected older version.
 
-All lesson text, diagrams, indexes, and demonstrations will be bundled locally. A lesson about cloud collaboration may explain its purpose and show an offline illustration, but the app will clearly state that the real cloud service requires connectivity and any required Autodesk entitlement.
+## Source quality
+
+Prefer Autodesk Product Help, developer references, release notes, and SDK/API compatibility tables. Preserve source title, URL, release/update heading, product applicability, platform, and verification date. Third-party sources may supplement but must not override official Autodesk behavior without a clear conflict note.
+
+## Offline and app integration sequence
+
+1. Complete research and normalization of the Library dataset.
+2. Run duplicate and cross-reference audits.
+3. Validate version coverage and source citations.
+4. Only after the Library is complete, wire the app's buttons, search scopes, filters, and version selector to this one dataset.
+5. Verify the app's search behavior and version-specific unavailable states.
+6. Remove the old embedded catalogue only after the new Library is verified end-to-end.
