@@ -184,3 +184,15 @@ The audit excludes layout-only Ribbon rows/separators/panel breaks and generic c
 Machine-readable family counts and normalization rules: `app/src/main/assets/catalogue/autocad-2021-cuix-expanded-inventory.json`.
 
 This completes the reproducible typed-entry count for the selected CUIX families. It does **not** complete the full descriptive Library, API member census, 2022–2027 release history or app integration. No UI, HTML, buttons, Home, History, About or `main` branch was changed.
+
+
+## Reproducible CUIX extraction utility
+
+Added `tools/import_autocad_cuix.py`. It reads the supplied CUIX ZIP, parses all `.cui` XML parts, emits the selected typed record families, preserves source UIDs/part provenance, and applies the same per-family normalized-subtree deduplication rule documented in the expanded inventory JSON.
+
+Usage:
+```bash
+python tools/import_autocad_cuix.py acad.CUIX autocad-2021-cuix-records.json
+```
+
+The importer is a source-extraction utility only; it has not yet been wired into the Android app or the new JavaScript Library runtime.
