@@ -147,7 +147,7 @@ The current branch contains the structural CUIX audit and normalized alias/syste
 
 ### Additional 2021 command and shortcut enrichment
 
-- `command-reference-details-2021.json` now contains 14 individually verified command records, including LAYER. It remains a partial detail set against the 722-name command index.
+- `command-reference-details-2021.json` now contains 15 individually verified command records, including LAYER. It remains a partial detail set against the 722-name command index.
 - `shortcut-reference-2021.json` contains 5 common shortcut examples checked against Autodesk's 2021 Help. The CUIX audit counts 42 unique accelerator bindings; the 5 examples are not represented as the full accelerator inventory.
 - No shortcut binding has been inferred from command aliases. PGP aliases and CUIx keyboard shortcuts remain distinct categories.
 
