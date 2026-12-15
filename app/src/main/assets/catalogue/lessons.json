@@ -307,7 +307,8 @@
       "changeNote": "AutoCAD 2021 changed the default behavior to Quick mode; TRIMEXTENDMODE controls the streamlined input behavior.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "updatedVersion": "2021"
     },
     {
       "name": "EXTEND",
@@ -346,7 +347,8 @@
       "changeNote": "AutoCAD 2021 changed the default behavior to Quick mode; TRIMEXTENDMODE controls the streamlined input behavior.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "updatedVersion": "2021"
     },
     {
       "name": "FILLET",
@@ -9745,7 +9747,8 @@
       "changeNote": "AutoCAD 2021 introduced revised-cloud chord-length controls and a dedicated revision-cloud object display in Properties.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "updatedVersion": "2021"
     },
     {
       "name": "LAYLOCK",
@@ -10028,7 +10031,8 @@
       "changeNote": "AutoCAD 2021 expanded the Quick option to measure area and perimeter inside enclosed plan-view spaces.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "updatedVersion": "2021"
     },
     {
       "name": "MASSPROP",
