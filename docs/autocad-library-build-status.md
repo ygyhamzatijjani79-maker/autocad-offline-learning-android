@@ -2,58 +2,63 @@
 
 Checked and committed on 2026-12-15 to branch `library/import-autocad-2021-system-variables`.
 
-## Imported normalized source indexes
+## Verified AutoCAD 2021 source indexes
 
-| Dataset | Records | Source |
+| Dataset | Verified records / count | Source and qualification |
 |---|---:|---|
-| AutoCAD 2021 system-variable names | 847 | `default.svf` |
-| AutoCAD 2021 CLI command names | 722 | `acad.CUIX` / `MenuGroup.cui` |
-| AutoCAD 2021 external command definitions | 9 | `acad.pgp` |
-| AutoCAD 2021 multiline style | 1 | `acad.mln` |
+| System-variable names | 847 | `default.svf`; captured profile snapshot, names only |
+| CLI command names | 722 | `acad.CUIX` / `MenuGroup.cui`; deduplicated command-name index |
+| PGP alias mappings | 400 retained rows | `acad.pgp`; 399 unique alias names because DDUCS has two targets |
+| External command definitions | 9 | Separate PGP section; not ordinary aliases |
+| Multiline style definitions | 1 | `acad.mln`; STANDARD |
 
 Files:
 - `app/src/main/assets/catalogue/system-variables-2021.json`
 - `app/src/main/assets/catalogue/cli-commands-2021.json`
+- `app/src/main/assets/catalogue/command-aliases-2021.json`
 - `app/src/main/assets/catalogue/external-commands-2021.json`
 - `app/src/main/assets/catalogue/multiline-styles-2021.json`
 
-## Audited, not yet imported as full records
+### Data-quality qualifications
 
-The CUIX structural audit currently reports **4,251 unique entries** across:
-- 2,164 macro definitions
-- 722 CLI command names
-- 783 Ribbon button definitions
-- 374 Toolbar button bindings
-- 42 keyboard accelerator bindings
-- 166 structurally unique pop-up menus
+- The 847 SVF records are names from one captured profile. They are not yet a full dictionary with Autodesk descriptions, defaults, valid values, or read/write flags. Captured values must not be presented as universal defaults.
+- The PGP JSON has been programmatically recounted: 400 rows, 399 distinct alias names, and 9 external command definitions. CP's identical duplicate source mapping is retained once; both DDUCS targets are preserved. See `docs/autocad-2021-pgp-alias-count-audit.md`.
+- The original `acad.pgp` is not present in the current working runtime for a fresh byte-level re-parse; this is an internal JSON/count audit, not a new source extraction.
 
-The CLI command names are imported, but the full macro records and their references, Ribbon/Toolbar controls, keyboard accelerators, and pop-up menu structures still need to be normalized and imported. The 4,251 audit count is not a claim that all 4,251 full records are already present in the new Library.
+## CUIX structural audit (source-level, not yet full Library records)
 
-The PGP audit reports:
-- 401 raw alias mappings
-- 400 unique alias mappings
-- 399 unique alias names
-- 9 external command definitions (already imported separately)
-- CP has one repeated identical mapping.
-- DDUCS has two conflicting targets; both must be preserved and flagged.
+The corrected deduplicated count is **4,251 unique entries**:
 
-The alias mappings have been audited but are not yet imported as a normalized alias dataset.
+| Category | Unique entries |
+|---|---:|
+| Menu macro definitions | 2,164 |
+| CLI command names | 722 |
+| Ribbon button definitions | 783 |
+| Toolbar button bindings | 374 |
+| Keyboard accelerator bindings | 42 |
+| Pop-up menu definitions | 166 |
+| **Total** | **4,251** |
 
-## Official documentation research
+The 1,542 unique macro-body strings are attached to macro definitions, not counted as separate command records. Ribbon and Toolbar controls are UI placements linked to macros, not automatically separate native commands. Earlier 4,299 total was corrected after structural deduplication. Details: `docs/autocad-2021-cuix-deduplication-audit.md` and `app/src/main/assets/catalogue/autocad-2021-cuix-audit.json`.
+
+## Autodesk release and API research
 
 Committed:
+- `docs/autocad-official-release-change-index.md` — verified starter list of selected new/updated/obsolete command and system-variable changes; explicitly **not exhaustive**.
+- `app/src/main/assets/catalogue/api-member-census-2021-2027.json` — official Autodesk Developer Help landing-page map for each release 2021–2027, API family taxonomy, deduplication rules, and separate fields for total/new/changed/removed counts.
 - `docs/autocad-release-api-compatibility.md`
-- `docs/autocad-official-release-change-index.md`
 - `docs/version-coverage.md`
 - `app/src/main/assets/catalogue/autocad-library-research-manifest.json`
 - `app/src/main/assets/catalogue/library.schema.json`
 
-The API compatibility research confirms the base SDK/runtime table for AutoCAD 2021–2027 and separately records the .NET 10.0 update considerations for AutoCAD 2025.1.4 and 2026.1.2. AutoCAD 2027 is a binary-breaking .NET and ObjectARX release requiring recompilation of earlier applications. AutoCAD 2028 remains pending because Autodesk's available release catalog did not list it on the check date.
+Autodesk Developer Help landing pages have been located for all seven releases 2021–2027. The census file deliberately leaves total API member counts null until the full reference indexes are enumerated and canonical members deduplicated. In particular, Managed .NET What's New topic links, ObjectARX What's New topic links, and ActiveX changed-class rows are **delta evidence**, not total API member counts.
+
+The new/obsolete command and system-variable index also remains a starter extraction. It must not be represented as the full set of release changes until every Autodesk row and applicable update heading has been parsed.
 
 ## Not changed
 
-- The app UI and Android source code were not changed.
-- The old embedded catalogue was not removed yet.
+- App UI, logo, and Android source code were not changed.
+- The old embedded catalogue has not been removed or replaced yet.
 - No APK was built.
 - The main branch was not changed.
-- Work remains isolated on the research branch until the new Library data is complete and verified.
+- Research remains isolated on this branch until the complete Library datasets are verified.
