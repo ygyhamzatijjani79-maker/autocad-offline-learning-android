@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 official developer reference map",
+  "checkedDate": "2026-12-15",
+  "release": "2021",
+  "scope": "Windows desktop AutoCAD developer APIs; API families must remain separate.",
+  "families": [
+    {
+      "family": "AutoLISP",
+      "subfamily": "AutoLISP language and functions",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "Developer Guide and Reference Guide listed in Autodesk 2021 Developer Help; member enumeration pending."
+    },
+    {
+      "family": "DCL",
+      "subfamily": "Dialog Control Language",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "Tiles Reference and Predefined Attributes Reference listed; tile and attribute enumeration pending."
+    },
+    {
+      "family": "ActiveX",
+      "subfamily": "ActiveX/VBA",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "Reference Guide and Object Model listed; object, method, property, and event enumeration pending."
+    },
+    {
+      "family": "Managed .NET",
+      "subfamily": "Managed .NET API",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "Developer Guide and Reference Guide listed; class/member enumeration pending."
+    },
+    {
+      "family": "ObjectARX",
+      "subfamily": "C++ API",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "Reference Guide listed; classes, member functions, global functions, namespaces, enums, structs, and macros require enumeration."
+    },
+    {
+      "family": "DXF",
+      "subfamily": "Drawing Interchange Format",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "DXF Reference listed in General Resources; entity, table, object, and group-code enumeration pending."
+    },
+    {
+      "family": "JavaScript",
+      "subfamily": "JavaScript API",
+      "guide": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "coverage": "Reference Guide listed; inclusion in the agreed core API inventory to be confirmed separately."
+    }
+  ],
+  "compatibility": {
+    "objectArxSdk": "24.0",
+    "managedDotNetFramework": "4.8 (.NET Framework)",
+    "activeXProgId": "AutoCAD.Application.24"
+  },
+  "countingPolicy": "No total API member counts are asserted until the relevant full reference indexes have been enumerated and canonicalized. What's New topics are release deltas, not full inventory totals.",
+  "sources": [
+    "https://help.autodesk.com/view/OARX/2021/ENU/",
+    "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Customization/files/GUID-D54B0935-1638-4F97-8B37-1EC3635A1E71.htm",
+    "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-Customization/files/GUID-C21B8F00-C7DE-4E44-8006-D5DC99199F31.htm"
+  ]
+}
