@@ -636,7 +636,6 @@
     },
     {
       "name": "ORTHO",
-      "alias": "F8",
       "category": "Settings",
       "purpose": "Constrains cursor movement to horizontal and vertical directions.",
       "steps": "Toggle with F8 while drawing or modifying.",
