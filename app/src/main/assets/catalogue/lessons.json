@@ -8832,7 +8832,7 @@
       "versions": [
         "2027"
       ],
-      "availability": "Release-specific reference for AutoCAD 2027; verify availability in the exact edition and update.",
+      "availability": "AutoCAD in 2027; AutoCAD LT support added in 2027.1.1.",
       "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — CHECKOUT",
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=CHECKOUT",
       "verifiedOn": "2026-12-15",
@@ -8841,7 +8841,7 @@
       ],
       "whenToUse": "Use it when checking whether a command or feature changed in a particular release.",
       "practice": "Choose one item in this release summary and verify its availability and behavior in the installed AutoCAD edition and update.",
-      "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
+      "changeNote": "Introduced in AutoCAD 2027; AutoCAD LT support was added in 2027.1.1. General usability enhancements followed in 2027.1.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "kind": "command-or-release-feature",
@@ -13223,7 +13223,7 @@
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ACTIVITYINSIGHTSOPEN"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2024; availability and point-update differences are noted above."
+      "changeNote": "Introduced in AutoCAD 2024; AutoCAD LT availability began in 2025, with further Activity Insights updates in 2025."
     },
     {
       "name": "COPYFROMTRACE",
@@ -13295,7 +13295,7 @@
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ASSISTANTOPEN"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2024.1; availability and point-update differences are noted above."
+      "changeNote": "Introduced in AutoCAD 2024.1; functionality and personalized recommendations were enhanced in 2027.1."
     },
     {
       "name": "DETECT",
@@ -13363,7 +13363,7 @@
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BDETECT"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2026; availability and point-update differences are noted above."
+      "changeNote": "Introduced in AutoCAD 2026; Smart Blocks Detect and Convert was fully implemented in 2026.1.1 and is no longer Tech Preview."
     },
     {
       "name": "BSEARCH",
@@ -13397,7 +13397,7 @@
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BSEARCH"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2026; availability and point-update differences are noted above."
+      "changeNote": "Introduced in AutoCAD 2026; 2026.1 added support for BCONVERTLAYER."
     },
     {
       "name": "IMAGEASYNCWAIT",
@@ -13468,7 +13468,7 @@
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=FASTSHADEDMODE"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2023; availability and point-update differences are noted above."
+      "changeNote": "Introduced in AutoCAD 2023; 2027.1 added support for the Realistic visual style."
     },
     {
       "name": "TRACEVPSUPPORT",
@@ -13571,7 +13571,7 @@
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=CHECKOUTSUPPORT"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2027.1.1; availability and point-update differences are noted above."
+      "changeNote": "Introduced in AutoCAD 2027.1.1 to support the CHECKOUT feature."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
