@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 20 individually verified command records"
+    "coverageStatus": "partial; 22 individually verified command records"
   },
   "records": [
     {
@@ -66,6 +66,63 @@
       }
     },
     {
+      "id": "command:autocad:windows:3dmove",
+      "kind": "command",
+      "canonicalName": "3DMOVE",
+      "summary": "Displays the 3D Move gizmo to move 3D objects and subobjects freely or constrain movement to an axis or plane.",
+      "usage": "Select 3D objects, then use the gizmo to constrain movement along an axis or plane. The gizmo also supports copying, setting a base point, specifying a second point, and entering a displacement.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-35FD374D-CD9F-4EC6-B50E-7C368B67DFB5.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page describes gizmo axis/plane constraints, copy, base point, second point, and displacement."
+      }
+    },
+    {
+      "id": "command:autocad:windows:3dorbit",
+      "kind": "command",
+      "canonicalName": "3DORBIT",
+      "summary": "Provides interactive 3D viewing with the mouse in the current viewport.",
+      "usage": "Activates 3D Orbit mode; horizontal dragging moves the camera parallel to the WCS XY plane and vertical dragging moves it along the Z axis. Objects cannot be edited while the command is active. Right-click opens viewing options; Shift+mouse wheel temporarily enters orbit mode.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-85CE824C-0AF4-4890-8487-ADBC92BF08F1.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-08F8CD88-6263-48B5-BA32-1C49F17AD17C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 command page documents interactive camera movement and command restrictions; 2021 viewing guide states 3D navigation tools are unavailable in AutoCAD LT."
+      }
+    },
+    {
       "id": "command:autocad:windows:3drotate",
       "kind": "command",
       "canonicalName": "3DROTATE",
@@ -119,6 +176,35 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:chamfer",
+      "kind": "command",
+      "canonicalName": "CHAMFER",
+      "summary": "Bevels or chamfers the edges of two 2D objects or the adjacent faces of a 3D solid.",
+      "usage": "For 2D geometry, select two objects or polyline segments and define the chamfer by two distances or by a distance and angle. The Trim option controls whether the selected objects are trimmed or extended to meet the chamfer; TRIMMODE stores the trim behavior and CHAMMODE stores the chamfer method. Multiple applies the operation to more than one pair. In AutoCAD (not AutoCAD LT), chamfers can also be applied to edges of 3D solids or surfaces by choosing a base surface and edge set.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B1DCF991-90A7-4DB0-96FC-BDA3FB76337C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "The 2021 command page documents 2D distance/angle methods, Trim, Multiple, and the separate 3D solid/surface workflow with LT limitation."
       }
     },
     {
@@ -234,6 +320,63 @@
       }
     },
     {
+      "id": "command:autocad:windows:extend",
+      "kind": "command",
+      "canonicalName": "EXTEND",
+      "summary": "Extends objects to meet the edges of other objects.",
+      "usage": "AutoCAD 2021 documents Quick and Standard modes. Quick mode treats all objects as potential boundary edges; Standard mode prompts for boundary edges before selecting objects to extend. Shift-select can trim instead, and TRIMEXTENDMODE controls the default mode.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-89DD7B0F-F4F1-410D-9A3A-5847CA5F8744.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page describes Quick and Standard modes, boundary-edge selection, shift-select-to-trim, and TRIMEXTENDMODE."
+      }
+    },
+    {
+      "id": "command:autocad:windows:extrude",
+      "kind": "command",
+      "canonicalName": "EXTRUDE",
+      "summary": "Creates a 3D solid or surface by extending a curve into 3D space.",
+      "usage": "Closed curves can create solids or surfaces; open curves create surfaces. Options include Mode, Path, Taper angle, and Direction. The path option follows a selected path and ends on a plane perpendicular to that path at its endpoint.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-520D62BD-4408-4708-8DA4-6B31D678058C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command-related reference",
+        "status": "verified",
+        "notes": "Autodesk 2021 Help page 'About Creating a Solid or Surface by Extruding' explicitly describes EXTRUDE behavior and options."
+      }
+    },
+    {
       "id": "command:autocad:windows:hatch",
       "kind": "command",
       "canonicalName": "HATCH",
@@ -259,6 +402,35 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:join",
+      "kind": "command",
+      "canonicalName": "JOIN",
+      "summary": "Joins the endpoints of linear and curved objects to create a single object.",
+      "usage": "Select one or more source objects, then select compatible objects to join. Supported inputs include lines, polylines, 3D polylines, arcs, elliptical arcs, helixes, and splines; construction lines, rays, and closed objects cannot be joined. The resulting object depends on the first/source object, the selected object types, and whether the objects are coplanar. For example, a line source joins only collinear lines, while a polyline source can accept lines, polylines, and arcs.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-4D2A28C3-3E7F-4830-BE6A-7C9907C95488.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "The 2021 JOIN page lists supported source types, exclusions, and source-object-dependent join rules."
       }
     },
     {
@@ -315,6 +487,34 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:loft",
+      "kind": "command",
+      "canonicalName": "LOFT",
+      "summary": "Creates a 3D solid or surface in the space between several cross sections.",
+      "usage": "Specify at least two cross sections in lofting order. Open cross sections create surfaces; closed cross sections can create solids or surfaces depending on Mode. Optional Guides control the shape and point correspondence; Path uses a single curve that must intersect all cross-section planes. Settings include ruled or smooth-fit behavior, with continuity and bulge controls available when LOFTNORMALS is set to 1.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-0A041818-2E32-4212-A3D8-CE0361C3D229.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "The 2021 page specifies cross-section types, open/closed behavior, Mode, Guides, Path, and LOFTNORMALS-dependent options."
       }
     },
     {
@@ -427,148 +627,6 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
-      }
-    },
-    {
-      "id": "command:autocad:windows:extend",
-      "kind": "command",
-      "canonicalName": "EXTEND",
-      "summary": "Extends objects to meet the edges of other objects.",
-      "usage": "AutoCAD 2021 documents Quick and Standard modes. Quick mode treats all objects as potential boundary edges; Standard mode prompts for boundary edges before selecting objects to extend. Shift-select can trim instead, and TRIMEXTENDMODE controls the default mode.",
-      "scope": {
-        "product": [
-          "AutoCAD",
-          "AutoCAD LT"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-89DD7B0F-F4F1-410D-9A3A-5847CA5F8744.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "2021 page describes Quick and Standard modes, boundary-edge selection, shift-select-to-trim, and TRIMEXTENDMODE."
-      }
-    },
-    {
-      "id": "command:autocad:windows:3dmove",
-      "kind": "command",
-      "canonicalName": "3DMOVE",
-      "summary": "Displays the 3D Move gizmo to move 3D objects and subobjects freely or constrain movement to an axis or plane.",
-      "usage": "Select 3D objects, then use the gizmo to constrain movement along an axis or plane. The gizmo also supports copying, setting a base point, specifying a second point, and entering a displacement.",
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-35FD374D-CD9F-4EC6-B50E-7C368B67DFB5.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "2021 page describes gizmo axis/plane constraints, copy, base point, second point, and displacement."
-      }
-    },
-    {
-      "id": "command:autocad:windows:3dorbit",
-      "kind": "command",
-      "canonicalName": "3DORBIT",
-      "summary": "Provides interactive 3D viewing with the mouse in the current viewport.",
-      "usage": "Activates 3D Orbit mode; horizontal dragging moves the camera parallel to the WCS XY plane and vertical dragging moves it along the Z axis. Objects cannot be edited while the command is active. Right-click opens viewing options; Shift+mouse wheel temporarily enters orbit mode.",
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-85CE824C-0AF4-4890-8487-ADBC92BF08F1.htm",
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-08F8CD88-6263-48B5-BA32-1C49F17AD17C.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "2021 command page documents interactive camera movement and command restrictions; 2021 viewing guide states 3D navigation tools are unavailable in AutoCAD LT."
-      }
-    },
-    {
-      "id": "command:autocad:windows:extrude",
-      "kind": "command",
-      "canonicalName": "EXTRUDE",
-      "summary": "Creates a 3D solid or surface by extending a curve into 3D space.",
-      "usage": "Closed curves can create solids or surfaces; open curves create surfaces. Options include Mode, Path, Taper angle, and Direction. The path option follows a selected path and ends on a plane perpendicular to that path at its endpoint.",
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-520D62BD-4408-4708-8DA4-6B31D678058C.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command-related reference",
-        "status": "verified",
-        "notes": "Autodesk 2021 Help page 'About Creating a Solid or Surface by Extruding' explicitly describes EXTRUDE behavior and options."
-      }
-    },
-    {
-      "id": "command:autocad:windows:loft",
-      "kind": "command",
-      "canonicalName": "LOFT",
-      "summary": "Creates a 3D solid or surface in the space between several cross sections.",
-      "usage": "Specify at least two cross sections in lofting order. Open cross sections create surfaces; closed cross sections can create solids or surfaces depending on Mode. Optional Guides control the shape and point correspondence; Path uses a single curve that must intersect all cross-section planes. Settings include ruled or smooth-fit behavior, with continuity and bulge controls available when LOFTNORMALS is set to 1.",
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-0A041818-2E32-4212-A3D8-CE0361C3D229.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "The 2021 page specifies cross-section types, open/closed behavior, Mode, Guides, Path, and LOFTNORMALS-dependent options."
       }
     }
   ],
