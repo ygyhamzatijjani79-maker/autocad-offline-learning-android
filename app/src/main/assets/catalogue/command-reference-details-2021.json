@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 19 individually verified command records"
+    "coverageStatus": "partial; 20 individually verified command records"
   },
   "records": [
     {
@@ -541,6 +541,34 @@
         "sourceType": "Autodesk AutoCAD 2021 official command-related reference",
         "status": "verified",
         "notes": "Autodesk 2021 Help page 'About Creating a Solid or Surface by Extruding' explicitly describes EXTRUDE behavior and options."
+      }
+    },
+    {
+      "id": "command:autocad:windows:loft",
+      "kind": "command",
+      "canonicalName": "LOFT",
+      "summary": "Creates a 3D solid or surface in the space between several cross sections.",
+      "usage": "Specify at least two cross sections in lofting order. Open cross sections create surfaces; closed cross sections can create solids or surfaces depending on Mode. Optional Guides control the shape and point correspondence; Path uses a single curve that must intersect all cross-section planes. Settings include ruled or smooth-fit behavior, with continuity and bulge controls available when LOFTNORMALS is set to 1.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-0A041818-2E32-4212-A3D8-CE0361C3D229.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "The 2021 page specifies cross-section types, open/closed behavior, Mode, Guides, Path, and LOFTNORMALS-dependent options."
       }
     }
   ],
