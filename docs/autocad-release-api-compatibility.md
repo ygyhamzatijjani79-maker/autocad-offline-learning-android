@@ -71,3 +71,73 @@ For every item, retain the release heading, product applicability (AutoCAD vs Au
 4. Store additions, updates, deprecations, replacements, and removals as events linked to the canonical record.
 5. Keep source-specific records and citations; do not infer availability from a later version's documentation alone.
 6. 2028 remains a pending slot until an Autodesk source exists.
+
+
+## Update-level .NET runtime changes (important distinction)
+
+The compatibility table above describes the base release SDK/runtime pairing. Autodesk's later update notes add update-specific runtime information:
+
+- AutoCAD 2025.1.4 introduces .NET 10.0-related compatibility considerations. The base AutoCAD 2025 SDK/runtime row remains 25.0 / .NET 8.0 in the compatibility table; do not erase that base-release fact.
+- AutoCAD 2026.1.2 also introduces .NET 10.0-related compatibility considerations. The base AutoCAD 2026 row remains 25.1 / .NET 8.0 in the compatibility table.
+- Autodesk warns that corresponding updates must be applied to installed specialized toolsets and that object enablers may also need updates for affected vertical products.
+
+This is why the Library must store both product release and update level (for example 2025.1.4 vs 2025 base) rather than one runtime label per marketing year.
+
+Sources:
+- AutoCAD 2025.1.4 update notes: https://help.autodesk.com/view/ACD/2025/ENU/index.html?guid=AUTOCAD_2025_UPDATES
+- AutoCAD 2026.1.2 update notes: https://help.autodesk.com/view/ACD/2026/ENU/?guid=AUTOCAD_2026_UPDATES
+
+## Confirmed AutoCAD 2027 developer API changes
+
+### Managed .NET
+Autodesk's 2027 What's New page lists new API members including:
+- Autodesk.AutoCAD.Customization: ClassNames.kDraftAssist field.
+- Autodesk.AutoCAD.DatabaseServices: Database.Equals and Database.GetHashCode.
+- Autodesk.AutoCAD.Ribbon: EnableRevcloudLayerProperty and EnableViewportLayerProperty classes, properties and events.
+
+The 2027 .NET Migration Guide states:
+- AutoCAD 2027 breaks binary compatibility with AutoCAD 2025 and 2026; applications built for 2026 or earlier must be recompiled for 2027.
+- Managed .NET applications must target .NET 10.0 for AutoCAD 2027.
+- The guide identifies Context.IsPostScriptOut as a removed API member with no replacement.
+
+Sources:
+- Managed .NET What's New: https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New
+- Managed .NET Migration Guide: https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-_NET_Migration_Guide
+
+### ObjectARX
+Autodesk's 2027 ObjectARX What's New page lists additions across AcDb, AcGe, AcRx, global functions, MFC extension classes, and other groups. Examples include AcDbDate::fromTime, AcDbExtents::isValid/reset, AcDbLayout::hasThumbnail, and new geometry/vector helpers.
+
+The 2027 ObjectARX Migration Guide states that 2027 is a binary-breaking release and applications built for 2026 or earlier must be recompiled. It also documents moved classes and deprecated members, including AcDbDwgFiler::readItem(ACHAR**) with the AcString overload shown as the replacement.
+
+Sources:
+- ObjectARX What's New: https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New
+- ObjectARX Migration Guide: https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-ObjectARX_Migration_Guide
+
+### AutoLISP
+Autodesk's What's New or Changed with AutoLISP reference records:
+- 2021: Unicode-related updates to functions including ascii, chr, load, open, read-char, read-line, strlen, substr, multiple vl-file and vl-string functions, plus write-char/write-line. It also documents the AutoLISP Extension for Visual Studio Code and DCL support on Mac OS.
+- 2022: no new or changed functions.
+- 2023: no new or changed functions; AutoLISP became available on AutoCAD web for subscribers.
+- 2024: no new or changed functions; AutoCAD LT for Windows gained AutoLISP and DCL with documented limitations.
+- 2025: acet-load-expresstools was added for AutoCAD for Windows.
+- 2026 and 2027: no new or changed AutoLISP functions are listed.
+
+Source:
+- AutoLISP What's New or Changed: https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-037BF4D4-755E-4A5C-8136-80E85CCEDF3E
+
+### ActiveX
+Autodesk maintains release-specific ActiveX API history pages from AutoCAD 2021 through 2027. Store each release page as a separate versioned change source; do not infer that a ProgID increment alone describes all class/member changes.
+
+Source index:
+- https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ActiveX/files/GUID-F3522375-9407-48B7-BE25-E24BC07C5F23.htm
+
+## Developer documentation structure to collect per release
+
+For each of 2021–2027, collect the release-specific:
+- Managed .NET What's New, Changed, Compatibility and Migration Guide.
+- ObjectARX What's New, Changed, Compatibility and Migration Guide.
+- ActiveX What's New and Changed history.
+- AutoLISP What's New and Changed plus compatibility notes.
+- DXF Reference and release-specific file-format notes where relevant.
+
+Do not mark an API family complete merely because its compatibility/runtime table has been recorded. The member-level change lists still need extraction and deduplication.
