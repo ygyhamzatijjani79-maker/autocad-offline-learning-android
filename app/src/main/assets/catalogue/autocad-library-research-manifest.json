@@ -55,7 +55,7 @@
       "uniqueLibraryEntryCount": 4251,
       "note": "Structural deduplication: macro identity uses name + normalized command body + CLI command; Ribbon uses non-UID definition; Toolbar uses display name + linked macro ID after excluding separators; pop-up menus use normalized menu name, aliases and ordered item definitions. Macro bodies are attached to macro records, not counted separately.",
       "expandedUniqueTypedEntries": 7397,
-      "additionalUniqueTypedRecords": 3148,
+      "additionalUniqueTypedRecords": 1257,
       "expandedAuditFile": "autocad-2021-cuix-expanded-inventory.json",
       "expandedCountQualification": "Uniform normalized-subtree deduplication within each of 34 selected XML element families; typed definitions and UI placements are not unique native-command counts. Supersedes earlier 7,399/8,656 count.",
       "rawOccurrencesAcross34Families": 11142,
@@ -243,7 +243,7 @@
     },
     {
       "path": "app/src/main/assets/catalogue/command-reference-details-2021.json",
-      "records": 13,
+      "records": 16,
       "kind": "individually verified command reference subset",
       "coverage": "partial; not a full inventory"
     },
@@ -269,7 +269,7 @@
   "baselineCompletionStatus": {
     "commands": {
       "indexedNames": 722,
-      "detailedOfficialPages": 15,
+      "detailedOfficialPages": 16,
       "status": "partial"
     },
     "systemVariables": {
@@ -284,12 +284,12 @@
     },
     "cuix": {
       "structuralUniqueEntries": 4251,
-      "expandedUniqueTypedEntries": 7399,
-      "additionalUniqueTypedRecords": 3148,
+      "expandedUniqueTypedEntries": 7397,
+      "additionalUniqueTypedRecords": 1257,
       "detailedNormalizedRecords": false,
       "sourceSuppliedAndParsed": true,
       "expandedAudit": "autocad-2021-cuix-expanded-inventory.json",
-      "status": "expanded structural audit complete; app-ready normalized record import pending"
+      "status": "34-family expanded structural audit and reproducible extractor available; detailed app-ready Library records still pending"
     },
     "releaseHistory": {
       "baseline2021Dataset": "release-changes-2021.json",
