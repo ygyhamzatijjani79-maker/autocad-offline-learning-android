@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "kind": "api-release-delta",
+  "product": "AutoCAD",
+  "platform": "Windows desktop",
+  "release": "2025",
+  "checkedDate": "2026-12-15",
+  "countingNotice": "These are release-delta topic rows from Autodesk What's New pages, not total API reference member counts.",
+  "managedDotNet": {
+    "newTopicRows": 30,
+    "items": [
+      {
+        "id": "NET2025-01",
+        "name": "Database.DbFromId",
+        "kind": "method",
+        "description": "Looks up runtime ID in map and returns associated Database.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-02",
+        "name": "Database.IdFromDb",
+        "kind": "method",
+        "description": "Looks up database and returns its runtime ID.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-03",
+        "name": "Database.RuntimeId",
+        "kind": "method",
+        "description": "Gets database instance runtime ID.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-04",
+        "name": "LinetypeTableRecord.SetShapeIsUprightAt",
+        "kind": "method",
+        "description": "Sets UprightAt bit for shape/text at dash index.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-05",
+        "name": "LinetypeTableRecord.ShapeIsUprightAt",
+        "kind": "method",
+        "description": "Gets UprightAt bit at dash index.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-06",
+        "name": "TypedValue.ToString(string,IFormatProvider)",
+        "kind": "method-overload",
+        "description": "Formats value using culture provider and specified format.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-07",
+        "name": "DxDrawingDataExtractor.FromJsonNode",
+        "kind": "method",
+        "description": "Reads extraction data from JsonNode.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-08",
+        "name": "DxDrawingDataExtractor.ToJsonNode",
+        "kind": "method",
+        "description": "Creates JsonNode from extractor.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-09",
+        "name": "DxDrawingDataExtractorSettings.FromJsonNode",
+        "kind": "method",
+        "description": "Reads settings from JsonNode.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-10",
+        "name": "DxDrawingDataExtractorSettings.SelectedObjects",
+        "kind": "property",
+        "description": "Accesses selected object handles for extraction.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-11",
+        "name": "DxDrawingDataExtractorSettings.ToJsonNode",
+        "kind": "method",
+        "description": "Creates JsonNode from settings.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-12",
+        "name": "DxExtractionSettings.FromBlkFile",
+        "kind": "method",
+        "description": "Loads extraction settings from BLK file.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-13",
+        "name": "DxExtractionSettings.FromDXEXFile",
+        "kind": "method",
+        "description": "Loads extraction settings from DXEX file.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-14",
+        "name": "DxExtractionSettings.FromJsonNode",
+        "kind": "method",
+        "description": "Reads extraction settings from JsonNode.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-15",
+        "name": "DxExtractionSettings.ToJsonNode",
+        "kind": "method",
+        "description": "Creates JsonNode from extraction settings.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-16",
+        "name": "DxFileList.FromJsonNode",
+        "kind": "method",
+        "description": "Reads file list from JsonNode.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-17",
+        "name": "DxFileList.ToJsonNode",
+        "kind": "method",
+        "description": "Creates JsonNode from file list.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-18",
+        "name": "DxFileReference.FromJsonNode",
+        "kind": "method",
+        "description": "Reads file reference from JsonNode.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-19",
+        "name": "DxFileReference.ToJsonNode",
+        "kind": "method",
+        "description": "Creates JsonNode from file reference.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-20",
+        "name": "DxFolder.FromJsonNode",
+        "kind": "method",
+        "description": "Reads folder from JsonNode.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-21",
+        "name": "DxFolder.ToJsonNode",
+        "kind": "method",
+        "description": "Creates JsonNode from folder.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-22",
+        "name": "Scale2d.ToString(string,IFormatProvider)",
+        "kind": "method-overload",
+        "description": "Formats 2D scale with culture provider.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-23",
+        "name": "Scale3d.ToString(string,IFormatProvider)",
+        "kind": "method-overload",
+        "description": "Formats 3D scale with culture provider.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-24",
+        "name": "Context.SupportsCurveTrait",
+        "kind": "property",
+        "description": "Reports whether Graphics Interface supports Curve Trait.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-25",
+        "name": "Geometry.Curve",
+        "kind": "method",
+        "description": "Draws a 3D curve object.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-26",
+        "name": "ExtensionLoader.DeferredAssemblyLoad",
+        "kind": "event",
+        "description": "Notifies when deferred assemblies are safe to load.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-27",
+        "name": "RuntimeSystem.Main",
+        "kind": "method",
+        "description": "Initializes .NET runtime using ICLRRuntimeHost.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-28",
+        "name": "Application.IsAdpDisabled",
+        "kind": "property",
+        "description": "Reports whether ADP instrumentation is disabled.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-29",
+        "name": "PaletteTheme.PaletteTabScrollHoverColor",
+        "kind": "property",
+        "description": "Gets/sets palette tab scroll hover color.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "id": "NET2025-30",
+        "name": "ControlExtensions.FindContainerAbsoluteScaleFactor",
+        "kind": "extension-method",
+        "description": "Gets current scale factor of control's container.",
+        "release": "2025",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      }
+    ],
+    "baseRuntime": ".NET 8.0",
+    "source": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+  },
+  "objectarx": {
+    "referenceStatus": "Autodesk 2025 landing page exposes Reference Guide link, but the expected What's New GUID returned Page Not Found during this extraction; do not infer zero changes.",
+    "whatsNewUrlAttempted": "https://help.autodesk.com/view/OARX/2025/ENU/?guid=OARX-RefGuide-What_s_New",
+    "censusStatus": "source route unresolved; needs Autodesk SDK docs or corrected reference"
+  },
+  "activex": {
+    "changedClassCount": 4,
+    "items": [
+      {
+        "name": "AcadAcCmColor",
+        "fromVersion": "24",
+        "toVersion": "25",
+        "progid": "AutoCAD.AcCmColor.25",
+        "kind": "class-version-change",
+        "release": "2025",
+        "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ActiveX/files/GUID-04540D3A-CC2C-4560-9B4B-11566814B5A2.htm"
+      },
+      {
+        "name": "AcadApplication",
+        "fromVersion": "24",
+        "toVersion": "25",
+        "progid": "AutoCAD.Application.25",
+        "kind": "class-version-change",
+        "release": "2025",
+        "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ActiveX/files/GUID-04540D3A-CC2C-4560-9B4B-11566814B5A2.htm"
+      },
+      {
+        "name": "AcadLayerStateManager",
+        "fromVersion": "24",
+        "toVersion": "25",
+        "progid": "AutoCAD.AcadLayerStateManager.25",
+        "kind": "class-version-change",
+        "release": "2025",
+        "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ActiveX/files/GUID-04540D3A-CC2C-4560-9B4B-11566814B5A2.htm"
+      },
+      {
+        "name": "AcadSecurityParams",
+        "fromVersion": "24",
+        "toVersion": "25",
+        "progid": "AutoCAD.SecurityParams.25",
+        "kind": "class-version-change",
+        "release": "2025",
+        "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ActiveX/files/GUID-04540D3A-CC2C-4560-9B4B-11566814B5A2.htm"
+      }
+    ],
+    "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ActiveX/files/GUID-04540D3A-CC2C-4560-9B4B-11566814B5A2.htm"
+  },
+  "sourcePolicy": "Do not interpret the count of What's New topic rows or ActiveX class version changes as a total API member census."
+}
