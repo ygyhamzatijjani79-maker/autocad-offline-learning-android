@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "archive": "autocard learning app.zip",
+    "file": "acad.CUIX",
+    "product": "AutoCAD",
+    "version": "2021",
+    "platform": "Windows desktop"
+  },
+  "counts": {
+    "menuMacroDefinitions": {
+      "raw": 2199,
+      "unique": 2164,
+      "deduplication": "case-insensitive name + exact trimmed command macro + case-insensitive CLI command"
+    },
+    "nonEmptyCommandMacroStrings": {
+      "raw": 2142,
+      "unique": 1542,
+      "identity": "exact string after trimming outer whitespace",
+      "countedAsStandaloneEntries": false
+    },
+    "cliCommandNames": {
+      "raw": 1114,
+      "unique": 722,
+      "identity": "trimmed uppercase",
+      "linkedToMacroDefinitions": true
+    },
+    "ribbonCommandButtons": {
+      "raw": 986,
+      "unique": 783,
+      "identity": "exact definition excluding source UID; source UIDs retained"
+    },
+    "toolbarButtons": {
+      "raw": 483,
+      "unique": 402,
+      "separatorsExcluded": 81,
+      "identity": "non-UID definition"
+    },
+    "keyboardAccelerators": {
+      "raw": 42,
+      "unique": 42,
+      "uniqueKeyComboStrings": 36,
+      "identity": "key combination + action binding"
+    },
+    "popupMenus": {
+      "raw": 186,
+      "unique": 186,
+      "identity": "source UID"
+    }
+  },
+  "uniqueLibraryEntryCount": 4299,
+  "uniqueEntryBreakdown": {
+    "macroDefinitions": 2164,
+    "cliCommandNames": 722,
+    "ribbonButtons": 783,
+    "toolbarButtons": 402,
+    "keyboardAccelerators": 42,
+    "popupMenus": 186
+  },
+  "crossReferences": {
+    "distinctMacroIdsReferenced": 1717,
+    "unresolvedMacroRefs": 0,
+    "unreferencedMacroDefinitions": 482
+  },
+  "notes": [
+    "Macro-body strings are retained on macro records and are not counted again as standalone entries.",
+    "UI buttons are controls linked to macros, not additional commands.",
+    "Repeated display names are retained when their macro behavior or CLI command differs.",
+    "This audit is not proof of app integration; the app currently embeds its catalogue in index.html."
+  ]
+}
