@@ -284,6 +284,9 @@
         "Windows desktop"
       ],
       "versions": [
+        "2021",
+        "2022",
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -301,7 +304,7 @@
       ],
       "whenToUse": "Use it when existing geometry needs this kind of edit.",
       "practice": "Create two or three simple objects, run the command on one, compare the result with the original, then undo.",
-      "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
+      "changeNote": "AutoCAD 2021 changed the default behavior to Quick mode; TRIMEXTENDMODE controls the streamlined input behavior.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "kind": "command-or-workflow"
@@ -320,6 +323,9 @@
         "Windows desktop"
       ],
       "versions": [
+        "2021",
+        "2022",
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -337,7 +343,7 @@
       ],
       "whenToUse": "Use it when existing geometry needs this kind of edit.",
       "practice": "Create two or three simple objects, run the command on one, compare the result with the original, then undo.",
-      "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
+      "changeNote": "AutoCAD 2021 changed the default behavior to Quick mode; TRIMEXTENDMODE controls the streamlined input behavior.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "kind": "command-or-workflow"
@@ -9716,6 +9722,9 @@
         "Windows desktop"
       ],
       "versions": [
+        "2021",
+        "2022",
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -9733,7 +9742,7 @@
       ],
       "whenToUse": "Use it when adding or revising notes, dimensions, labels, or drawing annotations.",
       "practice": "Create a small sample drawing, run the command, add the annotation, zoom in to check legibility, then undo.",
-      "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
+      "changeNote": "AutoCAD 2021 introduced revised-cloud chord-length controls and a dedicated revision-cloud object display in Properties.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "kind": "command-or-workflow"
@@ -9996,6 +10005,9 @@
         "Windows desktop"
       ],
       "versions": [
+        "2021",
+        "2022",
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -10013,7 +10025,7 @@
       ],
       "whenToUse": "Use it when measuring, inspecting, counting, or extracting information from a drawing.",
       "practice": "Run the command on a small known object or selection and compare the reported result with a manual check.",
-      "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
+      "changeNote": "AutoCAD 2021 expanded the Quick option to measure area and perimeter inside enclosed plan-view spaces.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "kind": "command-or-workflow"
@@ -15030,6 +15042,279 @@
       ],
       "verifiedOn": "2026-12-15",
       "changeNote": "Introduced in AutoCAD 2023; deprecated/obsolete in 2026.1.1."
+    },
+    {
+      "name": "-BLOCK",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Creates a block definition from selected objects at the command prompt. The Mode option controls the effect of block creation on the source objects.",
+      "introducedVersion": "2021",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -BLOCK at the Command prompt and follow the prompts. Use Esc to cancel if needed.",
+      "whenToUse": "Use -BLOCK when you need the command-line workflow described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required block, source drawing, comparison, or application component is unavailable. Check the current edition and release.",
+      "practice": "In a copy of a practice drawing, run -BLOCK, inspect the result and options, then undo or close the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD 2021 Command Reference — -BLOCK",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=-BLOCK",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=-BLOCK",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+    },
+    {
+      "name": "-WBLOCK",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Saves selected objects or writes a block to a separate drawing file at the command prompt. The Mode option controls the effect on source objects.",
+      "introducedVersion": "2021",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -WBLOCK at the Command prompt and follow the prompts. Use Esc to cancel if needed.",
+      "whenToUse": "Use -WBLOCK when you need the command-line workflow described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required block, source drawing, comparison, or application component is unavailable. Check the current edition and release.",
+      "practice": "In a copy of a practice drawing, run -WBLOCK, inspect the result and options, then undo or close the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD 2021 Command Reference — -WBLOCK",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=-WBLOCK",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=-WBLOCK",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+    },
+    {
+      "name": "-INSERT",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Inserts a block or drawing at the command prompt; the Explode and Repeat options are available.",
+      "introducedVersion": "2021",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -INSERT at the Command prompt and follow the prompts. Use Esc to cancel if needed.",
+      "whenToUse": "Use -INSERT when you need the command-line workflow described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required block, source drawing, comparison, or application component is unavailable. Check the current edition and release.",
+      "practice": "In a copy of a practice drawing, run -INSERT, inspect the result and options, then undo or close the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD 2021 Command Reference — -INSERT",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=-INSERT",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=-INSERT",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+    },
+    {
+      "name": "COMPAREEXPORT",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Exports drawing-comparison results to a snapshot drawing. In AutoCAD 2021, a notification indicates when it is ready and it no longer opens automatically.",
+      "introducedVersion": "2021",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COMPAREEXPORT at the Command prompt and follow the prompts. Use Esc to cancel if needed.",
+      "whenToUse": "Use COMPAREEXPORT when you need the command-line workflow described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required block, source drawing, comparison, or application component is unavailable. Check the current edition and release.",
+      "practice": "In a copy of a practice drawing, run COMPAREEXPORT, inspect the result and options, then undo or close the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD 2021 Command Reference — COMPAREEXPORT",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=COMPAREEXPORT",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=COMPAREEXPORT",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+    },
+    {
+      "name": "VLISP",
+      "kind": "command",
+      "category": "Customization",
+      "purpose": "Opens the Visual LISP interactive development environment or VS Code, depending on the selected preference.",
+      "introducedVersion": "2021",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type VLISP at the Command prompt and follow the prompts. Use Esc to cancel if needed.",
+      "whenToUse": "Use VLISP when you need the command-line workflow described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required block, source drawing, comparison, or application component is unavailable. Check the current edition and release.",
+      "practice": "In a copy of a practice drawing, run VLISP, inspect the result and options, then undo or close the test without overwriting the original.",
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD 2021 Command Reference — VLISP",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=VLISP",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=VLISP",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+    },
+    {
+      "name": "BLOCKSPALETTE",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Displays the Blocks palette for inserting blocks and drawings. The Libraries tab shows previews or lists from a drawing or folder, and recent blocks can sync across devices.",
+      "introducedVersion": "2021",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type BLOCKSPALETTE at the Command prompt and follow the prompts. Use Esc to cancel if needed.",
+      "whenToUse": "Use BLOCKSPALETTE when you need the command-line workflow described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not use this command if its required block, source drawing, comparison, or application component is unavailable. Check the current edition and release.",
+      "practice": "In a copy of a practice drawing, run BLOCKSPALETTE, inspect the result and options, then undo or close the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD 2021 Command Reference — BLOCKSPALETTE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=BLOCKSPALETTE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=commands&q=BLOCKSPALETTE",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+    },
+    {
+      "name": "BLOCKNAVIGATE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls the folder, file, and blocks displayed in the Libraries tab of the Blocks palette. In AutoCAD 2021.1, a restart is no longer required for changes to take effect.",
+      "introducedVersion": "2021.1",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and BLOCKNAVIGATE. Review the current value and consult the official Help entry before changing the setting.",
+      "whenToUse": "Use BLOCKNAVIGATE when configuring which folders and block libraries appear in the Blocks palette Libraries tab.",
+      "whenNotToUse": "Do not change this variable if the folder or block-library path is unknown or unavailable.",
+      "practice": "Inspect BLOCKNAVIGATE in a test profile, note the current path, verify the Libraries tab, and restore the original path after testing.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — BLOCKNAVIGATE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2021/ENU/?page=sysvars&q=BLOCKNAVIGATE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2021/ENU/?page=sysvars&q=BLOCKNAVIGATE",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Updated in AutoCAD 2021.1; changes take effect without restarting AutoCAD."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
