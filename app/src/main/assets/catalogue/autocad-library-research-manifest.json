@@ -206,5 +206,27 @@
       "url": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=AUTOCAD_2026_UPDATES"
     }
   ],
-  "integrationStatus": "Research manifest committed. Raw extracted CUIX/PGP/SVF records still need to be normalized into the new library dataset. The Android app's current embedded catalogue has intentionally not been changed in this research phase."
+  "integrationStatus": "The 2021 source inventory and version/API documentation are committed. The four listed normalized source indexes are imported. The PGP alias mapping records and the detailed CUIX macro/Ribbon/Toolbar/accelerator/pop-up-menu records are still pending normalization/import. The complete per-release command/API change indexes are also pending extraction. The Android app's embedded catalogue remains unchanged by design.",
+  "importedDataFiles": [
+    {
+      "path": "app/src/main/assets/catalogue/system-variables-2021.json",
+      "records": 847,
+      "identity": "unique system-variable names"
+    },
+    {
+      "path": "app/src/main/assets/catalogue/cli-commands-2021.json",
+      "records": 722,
+      "identity": "unique CLI command names"
+    },
+    {
+      "path": "app/src/main/assets/catalogue/external-commands-2021.json",
+      "records": 9,
+      "identity": "unique external command definitions"
+    },
+    {
+      "path": "app/src/main/assets/catalogue/multiline-styles-2021.json",
+      "records": 1,
+      "identity": "MLSTYLE record"
+    }
+  ]
 }
