@@ -1,0 +1,324 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/autocad-library.schema.json",
+  "title": "AutoCAD Offline Learning Library",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "libraryId",
+    "defaultVersion",
+    "supportedVersions",
+    "records",
+    "sources"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "libraryId": {
+      "const": "autocad-offline-learning"
+    },
+    "defaultVersion": {
+      "const": "2021"
+    },
+    "supportedVersions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "version",
+          "status"
+        ],
+        "properties": {
+          "version": {
+            "type": "string",
+            "pattern": "^20[0-9]{2}$"
+          },
+          "status": {
+            "enum": [
+              "verified-release",
+              "pending-official-release"
+            ]
+          },
+          "updates": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "canonicalName",
+        "scope",
+        "availability",
+        "sourceRefs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Stable ID generated from kind + canonical product scope + normalized identity."
+        },
+        "kind": {
+          "enum": [
+            "command",
+            "tool",
+            "shortcut",
+            "alias",
+            "system-variable",
+            "setting",
+            "style",
+            "menu-macro",
+            "ribbon-control",
+            "toolbar-control",
+            "menu",
+            "autolisp-function",
+            "activex-member",
+            "managed-dotnet-member",
+            "objectarx-member",
+            "dxf-item",
+            "release-change"
+          ]
+        },
+        "apiFamily": {
+          "enum": [
+            "AutoLISP",
+            "ActiveX",
+            "Managed .NET",
+            "ObjectARX",
+            "DXF"
+          ]
+        },
+        "canonicalName": {
+          "type": "string"
+        },
+        "displayNames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "summary": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "object",
+          "required": [
+            "product",
+            "platform",
+            "edition"
+          ],
+          "properties": {
+            "product": {
+              "type": "string"
+            },
+            "platform": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "edition": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "toolset": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "version",
+              "status"
+            ],
+            "properties": {
+              "version": {
+                "type": "string"
+              },
+              "update": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "available",
+                  "unavailable",
+                  "deprecated",
+                  "removed",
+                  "replaced",
+                  "not-verified"
+                ]
+              },
+              "behavior": {
+                "type": "string"
+              },
+              "workflow": {
+                "type": "string"
+              },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "uiLocations": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "changeNote": {
+                "type": "string"
+              },
+              "replacedBy": {
+                "type": "string"
+              },
+              "sourceRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "targetId"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "alias-of",
+                  "invoked-by",
+                  "shown-in",
+                  "replaced-by",
+                  "replacement-for",
+                  "related-to",
+                  "member-of"
+                ]
+              },
+              "targetId": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "sourceRefs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "deduplication": {
+          "type": "object",
+          "properties": {
+            "identityKey": {
+              "type": "string"
+            },
+            "mergedSourceIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "url",
+        "sourceType",
+        "verifiedOn"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sourceType": {
+          "enum": [
+            "uploaded-file",
+            "autodesk-product-help",
+            "autodesk-developer-help",
+            "autodesk-release-notes",
+            "autodesk-sdk",
+            "other"
+          ]
+        },
+        "release": {
+          "type": "string"
+        },
+        "update": {
+          "type": "string"
+        },
+        "fileName": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "verifiedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
