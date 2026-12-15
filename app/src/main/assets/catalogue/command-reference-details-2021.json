@@ -372,6 +372,34 @@
         "status": "official-page-checked",
         "release": "2021"
       }
+    },
+    {
+      "id": "command:autocad:windows:layer",
+      "kind": "command",
+      "canonicalName": "LAYER",
+      "summary": "Manages layers and layer properties; opens the Layer Properties Manager.",
+      "usage": "Layers control object visibility and assign properties such as color and linetype. Objects normally inherit BYLAYER properties unless an individual property is overridden. Enter -LAYER for command-line options.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
     }
   ],
   "sourcePolicy": "Only individually verified Autodesk 2021 command pages are included. This is not the complete 722-command inventory."
