@@ -100,15 +100,29 @@
     },
     {
       "version": "2025",
-      "dotnet": "8.0",
+      "dotnet": "8.0 base release; .NET 10.0 also introduced in AutoCAD 2025.1.4 update",
       "objectArxSdk": "25.0",
-      "activeXProgId": "AutoCAD.Application.25"
+      "activeXProgId": "AutoCAD.Application.25",
+      "updates": [
+        {
+          "release": "2025.1.4",
+          "dotnet": "10.0",
+          "source": "https://help.autodesk.com/view/ACD/2025/ENU/index.html?guid=AUTOCAD_2025_UPDATES"
+        }
+      ]
     },
     {
       "version": "2026",
-      "dotnet": "8.0",
+      "dotnet": "8.0 base release; .NET 10.0 also introduced in AutoCAD 2026.1.2 update",
       "objectArxSdk": "25.1",
-      "activeXProgId": "AutoCAD.Application.25.1"
+      "activeXProgId": "AutoCAD.Application.25.1",
+      "updates": [
+        {
+          "release": "2026.1.2",
+          "dotnet": "10.0",
+          "source": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=AUTOCAD_2026_UPDATES"
+        }
+      ]
     },
     {
       "version": "2027",
@@ -156,6 +170,38 @@
     {
       "topic": "ActiveX API history",
       "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F3522375-9407-48B7-BE25-E24BC07C5F23"
+    },
+    {
+      "topic": "Managed .NET compatibility",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-A6C680F2-DE2E-418A-A182-E4884073338A"
+    },
+    {
+      "topic": "Managed .NET 2027 What's New",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+    },
+    {
+      "topic": "Managed .NET 2027 Migration Guide",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-_NET_Migration_Guide"
+    },
+    {
+      "topic": "ObjectARX 2027 What's New",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+    },
+    {
+      "topic": "ObjectARX 2027 Migration Guide",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-ObjectARX_Migration_Guide"
+    },
+    {
+      "topic": "AutoLISP what's new and changed",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-037BF4D4-755E-4A5C-8136-80E85CCEDF3E"
+    },
+    {
+      "topic": "AutoCAD 2025.1.4 update notes",
+      "url": "https://help.autodesk.com/view/ACD/2025/ENU/index.html?guid=AUTOCAD_2025_UPDATES"
+    },
+    {
+      "topic": "AutoCAD 2026.1.2 update notes",
+      "url": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=AUTOCAD_2026_UPDATES"
     }
   ],
   "integrationStatus": "Research manifest committed. Raw extracted CUIX/PGP/SVF records still need to be normalized into the new library dataset. The Android app's current embedded catalogue has intentionally not been changed in this research phase."
