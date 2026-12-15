@@ -47,7 +47,11 @@
       "nonSeparatorToolbarButtons": 402,
       "keyboardAccelerators": 42,
       "popupMenus": 186,
-      "handling": "Keep source UIDs, macro references, placements, and category identity. Macro bodies are attached to macro records and not counted as separate commands."
+      "handling": "Keep source UIDs, macro references, placements, and category identity. Macro bodies are attached to macro records and not counted as separate commands.",
+      "uniqueToolbarButtonDefinitions": 374,
+      "uniquePopupMenuDefinitions": 166,
+      "uniqueLibraryEntryCount": 4251,
+      "note": "Structural deduplication: macro identity uses name + normalized command body + CLI command; Ribbon uses non-UID definition; Toolbar uses display name + linked macro ID after excluding separators; pop-up menus use normalized menu name, aliases and ordered item definitions. Macro bodies are attached to macro records, not counted separately."
     },
     {
       "file": "acad.pgp",
