@@ -14,16 +14,42 @@
   ],
   "policy": "Shared concepts with explicit per-release differences; platform and toolset differences must be labelled separately.",
   "lessonMetadataRequired": [
-    "product",
-    "platform",
+    "products",
+    "platforms",
     "versions",
     "availability",
-    "changeNote",
     "sourceTitle",
     "sourceUrl",
     "verifiedOn"
   ],
   "releaseHighlights": [
+    {
+      "version": "2021",
+      "topics": [
+        "Quick mode defaults for TRIM and EXTEND",
+        "Drawing History and Xref Compare",
+        "New revision cloud controls"
+      ],
+      "source": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+    },
+    {
+      "version": "2022",
+      "topics": [
+        "COUNT tools",
+        "Trace tools",
+        "Block creation and redefinition behavior"
+      ],
+      "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+    },
+    {
+      "version": "2023",
+      "topics": [
+        "Markup Import and Markup Assist",
+        "Command Macros",
+        "Performance Analyzer and Fast Shaded mode"
+      ],
+      "source": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+    },
     {
       "version": "2024",
       "topics": [
@@ -66,5 +92,22 @@
       ],
       "source": "https://www.autodesk.com/products/autocad/product-details"
     }
+  ],
+  "releaseHistoryCoverageSet": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+  ],
+  "coverageExplanation": "coverageSet identifies releases with step-by-step core lesson coverage. releaseHistoryCoverageSet identifies releases with offline summaries of new, updated, edition-availability, and obsolete commands/system variables.",
+  "lessonMetadataRecommended": [
+    "whenToUse",
+    "whenNotToUse",
+    "practice",
+    "changeNote",
+    "sourceUrls"
   ]
 }
