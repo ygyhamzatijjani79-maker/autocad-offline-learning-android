@@ -82,3 +82,17 @@ Added `app/src/main/assets/catalogue/api-changes-2025.json`:
 - No APK was built.
 - The main branch was not changed.
 - Research remains isolated on this branch until the complete Library datasets are verified.
+
+
+### Expanded 2027 release-change extraction (2026-12-15)
+
+Expanded `docs/autocad-official-release-change-index.md` with itemized Autodesk 2027 reference rows:
+- New in 2027: 6 command records and 6 system-variable records.
+- 2027.1: CHECKOUTSUPPORT system variable.
+- 2027.1.1: CHECKOUT and CHECKOUTSUPPORT applicability updates for AutoCAD LT.
+- Updated in 2027.1: 10 command change records.
+- Updated in 2027: 7 command change records and 1 system-variable change record.
+- Repeated command names are retained as separate release-change events, not added to unique command totals.
+- AutoCAD vs AutoCAD LT applicability is preserved per Autodesk's tables.
+
+This is a verified 2027-focused expansion only. The consolidated change index remains incomplete for earlier releases and still requires full item-by-item extraction of all new, updated, obsolete, and update-level entries. No total API census or full Library completion is claimed.
