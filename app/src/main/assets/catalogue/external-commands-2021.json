@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "external-command-index",
+  "product": "AutoCAD",
+  "platform": "Windows desktop",
+  "versions": [
+    "2021"
+  ],
+  "source": {
+    "file": "acad.pgp",
+    "rawDefinitions": 9,
+    "uniqueNames": 9
+  },
+  "items": [
+    {
+      "name": "DEL",
+      "shellCommand": "DEL",
+      "flags": 8,
+      "prompt": "File to delete:"
+    },
+    {
+      "name": "DIR",
+      "shellCommand": "DIR",
+      "flags": 8,
+      "prompt": "File specification:"
+    },
+    {
+      "name": "SH",
+      "shellCommand": "",
+      "flags": 1,
+      "prompt": "*OS Command:"
+    },
+    {
+      "name": "SHELL",
+      "shellCommand": "",
+      "flags": 1,
+      "prompt": "*OS Command:"
+    },
+    {
+      "name": "START",
+      "shellCommand": "START",
+      "flags": 1,
+      "prompt": "*Application to start:"
+    },
+    {
+      "name": "TYPE",
+      "shellCommand": "TYPE",
+      "flags": 8,
+      "prompt": "File to list:"
+    },
+    {
+      "name": "EXPLORER",
+      "shellCommand": "START EXPLORER",
+      "flags": 1,
+      "prompt": ""
+    },
+    {
+      "name": "NOTEPAD",
+      "shellCommand": "START NOTEPAD",
+      "flags": 1,
+      "prompt": "*File to edit:"
+    },
+    {
+      "name": "PBRUSH",
+      "shellCommand": "START PBRUSH",
+      "flags": 1,
+      "prompt": ""
+    }
+  ]
+}
