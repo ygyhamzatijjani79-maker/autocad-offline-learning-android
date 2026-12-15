@@ -57,10 +57,12 @@
       "file": "acad.pgp",
       "version": "2021",
       "kind": "command aliases",
-      "rawAliasMappings": 410,
-      "uniqueAliasMappings": 409,
-      "uniqueAliasNames": 408,
-      "handling": "Keep duplicate identical mapping provenance; flag DDUCS as conflicting mappings (UCS and UCSMAN), do not silently choose one."
+      "rawAliasMappings": 401,
+      "uniqueAliasMappings": 400,
+      "uniqueAliasNames": 399,
+      "handling": "Keep duplicate identical mapping provenance; flag DDUCS as conflicting mappings (UCS and UCSMAN), do not silently choose one.",
+      "rawExternalCommandDefinitions": 9,
+      "note": "Alias-only counts: 401 raw mappings, 400 unique mappings, 399 unique alias names. External Commands are a separate section with 9 definitions. CP has one repeated identical mapping; DDUCS has conflicting targets *UCS and *UCSMAN."
     },
     {
       "file": "acad.mln",
