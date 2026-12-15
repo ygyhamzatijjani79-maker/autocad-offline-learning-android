@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 32 individually verified Autodesk 2021 command pages; not a full inventory"
+    "coverageStatus": "partial; 45 individually verified Autodesk 2021 command pages; not a full inventory"
   },
   "records": [
     {
@@ -179,6 +179,90 @@
       }
     },
     {
+      "id": "command:autocad:windows:area",
+      "kind": "command",
+      "canonicalName": "AREA",
+      "summary": "Calculates area and perimeter from selected objects or points defining a boundary.",
+      "usage": "Select a closed object to read its area and perimeter, or specify successive points to define a polygonal boundary. The specified points must lie in a plane parallel to the current UCS XY plane.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-0591351F-8750-425C-9F1C-98B1C73D9D55.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:attedit",
+      "kind": "command",
+      "canonicalName": "ATTEDIT",
+      "summary": "Edits attribute values in a selected block reference.",
+      "usage": "Select the block reference to open the Edit Attributes dialog and change its attribute information. Use -ATTEDIT at the command prompt when attribute values and attribute properties must be modified independently of a block.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-AB03D5EE-6B27-492A-8147-671D0F536CB5.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:audit",
+      "kind": "command",
+      "canonicalName": "AUDIT",
+      "summary": "Checks the integrity of a drawing and corrects certain detected errors.",
+      "usage": "Run the command and answer whether detected errors should be fixed. Objects with errors in the current space are placed in the Previous selection set. If AUDIT cannot repair drawing errors, Autodesk directs users to RECOVER.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-62DDB935-61B1-49DA-8238-3EF1CC45259B.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
       "id": "command:autocad:windows:breakatpoint",
       "kind": "command",
       "canonicalName": "BREAKATPOINT",
@@ -264,6 +348,96 @@
       }
     },
     {
+      "id": "command:autocad:windows:convtonurbs",
+      "kind": "command",
+      "canonicalName": "CONVTONURBS",
+      "summary": "Converts 3D solids and procedural surfaces into NURBS surfaces.",
+      "usage": "Select supported 3D solids or procedural surfaces to convert to NURBS surfaces. Meshes must first be converted to a solid or surface using CONVTOSOLID or CONVTOSURFACE, then converted to NURBS surfaces. This command is part of the 2021 3D modeling command set.",
+      "relatedSystemVariables": [],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-0900AE84-39CD-4DC0-8B14-913BC350178B.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-6548456A-28BD-40CB-89BA-F19F5800C0ED.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference and 3D command index",
+        "status": "verified",
+        "notes": "The individual 2021 command page confirms conversion of solids and procedural surfaces; the 2021 3D command index confirms release inclusion."
+      }
+    },
+    {
+      "id": "command:autocad:windows:convtosurface",
+      "kind": "command",
+      "canonicalName": "CONVTOSURFACE",
+      "summary": "Converts eligible objects to 3D surfaces, with options for smooth or faceted output.",
+      "usage": "Select one or more eligible objects to convert. Supported source types include 2D solids, 3D solids, regions, open zero-width polylines with thickness, lines or arcs with thickness, mesh objects, and planar 3D faces. For mesh conversion, SMOOTHMESHCONVERT controls the smoothness and face optimization of the resulting surface. If invalid objects are included, AutoCAD prompts for another selection. DELOBJ controls retention or deletion of source geometry, subject to its documented command-specific behavior.",
+      "relatedSystemVariables": [
+        "SMOOTHMESHCONVERT",
+        "DELOBJ"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-7AF911DF-986F-4897-8651-921BE8710B14.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page enumerates convertible object types and explains smooth/faceted mesh conversion and DELOBJ."
+      }
+    },
+    {
+      "id": "command:autocad:windows:cylinder",
+      "kind": "command",
+      "canonicalName": "CYLINDER",
+      "summary": "Creates a 3D solid cylinder.",
+      "usage": "Define the base using a center and radius/diameter, three points, two points, or tangent-tangent-radius; an elliptical base is also supported. Specify the cylinder height or axis endpoint, which determines the top-face center and the axis orientation.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-81157F00-D5A5-4307-AD0C-4332066DE2AE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
       "id": "command:autocad:windows:dim",
       "kind": "command",
       "canonicalName": "DIM",
@@ -289,6 +463,62 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimdiameter",
+      "kind": "command",
+      "canonicalName": "DIMDIAMETER",
+      "summary": "Creates a diameter dimension for a circle or an arc.",
+      "usage": "Select a circle, arc, or arc segment in a polyline, then specify the dimension-line location. The Mtext and Text options let you customize the displayed measurement; the current dimension style controls its appearance.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-2E64616D-5C96-46A6-BDA2-9782F9036BE3.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimlinear",
+      "kind": "command",
+      "canonicalName": "DIMLINEAR",
+      "summary": "Creates a horizontal, vertical, or rotated linear dimension.",
+      "usage": "Specify the first and second extension-line origins, then locate the dimension line. Use the Mtext or Text options to edit the dimension text while retaining the generated measurement with angle brackets.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E908848F-4621-43D2-B377-FD3FBC2B8848.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
       }
     },
     {
@@ -345,6 +575,34 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:export",
+      "kind": "command",
+      "canonicalName": "EXPORT",
+      "summary": "Saves drawing objects to a different file format.",
+      "usage": "Choose an output format in the Export Data dialog. Available formats depend on the product; the 2021 reference lists formats such as DWF/DWFx, ACIS, bitmap, DWG block, DXX, EPS, IGES, STL, WMF, and DGN, with AutoCAD LT availability varying by format.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-A72DB257-3410-4792-B548-6B9FC1DED72B.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
       }
     },
     {
@@ -430,6 +688,62 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:insert",
+      "kind": "command",
+      "canonicalName": "INSERT",
+      "summary": "Displays the Blocks palette for inserting blocks and drawings into the current drawing.",
+      "usage": "Choose a block from the current drawing, Recent Blocks, or Blocks from Libraries. Inserting a drawing file as a block also imports its block definitions. Use -INSERT for command-line options or CLASSICINSERT for the classic Insert dialog.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B840AB4A-91E2-4FEC-900A-33E40D1E1925.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:intersect",
+      "kind": "command",
+      "canonicalName": "INTERSECT",
+      "summary": "Creates a 3D solid, surface, or 2D region from the common overlapping volume or area of selected objects.",
+      "usage": "Select overlapping solids, surfaces, or regions of compatible types. The command computes the common volume or area; selected mesh objects must be converted to a solid or surface before the operation can complete.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-904008EB-D92A-4B69-B79F-6C3A033DB3DF.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
       }
     },
     {
@@ -574,6 +888,67 @@
       }
     },
     {
+      "id": "command:autocad:windows:overkill",
+      "kind": "command",
+      "canonicalName": "OVERKILL",
+      "summary": "Removes duplicate or overlapping lines, arcs, and polylines, and can combine contiguous geometry.",
+      "usage": "Select the objects to process, choose which properties to ignore during comparison, and set a numeric tolerance. Options control polyline optimization, combining end-to-end geometry, and treatment of associative objects.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-0916FE53-F816-4C40-AA5E-5E8CBFD7F73F.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:planesurf",
+      "kind": "command",
+      "canonicalName": "PLANESURF",
+      "summary": "Creates a planar surface from a closed profile or from two opposite corners of a rectangular surface.",
+      "usage": "Specify the first and other corner to create a rectangular planar surface parallel to the current work plane, or choose Object to create a planar or trimmed surface from one closed object or multiple objects that enclose a closed area. Supported profile objects include lines, circles, arcs, ellipses, elliptical arcs, 2D polylines, planar 3D polylines, and 2D splines. The SURFU and SURFV system variables control the number of isolines displayed on the surface.",
+      "relatedSystemVariables": [
+        "SURFU",
+        "SURFV",
+        "DELOBJ"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-5E36FD08-A8AC-4ADC-B5BF-6162AE64E3BD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page confirms rectangular-corner and Object workflows, supported closed profiles, work-plane orientation, and SURFU/SURFV display controls."
+      }
+    },
+    {
       "id": "command:autocad:windows:plot",
       "kind": "command",
       "canonicalName": "PLOT",
@@ -602,15 +977,14 @@
       }
     },
     {
-      "id": "command:autocad:windows:saveas",
+      "id": "command:autocad:windows:pointcloudcropstate",
       "kind": "command",
-      "canonicalName": "SAVEAS",
-      "summary": "Saves a copy of the current drawing under a new file name.",
-      "usage": "When FILEDIA is 0, command prompts replace the dialog. File format options include DWG release, DWS, DXF, and DWT; DXF prompts include precision, binary/ASCII, object selection, preview, and version.",
+      "canonicalName": "POINTCLOUDCROPSTATE",
+      "summary": "Saves, restores, lists, and deletes named crop states for a selected point cloud.",
+      "usage": "Select the point cloud whose crop state is to be managed. Choose Save and enter a name to store the current cropped state; choose Restore and enter a saved state name to restore it; choose Delete and enter one or more names separated by commas to remove saved states. Enter * at the Delete prompt to delete all saved point-cloud crop states. Enter ? to list all saved crop states. This command manages named crop-state snapshots; it does not itself describe or replace the geometric crop operation.",
       "scope": {
         "product": [
-          "AutoCAD",
-          "AutoCAD LT"
+          "AutoCAD"
         ],
         "platform": [
           "Windows desktop"
@@ -622,39 +996,12 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E2CEA3F2-43CA-41D0-A2C6-BACF2229715A.htm"
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8460430-A6AA-4969-A8B5-056B243EF0D7.htm"
       ],
       "verification": {
-        "status": "official-page-checked",
-        "release": "2021"
-      }
-    },
-    {
-      "id": "command:autocad:windows:trim",
-      "kind": "command",
-      "canonicalName": "TRIM",
-      "summary": "Trims objects to meet the edges of other objects.",
-      "usage": "AutoCAD 2021 documents Quick and Standard modes. Quick mode treats all objects as potential cutting edges; Standard mode prompts for cutting edges first. TRIMEXTENDMODE controls the default mode.",
-      "scope": {
-        "product": [
-          "AutoCAD",
-          "AutoCAD LT"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B1A185EF-07C6-4C53-A76F-05ADE11F5C32.htm"
-      ],
-      "verification": {
-        "status": "official-page-checked",
-        "release": "2021"
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "The 2021 command page explicitly documents the Select point cloud prompt and Save, Restore, Delete, and ? options, including comma-separated deletion names and * to delete all saved states."
       }
     },
     {
@@ -692,16 +1039,39 @@
       }
     },
     {
-      "id": "command:autocad:windows:sweep",
+      "id": "command:autocad:windows:saveas",
       "kind": "command",
-      "canonicalName": "SWEEP",
-      "summary": "Creates a 3D solid or surface by sweeping a 2D object or subobject along an open or closed path.",
-      "usage": "Select a profile object, then select an open or closed path. Open-ended profiles create surfaces; profiles enclosing an area can create solids or surfaces according to Mode. Options include Alignment (whether the profile is aligned normal to the path tangent), Base Point, Scale, Twist, and Bank for supported 3D paths. Supported profiles and paths include splines, polylines, arcs, circles, ellipses, lines, regions, traces, helices, and supported solid/surface/mesh subobject edges. Ctrl-selection is used for face and edge subobjects.",
-      "relatedSystemVariables": [
-        "DELOBJ",
-        "SURFACEMODELINGMODE",
-        "SURFACEASSOCIATIVITY"
+      "canonicalName": "SAVEAS",
+      "summary": "Saves a copy of the current drawing under a new file name.",
+      "usage": "When FILEDIA is 0, command prompts replace the dialog. File format options include DWG release, DWS, DXF, and DWT; DXF prompts include precision, binary/ASCII, object selection, preview, and version.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E2CEA3F2-43CA-41D0-A2C6-BACF2229715A.htm"
       ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:slice",
+      "kind": "command",
+      "canonicalName": "SLICE",
+      "summary": "Creates new 3D solids or surfaces by dividing existing objects with a cutting plane.",
+      "usage": "Select the 3D solid or surface, define the cutting plane using points, a UCS major plane, or a planar/surface object, then choose which side or sides to retain. Meshes cannot be sliced directly or used as slicing surfaces; a selected mesh can be converted before slicing.",
       "scope": {
         "product": [
           "AutoCAD"
@@ -716,13 +1086,68 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-2391CE97-3794-402C-8BC1-E2DCB452DD13.htm",
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-44020C98-A94C-42C9-976B-D032FEF014E6.htm"
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-27593C5E-4B89-41F2-872B-927D69517CBF.htm"
       ],
       "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command and modeling references",
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
-        "notes": "2021 command page documents profile/path object types, Mode, Alignment, Base Point, Scale, Twist and Bank. For associative surfaces, DELOBJ is ignored and source geometry is retained."
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:stretch",
+      "kind": "command",
+      "canonicalName": "STRETCH",
+      "summary": "Stretches portions of objects selected with a crossing window or crossing polygon.",
+      "usage": "Use a crossing selection so that only the vertices and endpoints inside the selection are displaced. Fully enclosed objects and individually selected objects are moved instead of stretched. Specify a base point and second point, or enter a displacement. Circles, ellipses, blocks, and certain other object types cannot be stretched; the command does not modify 3D solids or polyline width, tangent, or curve-fitting information.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-F000A502-D39E-4D31-A8E2-4A626473FB72.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 Core page documents crossing selection behavior, vertices/endpoints, move-vs-stretch behavior, unsupported objects, and displacement prompts."
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      }
+    },
+    {
+      "id": "command:autocad:windows:subtract",
+      "kind": "command",
+      "canonicalName": "SUBTRACT",
+      "summary": "Creates a new solid or region by subtracting one overlapping set of objects from another.",
+      "usage": "First select the solids, surfaces, or regions to keep and press Enter; then select the objects to subtract. The second selection set is removed from the first. Meshes cannot be subtracted directly; AutoCAD can prompt to convert a selected mesh to a solid or surface.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-14872FC1-8827-4D3B-978E-20936F9A78E5.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
       }
     },
     {
@@ -786,15 +1211,15 @@
       }
     },
     {
-      "id": "command:autocad:windows:planesurf",
+      "id": "command:autocad:windows:sweep",
       "kind": "command",
-      "canonicalName": "PLANESURF",
-      "summary": "Creates a planar surface from a closed profile or from two opposite corners of a rectangular surface.",
-      "usage": "Specify the first and other corner to create a rectangular planar surface parallel to the current work plane, or choose Object to create a planar or trimmed surface from one closed object or multiple objects that enclose a closed area. Supported profile objects include lines, circles, arcs, ellipses, elliptical arcs, 2D polylines, planar 3D polylines, and 2D splines. The SURFU and SURFV system variables control the number of isolines displayed on the surface.",
+      "canonicalName": "SWEEP",
+      "summary": "Creates a 3D solid or surface by sweeping a 2D object or subobject along an open or closed path.",
+      "usage": "Select a profile object, then select an open or closed path. Open-ended profiles create surfaces; profiles enclosing an area can create solids or surfaces according to Mode. Options include Alignment (whether the profile is aligned normal to the path tangent), Base Point, Scale, Twist, and Bank for supported 3D paths. Supported profiles and paths include splines, polylines, arcs, circles, ellipses, lines, regions, traces, helices, and supported solid/surface/mesh subobject edges. Ctrl-selection is used for face and edge subobjects.",
       "relatedSystemVariables": [
-        "SURFU",
-        "SURFV",
-        "DELOBJ"
+        "DELOBJ",
+        "SURFACEMODELINGMODE",
+        "SURFACEASSOCIATIVITY"
       ],
       "scope": {
         "product": [
@@ -810,130 +1235,69 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-5E36FD08-A8AC-4ADC-B5BF-6162AE64E3BD.htm"
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-2391CE97-3794-402C-8BC1-E2DCB452DD13.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-44020C98-A94C-42C9-976B-D032FEF014E6.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command and modeling references",
+        "status": "verified",
+        "notes": "2021 command page documents profile/path object types, Mode, Alignment, Base Point, Scale, Twist and Bank. For associative surfaces, DELOBJ is ignored and source geometry is retained."
+      }
+    },
+    {
+      "id": "command:autocad:windows:trim",
+      "kind": "command",
+      "canonicalName": "TRIM",
+      "summary": "Trims objects to meet the edges of other objects.",
+      "usage": "AutoCAD 2021 documents Quick and Standard modes. Quick mode treats all objects as potential cutting edges; Standard mode prompts for cutting edges first. TRIMEXTENDMODE controls the default mode.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B1A185EF-07C6-4C53-A76F-05ADE11F5C32.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:union",
+      "kind": "command",
+      "canonicalName": "UNION",
+      "summary": "Combines two or more 3D solids, surfaces, or 2D regions into composite geometry.",
+      "usage": "Select two or more objects of the same type. Solids and coplanar regions are processed in separate subsets. Using UNION on surfaces removes associativity; Autodesk recommends surface-editing commands such as SURFBLEND, SURFFILLET, or SURFPATCH when preserving surface workflows matters.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-C38426A3-B4CA-4788-A6B9-F132DD705CA0.htm"
       ],
       "verification": {
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
-        "notes": "2021 page confirms rectangular-corner and Object workflows, supported closed profiles, work-plane orientation, and SURFU/SURFV display controls."
-      }
-    },
-    {
-      "id": "command:autocad:windows:convtosurface",
-      "kind": "command",
-      "canonicalName": "CONVTOSURFACE",
-      "summary": "Converts eligible objects to 3D surfaces, with options for smooth or faceted output.",
-      "usage": "Select one or more eligible objects to convert. Supported source types include 2D solids, 3D solids, regions, open zero-width polylines with thickness, lines or arcs with thickness, mesh objects, and planar 3D faces. For mesh conversion, SMOOTHMESHCONVERT controls the smoothness and face optimization of the resulting surface. If invalid objects are included, AutoCAD prompts for another selection. DELOBJ controls retention or deletion of source geometry, subject to its documented command-specific behavior.",
-      "relatedSystemVariables": [
-        "SMOOTHMESHCONVERT",
-        "DELOBJ"
-      ],
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-7AF911DF-986F-4897-8651-921BE8710B14.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "2021 page enumerates convertible object types and explains smooth/faceted mesh conversion and DELOBJ."
-      }
-    },
-    {
-      "id": "command:autocad:windows:convtonurbs",
-      "kind": "command",
-      "canonicalName": "CONVTONURBS",
-      "summary": "Converts 3D solids and procedural surfaces into NURBS surfaces.",
-      "usage": "Select supported 3D solids or procedural surfaces to convert to NURBS surfaces. Meshes must first be converted to a solid or surface using CONVTOSOLID or CONVTOSURFACE, then converted to NURBS surfaces. This command is part of the 2021 3D modeling command set.",
-      "relatedSystemVariables": [],
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-0900AE84-39CD-4DC0-8B14-913BC350178B.htm",
-        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-6548456A-28BD-40CB-89BA-F19F5800C0ED.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference and 3D command index",
-        "status": "verified",
-        "notes": "The individual 2021 command page confirms conversion of solids and procedural surfaces; the 2021 3D command index confirms release inclusion."
-      }
-    },
-    {
-      "id": "command:autocad:windows:pointcloudcropstate",
-      "kind": "command",
-      "canonicalName": "POINTCLOUDCROPSTATE",
-      "summary": "Saves, restores, lists, and deletes named crop states for a selected point cloud.",
-      "usage": "Select the point cloud whose crop state is to be managed. Choose Save and enter a name to store the current cropped state; choose Restore and enter a saved state name to restore it; choose Delete and enter one or more names separated by commas to remove saved states. Enter * at the Delete prompt to delete all saved point-cloud crop states. Enter ? to list all saved crop states. This command manages named crop-state snapshots; it does not itself describe or replace the geometric crop operation.",
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8460430-A6AA-4969-A8B5-056B243EF0D7.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "The 2021 command page explicitly documents the Select point cloud prompt and Save, Restore, Delete, and ? options, including comma-separated deletion names and * to delete all saved states."
-      }
-    },
-    {
-      "id": "command:autocad:windows:stretch",
-      "kind": "command",
-      "canonicalName": "STRETCH",
-      "summary": "Stretches portions of objects selected with a crossing window or crossing polygon.",
-      "usage": "Use a crossing selection so that only the vertices and endpoints inside the selection are displaced. Fully enclosed objects and individually selected objects are moved instead of stretched. Specify a base point and second point, or enter a displacement. Circles, ellipses, blocks, and certain other object types cannot be stretched; the command does not modify 3D solids or polyline width, tangent, or curve-fitting information.",
-      "scope": {
-        "product": [
-          "AutoCAD"
-        ],
-        "platform": [
-          "Windows desktop"
-        ]
-      },
-      "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-F000A502-D39E-4D31-A8E2-4A626473FB72.htm"
-      ],
-      "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 official command reference",
-        "status": "verified",
-        "notes": "2021 Core page documents crossing selection behavior, vertices/endpoints, move-vs-stretch behavior, unsupported objects, and displacement prompts."
-      },
-      "availability": {
-        "verifiedIn": [
-          "2021"
-        ]
+        "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
       }
     }
   ],
