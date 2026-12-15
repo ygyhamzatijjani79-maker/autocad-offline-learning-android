@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "libraryId": "autocad-offline-learning",
+  "baselineVersion": "2021",
+  "supportedReleaseDeltaYears": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+  ],
+  "countingRule": "Count distinct typed reference records. The 4,251 CUIX structural total already includes the 722 CLI command names; do not add those 722 a second time.",
+  "structuralCUIXEntries": 4251,
+  "cuixBreakdown": {
+    "macroDefinitions": 2164,
+    "cliCommandNames": 722,
+    "ribbonButtons": 783,
+    "toolbarButtons": 374,
+    "keyboardAccelerators": 42,
+    "popupMenus": 166
+  },
+  "additionalTypedRecords": {
+    "systemVariables": 847,
+    "uniqueAliasMappings": 400,
+    "uniqueAliasNames": 399,
+    "externalCommandDefinitions": 9,
+    "multilineStyles": 1
+  },
+  "totals": {
+    "structuralCUIXEntries": 4251,
+    "additionalTypedRecords": 1257,
+    "combinedUniqueTypedEntries": 5508,
+    "individuallyMaterializedRecords": 1979,
+    "cuixRecordsNotYetMaterialized": 3529
+  },
+  "qualification": "The combined total is an inventory count, not a claim that every entry has full instructions or is already rendered in the app. CUIX macros, ribbon controls, toolbar bindings, accelerators and pop-up menus remain represented only by aggregate counts until the original acad.CUIX is supplied and parsed. Commands and system variables also remain partly name-only.",
+  "sources": {
+    "cliCommands": "cli-commands-2021.json",
+    "systemVariables": "system-variables-2021.json",
+    "aliases": "command-aliases-2021.json",
+    "externalCommands": "external-commands-2021.json",
+    "multilineStyles": "multiline-styles-2021.json",
+    "cuixAudit": "autocad-2021-cuix-audit.json"
+  },
+  "verifiedOn": "2026-12-15"
+}
