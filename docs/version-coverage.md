@@ -10,9 +10,9 @@ The intended coverage is **AutoCAD 2021–2028**, with AutoCAD 2021 as the basel
 | 2022 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
 | 2023 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
 | 2024 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
-| 2025 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
-| 2026 | Official Autodesk Help release documentation available | Include 2026.1 and 2026.1.1 updates as distinct release/update events where Autodesk documents them. |
-| 2027 | Official Autodesk Help release documentation available | Include 2027 and 2027.1/1.1 updates as distinct release/update events where documented. |
+| 2025 | Official Autodesk Help release documentation available | Collect release-specific changes; distinguish base 2025 (.NET 8.0) from 2025.1.4 update (.NET 10.0 compatibility considerations). |
+| 2026 | Official Autodesk Help release documentation available | Include 2026.1, 2026.1.1, and 2026.1.2 as distinct update events. In particular, 2026.1.2 introduces .NET 10.0 compatibility considerations even though the base 2026 compatibility row is .NET 8.0. |
+| 2027 | Official Autodesk Help release documentation available | Include 2027, 2027.1, and 2027.1.1 as distinct update events, including the later CHECKOUT availability change for AutoCAD LT. |
 | 2028 | Not listed in Autodesk's available AutoCAD release catalog as checked 2026-12-15 | Pending only. Do not invent 2028 features, commands, API versions, or compatibility. Add after official Autodesk publication. |
 
 ## Baseline and version history
