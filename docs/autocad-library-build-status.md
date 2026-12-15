@@ -96,3 +96,15 @@ Expanded `docs/autocad-official-release-change-index.md` with itemized Autodesk 
 - AutoCAD vs AutoCAD LT applicability is preserved per Autodesk's tables.
 
 This is a verified 2027-focused expansion only. The consolidated change index remains incomplete for earlier releases and still requires full item-by-item extraction of all new, updated, obsolete, and update-level entries. No total API census or full Library completion is claimed.
+
+
+### Structured AutoCAD 2027 change dataset
+
+Added `app/src/main/assets/catalogue/release-changes-2027.json` and validated it by parsing the committed JSON:
+- 15 new/availability-change events (including update-level events).
+- 18 updated-command/system-variable events.
+- 33 total documented change events in this dataset.
+- Applicability flags distinguish AutoCAD from AutoCAD LT.
+- Repeated command names remain separate release/update events by design.
+
+GitHub read-back validation succeeded. Branch comparison against `main`: 41 commits ahead, 0 behind. The dataset is limited to the extracted 2027 release/update rows; it does not represent the full 2021–2027 catalogue.
