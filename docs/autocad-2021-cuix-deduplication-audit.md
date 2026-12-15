@@ -1,36 +1,56 @@
-# AutoCAD 2021 CUIX Deduplication Audit
+# AutoCAD 2021 source deduplication audit
 
-## Source examined
+## Sources inspected
 - Uploaded archive: `autocard learning app.zip`
-- CUIX source: `acad.CUIX`
-- Scope: the seven CUIX groups previously reported in the import table. The separate `acad.pgp` aliases and `acad.mln` style file are not included in this count.
+- CUIX: `acad.CUIX`
+- PGP: `acad.pgp`
+- MLN: `acad.mln`
+- Separate uploaded SVF: `default.svf`
 
-## Raw source counts and exact deduplication
-| Source object | Raw count | Unique retained | Deduplication rule |
+All four files are AutoCAD 2021 source material supplied by the user. The audit is an inventory of these exact files, not a claim that the full extracted records have already been imported into the Android app.
+
+## CUIX counts
+
+| Source object | Raw occurrences | Unique retained | Identity rule |
 |---|---:|---:|---|
-| Menu macro definitions | 2,199 | 2,164 | Merge only records with the same case-insensitive name, exact trimmed command macro, and case-insensitive CLI command. Keep all source UIDs as provenance. |
-| Non-empty command macro strings | 2,142 | 1,542 distinct strings | Exact string match after trimming outer whitespace. These are macro bodies, not separate command names. Store on the macro record; do not add a second duplicate command entry. |
-| Non-empty CLI command names | 1,114 | 722 | Trim and uppercase for identity. Keep links to all macros that use the command. |
-| Ribbon command buttons | 986 | 783 | Merge exact matching button definitions after excluding source UID; retain all source UIDs and placements. |
-| Toolbar buttons | 483 | 402 | Exclude 81 separator markers; remaining button definitions are unique by their non-UID definition. |
-| Keyboard accelerator definitions | 42 | 42 | All 42 key-combination/action bindings are distinct. There are 36 distinct key-combination strings because some modifier-only combinations are assigned to different actions. |
-| Pop-up menus | 186 | 186 | All 186 menu UIDs are distinct. Preserve nested menu items and macro references inside each menu. |
+| Menu macro definitions | 2,199 | 2,164 | Case-insensitive macro name + exact normalized command body + case-insensitive CLI command. Keep every source UID and other metadata. |
+| Non-empty command macro strings | 2,142 | 1,542 distinct strings | Exact command body after trimming outer whitespace. These are stored on macro records, not counted as separate command entries. |
+| Non-empty CLI command names | 1,114 | 722 | Trimmed uppercase command name. Keep links to all macro definitions that use the name. |
+| Ribbon command buttons | 986 | 783 | Exact button attributes excluding source UID; retain source UIDs and placements. |
+| Toolbar buttons | 483 | 374 | 81 separators excluded; remaining occurrences deduplicated by case-insensitive display name + linked MenuMacroID. |
+| Keyboard accelerator definitions | 42 | 42 | Distinct key-combination/action bindings. There are 36 distinct key-combination strings. |
+| Pop-up menus | 186 | 166 | Deduplicate normalized menu name, aliases, and ordered item definitions (separator/name reference/macro reference/DIESEL flag); exclude source UIDs. |
 
-## Unique Library entry count
-**4,299 unique entries** across the selected object types:
-- 2,164 deduplicated macro definitions
-- 722 unique CLI command-name records
-- 783 deduplicated Ribbon button definitions
-- 402 non-separator Toolbar button definitions
+### Corrected CUIX unique-entry total
+
+**4,251 unique entries** across the selected object types:
+- 2,164 menu macro definitions
+- 722 CLI command-name records
+- 783 Ribbon button definitions
+- 374 Toolbar button bindings
 - 42 keyboard accelerator bindings
-- 186 pop-up menu definitions
+- 166 pop-up menu definitions
 
-The 1,542 distinct macro-body strings are retained as macro data, not counted again as standalone entries. The 986 Ribbon button occurrences and 483 Toolbar entries are not treated as 1,469 additional commands: they are UI controls linked to macro definitions. The 81 toolbar separators are layout markers, not tools.
+The 1,542 unique macro-body strings are data attached to macro definitions, not separate command records. Ribbon and Toolbar controls are UI placements linked to macros; they are not automatically additional native commands.
 
-## Cross-reference validation
-- All 1,717 distinct macro IDs referenced in the CUIX UI files resolve to a macro definition in `MenuGroup.cui`.
-- 482 macro definitions are not referenced by the scanned MacroRef links; they are retained as source definitions rather than silently discarded.
-- Repeated display names are not automatically merged. For example, multiple items named “Save” or “Close” can invoke different commands and remain distinct.
+**Correction:** an earlier preliminary total of 4,299 counted all 402 non-separator Toolbar occurrences and all 186 pop-up menu source UIDs as unique. A stricter structural deduplication found 374 unique Toolbar bindings and 166 unique pop-up menu definitions, correcting the total to 4,251.
 
-## Important limits
-This audit is a source inventory and deduplication result, not a claim that the 4,299 records have already been integrated into the Android app. The current app still embeds its old catalogue inside `index.html`; a real replacement must wire a new offline data source into the app and then remove the old data path only after the new source is verified. No app UI, existing catalogue, or main branch was changed by this audit.
+## Cross-reference checks
+- 1,717 distinct macro IDs are referenced by the scanned CUIX UI files.
+- All 1,717 references resolve to a macro definition in MenuGroup.cui.
+- 482 macro definitions are not referenced by the scanned MacroRef links; retain them as source definitions rather than silently deleting them.
+- Repeated display names are not automatically merged when command behavior differs.
+
+## Additional AutoCAD 2021 source files
+
+| File | Raw entries | Unique result | Handling |
+|---|---:|---:|---|
+| default.svf | 847 lines | 847 variable names | Treat as a captured profile/settings snapshot, not as a universal factory-default values list. Sanitize personal paths and classify values before import. |
+| acad.pgp | 410 alias mappings | 409 unique mappings across 408 alias names | One exact duplicate mapping: CP → *COPY. DDUCS has conflicting targets (*UCS and *UCSMAN); preserve and flag both. The External Commands section in this supplied file is empty. |
+| acad.mln | 1 MLSTYLE definition | 1 style | Style name STANDARD. Store under Styles/Settings, not Commands. |
+
+## Important boundaries
+- This is source-level extraction and deduplication. It does not mean all these records have already been normalized into the final app Library dataset.
+- The SVF contains values from one profile. Values such as user folders are not universal AutoCAD defaults.
+- Aliases are customizable and must be labelled as the supplied AutoCAD 2021 PGP mappings, not universal aliases across all releases.
+- UI control entries must preserve their linked macro IDs and UI locations so later search/category views can filter them correctly.
