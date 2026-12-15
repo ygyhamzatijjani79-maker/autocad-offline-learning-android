@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "generatedOn": "2026-12-15",
+  "baseline": "2021",
+  "products": [
+    "AutoCAD"
+  ],
+  "platformScope": [
+    "Windows desktop"
+  ],
+  "coverage": {
+    "verifiedReleaseCodes": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "requestedButNotYetPublished": [
+      "2028"
+    ],
+    "release2028Status": "Not present in Autodesk Product Help's supported AutoCAD release catalog as checked 2026-12-15; do not create 2028 command/API records until Autodesk publishes an official release and documentation."
+  },
+  "localSources": [
+    {
+      "file": "default.svf",
+      "version": "2021",
+      "kind": "system-variable snapshot",
+      "rawRecords": 847,
+      "uniqueNames": 847,
+      "handling": "Import variable names and source provenance. Treat captured values as machine/profile state, not universal Autodesk defaults; sanitize personal file paths before any value is stored."
+    },
+    {
+      "file": "acad.CUIX",
+      "version": "2021",
+      "kind": "customization package",
+      "rawMenuMacroDefinitions": 2199,
+      "uniqueMenuMacroDefinitions": 2164,
+      "uniqueMacroBodies": 1542,
+      "rawCliCommandReferences": 1114,
+      "uniqueCliCommandNames": 722,
+      "rawRibbonCommandButtons": 986,
+      "uniqueRibbonButtonDefinitions": 783,
+      "rawToolbarButtons": 483,
+      "nonSeparatorToolbarButtons": 402,
+      "keyboardAccelerators": 42,
+      "popupMenus": 186,
+      "handling": "Keep source UIDs, macro references, placements, and category identity. Macro bodies are attached to macro records and not counted as separate commands."
+    },
+    {
+      "file": "acad.pgp",
+      "version": "2021",
+      "kind": "command aliases",
+      "rawAliasMappings": 410,
+      "uniqueAliasMappings": 409,
+      "uniqueAliasNames": 408,
+      "handling": "Keep duplicate identical mapping provenance; flag DDUCS as conflicting mappings (UCS and UCSMAN), do not silently choose one."
+    },
+    {
+      "file": "acad.mln",
+      "version": "2021",
+      "kind": "multiline style definition",
+      "records": 1,
+      "styleNames": [
+        "STANDARD"
+      ],
+      "handling": "Store as a style/settings record, not as a command."
+    }
+  ],
+  "apiCompatibility": [
+    {
+      "version": "2021",
+      "dotnet": "4.8 (.NET Framework)",
+      "objectArxSdk": "24.0",
+      "activeXProgId": "AutoCAD.Application.24"
+    },
+    {
+      "version": "2022",
+      "dotnet": "4.8 (.NET Framework)",
+      "objectArxSdk": "24.1",
+      "activeXProgId": "AutoCAD.Application.24.1"
+    },
+    {
+      "version": "2023",
+      "dotnet": "4.8 (.NET Framework)",
+      "objectArxSdk": "24.2",
+      "activeXProgId": "AutoCAD.Application.24.2"
+    },
+    {
+      "version": "2024",
+      "dotnet": "4.8 (.NET Framework)",
+      "objectArxSdk": "24.3",
+      "activeXProgId": "AutoCAD.Application.24.3"
+    },
+    {
+      "version": "2025",
+      "dotnet": "8.0",
+      "objectArxSdk": "25.0",
+      "activeXProgId": "AutoCAD.Application.25"
+    },
+    {
+      "version": "2026",
+      "dotnet": "8.0",
+      "objectArxSdk": "25.1",
+      "activeXProgId": "AutoCAD.Application.25.1"
+    },
+    {
+      "version": "2027",
+      "dotnet": "10.0",
+      "objectArxSdk": "26.0",
+      "activeXProgId": "AutoCAD.Application.26"
+    },
+    {
+      "version": "2028",
+      "dotnet": null,
+      "objectArxSdk": null,
+      "activeXProgId": null,
+      "status": "Not yet published/verified as of 2026-12-15"
+    }
+  ],
+  "officialReferences": [
+    {
+      "topic": "New commands and system variables",
+      "url": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
+    },
+    {
+      "topic": "Updated commands and system variables",
+      "url": "https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58"
+    },
+    {
+      "topic": "Obsolete commands and system variables",
+      "url": "https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F"
+    },
+    {
+      "topic": "Changes in AutoCAD 2013 through 2027",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-1B228E5E-AD48-4CE9-B844-9D2406C60AC6"
+    },
+    {
+      "topic": "Application compatibility and .NET SDK table",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-D54B0935-1638-4F97-8B37-1EC3635A1E71"
+    },
+    {
+      "topic": "ObjectARX compatibility",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-C21B8F00-C7DE-4E44-8006-D5DC99199F31"
+    },
+    {
+      "topic": "AutoLISP related developer references",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-7884190F-4603-4E9F-8FB3-0D683BD7C4C9"
+    },
+    {
+      "topic": "ActiveX API history",
+      "url": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F3522375-9407-48B7-BE25-E24BC07C5F23"
+    }
+  ],
+  "integrationStatus": "Research manifest committed. Raw extracted CUIX/PGP/SVF records still need to be normalized into the new library dataset. The Android app's current embedded catalogue has intentionally not been changed in this research phase."
+}
