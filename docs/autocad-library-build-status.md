@@ -108,3 +108,12 @@ Added `app/src/main/assets/catalogue/release-changes-2027.json` and validated it
 - Repeated command names remain separate release/update events by design.
 
 GitHub read-back validation succeeded. Branch comparison against `main`: 41 commits ahead, 0 behind. The dataset is limited to the extracted 2027 release/update rows; it does not represent the full 2021–2027 catalogue.
+
+
+### Structured AutoCAD 2026 updated-change dataset
+
+Added `app/src/main/assets/catalogue/release-updated-changes-2026.json`:
+- 14 updated-command events across AutoCAD 2026, 2026.1, and 2026.1.1.
+- 5 updated-system-variable events for AutoCAD 2026.
+- 19 total change records, with release heading and AutoCAD/AutoCAD LT applicability retained.
+- These records cover updated items only; they do not imply that the 2026 new/obsolete lists are complete.
