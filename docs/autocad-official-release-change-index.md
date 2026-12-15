@@ -44,6 +44,8 @@ Checked 2026-12-15. This is a verified starter extraction, **not yet the full it
 | 2027 | CHECKOUT | Command | Checks out and modifies selected geometry in the Trace workspace. |
 | 2027 | PUSHTOFORMAOPEN / PUSHTOFORMACLOSE | Command | Opens/closes the Push to Forma Data Management palette. |
 | 2027 | CHECKOUTDISPLAYMODE | System variable | Controls visibility of checked-out objects in Trace and the drawing. |
+| 2027.1 | CHECKOUTSUPPORT | System variable | Indicates whether CHECKOUT and the Check Out feature are available. |
+| 2027.1.1 | CHECKOUT | Command availability update | CHECKOUT becomes available in AutoCAD LT as well as AutoCAD.
 | 2027 | LAYOUTSPATIALFILTERS | System variable | Controls skipping regeneration of entities outside all viewports when switching layout tabs. |
 
 ## Confirmed obsolete, deprecated, or replaced entries
@@ -60,12 +62,12 @@ Checked 2026-12-15. This is a verified starter extraction, **not yet the full it
 | 2025 | TRUSTEDDOMAINS | System variable | Removed. |
 | 2026 | BCONVERT / -BCONVERT | Commands | Replaced by BSEARCH / -BSEARCH. |
 | 2026 | DETECT | Command | Replaced by BDETECT. |
-| 2026 | ENABLEDSTLOCK | System variable | Deprecated; no longer used starting with AutoCAD 2021 Update 1. |
+| 2021 Update 1 (listed in later obsolete reference) | ENABLEDSTLOCK | System variable | Deprecated; no longer used starting with AutoCAD 2021 Update 1. |
 | 2026 | SSMDETECTMODE | System variable | Deprecated; no longer used starting with AutoCAD 2026.1.1. |
 | 2027 | PSOUT | Command | Removed. |
 | 2027 | SHAREDVIEWS / SHAREDVIEWSCLOSE / SHAREVIEW / -SHAREVIEW | Commands | Removed. |
 | 2027 | OPENFROMWEBMOBILE / SAVETOWEBMOBILE | Commands | Removed; Autodesk directs users to Forma Data Management for online storage/sharing. |
-| 2027 | PUSHTODOCSOPEN / PUSHTODOCSCLOSE | Commands | Replaced by PUSHTOFORMAOPEN / PUSHTOFORMA CLOSE. |
+| 2027 | PUSHTODOCSOPEN / PUSHTODOCSCLOSE | Commands | Replaced by PUSHTOFORMAOPEN / PUSHTOFORMACLOSE. |
 | 2027 | PUSHTODOCSSTATE | System variable | Replaced by PUSHTOFORMASTATE. |
 
 ## How to interpret the index
