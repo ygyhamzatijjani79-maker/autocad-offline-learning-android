@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 15 individually verified command records"
+    "coverageStatus": "partial; 16 individually verified command records"
   },
   "records": [
     {
@@ -427,6 +427,35 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:extend",
+      "kind": "command",
+      "canonicalName": "EXTEND",
+      "summary": "Extends objects to meet the edges of other objects.",
+      "usage": "AutoCAD 2021 documents Quick and Standard modes. Quick mode treats all objects as potential boundary edges; Standard mode prompts for boundary edges before selecting objects to extend. Shift-select can trim instead, and TRIMEXTENDMODE controls the default mode.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-89DD7B0F-F4F1-410D-9A3A-5847CA5F8744.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page describes Quick and Standard modes, boundary-edge selection, shift-select-to-trim, and TRIMEXTENDMODE."
       }
     }
   ],
