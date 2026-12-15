@@ -117,3 +117,15 @@ Added `app/src/main/assets/catalogue/release-updated-changes-2026.json`:
 - 5 updated-system-variable events for AutoCAD 2026.
 - 19 total change records, with release heading and AutoCAD/AutoCAD LT applicability retained.
 - These records cover updated items only; they do not imply that the 2026 new/obsolete lists are complete.
+
+
+### Verified AutoCAD 2021 baseline release-change dataset
+
+Added `app/src/main/assets/catalogue/release-changes-2021.json` from Autodesk's 2021 New, Updated, and Obsolete reference pages:
+- 26 introduction events: 11 commands and 15 system variables, including the 2021.1 BLOCKSYNCFOLDER addition.
+- 12 updated events: 10 command events and 2 BLOCKNAVIGATE update events (2021 and 2021.1 headings are preserved separately).
+- 0 obsolete events; Autodesk explicitly states that no commands or system variables were designated obsolete in 2021.
+- 38 documented events total. These are baseline release-change events, not the full count of all 2021 commands or variables.
+- AutoCAD vs AutoCAD LT applicability is preserved per Autodesk's tables.
+
+The dataset is a verified first piece of the 2021 baseline, not a claim that the full command, variable, UI, or API reference Library is complete. Sources are embedded in the JSON dataset.
