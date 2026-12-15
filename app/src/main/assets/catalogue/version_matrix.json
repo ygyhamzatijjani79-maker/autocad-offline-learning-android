@@ -14,8 +14,9 @@
   ],
   "policy": "Shared concepts with explicit per-release differences; platform and toolset differences must be labelled separately.",
   "lessonMetadataRequired": [
-    "products",
-    "platforms",
+    "kind",
+    "product",
+    "platform",
     "versions",
     "availability",
     "sourceTitle",
@@ -104,10 +105,14 @@
   ],
   "coverageExplanation": "coverageSet identifies releases with step-by-step core lesson coverage. releaseHistoryCoverageSet identifies releases with offline summaries of new, updated, edition-availability, and obsolete commands/system variables.",
   "lessonMetadataRecommended": [
+    "products",
+    "platforms",
     "whenToUse",
     "whenNotToUse",
     "practice",
     "changeNote",
-    "sourceUrls"
+    "sourceUrls",
+    "introducedVersion",
+    "obsoleteVersion"
   ]
 }
