@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 16 individually verified command records"
+    "coverageStatus": "partial; 19 individually verified command records"
   },
   "records": [
     {
@@ -456,6 +456,91 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "2021 page describes Quick and Standard modes, boundary-edge selection, shift-select-to-trim, and TRIMEXTENDMODE."
+      }
+    },
+    {
+      "id": "command:autocad:windows:3dmove",
+      "kind": "command",
+      "canonicalName": "3DMOVE",
+      "summary": "Displays the 3D Move gizmo to move 3D objects and subobjects freely or constrain movement to an axis or plane.",
+      "usage": "Select 3D objects, then use the gizmo to constrain movement along an axis or plane. The gizmo also supports copying, setting a base point, specifying a second point, and entering a displacement.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-35FD374D-CD9F-4EC6-B50E-7C368B67DFB5.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page describes gizmo axis/plane constraints, copy, base point, second point, and displacement."
+      }
+    },
+    {
+      "id": "command:autocad:windows:3dorbit",
+      "kind": "command",
+      "canonicalName": "3DORBIT",
+      "summary": "Provides interactive 3D viewing with the mouse in the current viewport.",
+      "usage": "Activates 3D Orbit mode; horizontal dragging moves the camera parallel to the WCS XY plane and vertical dragging moves it along the Z axis. Objects cannot be edited while the command is active. Right-click opens viewing options; Shift+mouse wheel temporarily enters orbit mode.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-85CE824C-0AF4-4890-8487-ADBC92BF08F1.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-08F8CD88-6263-48B5-BA32-1C49F17AD17C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 command page documents interactive camera movement and command restrictions; 2021 viewing guide states 3D navigation tools are unavailable in AutoCAD LT."
+      }
+    },
+    {
+      "id": "command:autocad:windows:extrude",
+      "kind": "command",
+      "canonicalName": "EXTRUDE",
+      "summary": "Creates a 3D solid or surface by extending a curve into 3D space.",
+      "usage": "Closed curves can create solids or surfaces; open curves create surfaces. Options include Mode, Path, Taper angle, and Direction. The path option follows a selected path and ends on a plane perpendicular to that path at its endpoint.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-520D62BD-4408-4708-8DA4-6B31D678058C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command-related reference",
+        "status": "verified",
+        "notes": "Autodesk 2021 Help page 'About Creating a Solid or Surface by Extruding' explicitly describes EXTRUDE behavior and options."
       }
     }
   ],
