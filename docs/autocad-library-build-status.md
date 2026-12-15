@@ -134,7 +134,7 @@ The dataset is a verified first piece of the 2021 baseline, not a claim that the
 ## AutoCAD 2021 detailed-reference enrichment (2026-12-15)
 
 Added three baseline reference datasets:
-- `command-reference-details-2021.json`: 13 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
+- `command-reference-details-2021.json`: 16 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
 - `system-variable-reference-details-2021.json`: 15 variables with official descriptions, initial values, and saved-in locations from linked Autodesk 2021 pages. This is a verified subset, not the complete 847-variable inventory. Types, valid values, read-only status, and ranges remain pending where not stated by the cited pages.
 - `api-reference-index-2021.json`: maps the official 2021 developer documentation families (AutoLISP, DCL, ActiveX/VBA, Managed .NET, ObjectARX, DXF, and JavaScript) and the compatibility identifiers. It does not claim full API member enumeration or totals.
 
@@ -147,7 +147,7 @@ The current branch contains the structural CUIX audit and normalized alias/syste
 
 ### Additional 2021 command and shortcut enrichment
 
-- `command-reference-details-2021.json` now contains 15 individually verified command records, including LAYER. It remains a partial detail set against the 722-name command index.
+- `command-reference-details-2021.json` now contains 16 individually verified command records, including EXTEND and OFFSET. It remains a partial detail set against the 722-name command index.
 - `shortcut-reference-2021.json` contains 5 common shortcut examples checked against Autodesk's 2021 Help. The CUIX audit counts 42 unique accelerator bindings; the 5 examples are not represented as the full accelerator inventory.
 - No shortcut binding has been inferred from command aliases. PGP aliases and CUIx keyboard shortcuts remain distinct categories.
 
@@ -158,7 +158,7 @@ Added `app/src/main/assets/catalogue/library-inventory-2021.json` with a dedupli
 
 - CUIX structural entries: **4,251** (this already includes the 722 CLI command names).
 - Additional 2021 typed records outside that CUIX total: **1,257** (847 system-variable names + 400 unique PGP alias mappings + 9 external command definitions + 1 multiline style).
-- Combined inventory count: **5,508** distinct typed entries.
+- Combined inventory count: **5,508** distinct typed entries (superseded historical six-family total; do not use as the current expanded total).
 - Individually materialized records currently available for loading/search: **1,979** (722 commands + 847 system-variable names + 400 aliases + 9 external commands + 1 style).
 - CUIX macro/control/menu/accelerator records not yet individually materialized: **3,529**. They remain aggregate counts only; no fabricated macro names, button definitions, menu structures or shortcut bindings have been generated.
 
