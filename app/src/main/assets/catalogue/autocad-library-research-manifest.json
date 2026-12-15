@@ -21,7 +21,9 @@
     "requestedButNotYetPublished": [
       "2028"
     ],
-    "release2028Status": "Not present in Autodesk Product Help's supported AutoCAD release catalog as checked 2026-12-15; do not create 2028 command/API records until Autodesk publishes an official release and documentation."
+    "release2028Status": "Not present in Autodesk Product Help's supported AutoCAD release catalog as checked 2026-12-15; do not create 2028 command/API records until Autodesk publishes an official release and documentation.",
+    "autoCAD2021CuixExpandedTypedEntryCount": 7399,
+    "autoCAD2021CombinedTypedInventoryCount": 8656
   },
   "localSources": [
     {
@@ -51,7 +53,11 @@
       "uniqueToolbarButtonDefinitions": 374,
       "uniquePopupMenuDefinitions": 166,
       "uniqueLibraryEntryCount": 4251,
-      "note": "Structural deduplication: macro identity uses name + normalized command body + CLI command; Ribbon uses non-UID definition; Toolbar uses display name + linked macro ID after excluding separators; pop-up menus use normalized menu name, aliases and ordered item definitions. Macro bodies are attached to macro records, not counted separately."
+      "note": "Structural deduplication: macro identity uses name + normalized command body + CLI command; Ribbon uses non-UID definition; Toolbar uses display name + linked macro ID after excluding separators; pop-up menus use normalized menu name, aliases and ordered item definitions. Macro bodies are attached to macro records, not counted separately.",
+      "expandedUniqueTypedEntries": 7399,
+      "additionalUniqueTypedRecords": 3148,
+      "expandedAuditFile": "autocad-2021-cuix-expanded-inventory.json",
+      "expandedCountQualification": "Includes additional typed XML definitions, menu items, UI placements, property metadata and workspace/configuration records; not a native-command count. Original 4,251 remains the six-family baseline."
     },
     {
       "file": "acad.pgp",
