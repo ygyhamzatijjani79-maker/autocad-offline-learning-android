@@ -968,7 +968,6 @@
     },
     {
       "name": "MARKUP IMPORT / ASSIST",
-      "alias": "—",
       "category": "2024 feature",
       "purpose": "AutoCAD 2024 markup workflows import feedback and assist with interpreting markups.",
       "steps": "Import supported markup, inspect suggestions and verify manually.",
@@ -999,7 +998,6 @@
     },
     {
       "name": "MLEADERLAYER",
-      "alias": "—",
       "category": "2025.1 system variable",
       "purpose": "Specifies a default layer for new multileaders in documented AutoCAD 2025.1 releases.",
       "steps": "Set the system variable and verify a newly created multileader.",
@@ -1033,7 +1031,6 @@
     },
     {
       "name": "BCONVERT",
-      "alias": "—",
       "category": "2025.1 command",
       "purpose": "Supports conversion of repeated geometry to blocks; defaults and behaviour changed in 2025.1 documentation.",
       "steps": "Review repeated geometry, inspect candidates and validate converted blocks.",
@@ -1065,7 +1062,6 @@
     },
     {
       "name": "SMART BLOCKS SEARCH / CONVERT",
-      "alias": "—",
       "category": "2026 feature",
       "purpose": "AutoCAD 2026 documents Smart Blocks workflows for searching and converting repeated geometry.",
       "steps": "Open the supported workflow, inspect candidate groups and confirm intended conversions.",
@@ -1096,7 +1092,6 @@
     },
     {
       "name": "CONNECTED SUPPORT FILES",
-      "alias": "—",
       "category": "2026 feature",
       "purpose": "Introduces connected support-file workflows for managed support content.",
       "steps": "Review configured support locations and connection state.",
@@ -1127,7 +1122,6 @@
     },
     {
       "name": "GEOMETRY CLEANUP",
-      "alias": "—",
       "category": "2027 feature",
       "purpose": "AutoCAD 2027 release information includes Geometry Cleanup capabilities.",
       "steps": "Inspect supported geometry issues and review proposed changes before applying.",
@@ -1158,7 +1152,6 @@
     },
     {
       "name": "CONNECTED REFERENCES",
-      "alias": "—",
       "category": "2027 feature",
       "purpose": "Can suggest updated paths for references on Forma Data Management after files are moved or renamed.",
       "steps": "Review suggested path in External References and confirm the correct source.",
@@ -2121,7 +2114,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYISO",
       "verifiedOn": "2026-12-15",
       "name": "LAYISO",
-      "alias": "—",
       "category": "Layers",
       "title": "Isolate selected object layers",
       "purpose": "Hides or locks other layers so selected layer content can be inspected without unrelated geometry.",
@@ -2158,7 +2150,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYUNISO",
       "verifiedOn": "2026-12-15",
       "name": "LAYUNISO",
-      "alias": "—",
       "category": "Layers",
       "title": "Restore isolated layers",
       "purpose": "Restores layers hidden or locked by a layer-isolation operation.",
@@ -2195,7 +2186,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYON",
       "verifiedOn": "2026-12-15",
       "name": "LAYON",
-      "alias": "—",
       "category": "Layers",
       "title": "Turn all layers on",
       "purpose": "Turns on layers that were switched off.",
@@ -2232,7 +2222,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYOFF",
       "verifiedOn": "2026-12-15",
       "name": "LAYOFF",
-      "alias": "—",
       "category": "Layers",
       "title": "Turn selected layers off",
       "purpose": "Turns off the layers of selected objects.",
@@ -2269,7 +2258,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYFRZ",
       "verifiedOn": "2026-12-15",
       "name": "LAYFRZ",
-      "alias": "—",
       "category": "Layers",
       "title": "Freeze selected layers",
       "purpose": "Freezes layers selected through their objects or layer controls.",
@@ -2306,7 +2294,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYTHW",
       "verifiedOn": "2026-12-15",
       "name": "LAYTHW",
-      "alias": "—",
       "category": "Layers",
       "title": "Thaw all layers",
       "purpose": "Thaws frozen layers so their contents can display again.",
@@ -2343,7 +2330,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYLCK",
       "verifiedOn": "2026-12-15",
       "name": "LAYLCK",
-      "alias": "—",
       "category": "Layers",
       "title": "Lock selected layers",
       "purpose": "Locks layers selected through their objects.",
@@ -2380,7 +2366,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LAYULK",
       "verifiedOn": "2026-12-15",
       "name": "LAYULK",
-      "alias": "—",
       "category": "Layers",
       "title": "Unlock selected layers",
       "purpose": "Unlocks layers that were locked through the layer tools.",
@@ -2417,7 +2402,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DIMLINEAR",
       "verifiedOn": "2026-12-15",
       "name": "DIMLINEAR",
-      "alias": "—",
       "category": "Annotation",
       "title": "Create horizontal or vertical dimensions",
       "purpose": "Creates a linear dimension measured along a horizontal or vertical direction.",
@@ -2454,7 +2438,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DIMALIGNED",
       "verifiedOn": "2026-12-15",
       "name": "DIMALIGNED",
-      "alias": "—",
       "category": "Annotation",
       "title": "Dimension along an angled object",
       "purpose": "Creates a linear dimension aligned with the two selected points.",
@@ -2491,7 +2474,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DIMRADIUS",
       "verifiedOn": "2026-12-15",
       "name": "DIMRADIUS",
-      "alias": "—",
       "category": "Annotation",
       "title": "Dimension a radius",
       "purpose": "Creates a radius dimension for a selected arc or circle.",
@@ -2528,7 +2510,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DIMDIAMETER",
       "verifiedOn": "2026-12-15",
       "name": "DIMDIAMETER",
-      "alias": "—",
       "category": "Annotation",
       "title": "Dimension a diameter",
       "purpose": "Creates a diameter dimension for a selected circle or arc.",
@@ -2565,7 +2546,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DIMANGULAR",
       "verifiedOn": "2026-12-15",
       "name": "DIMANGULAR",
-      "alias": "—",
       "category": "Annotation",
       "title": "Dimension an angle",
       "purpose": "Creates an angular dimension between selected lines, arc segments or supported geometry.",
@@ -2602,7 +2582,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BOUNDARY",
       "verifiedOn": "2026-12-15",
       "name": "BOUNDARY",
-      "alias": "—",
       "category": "Draw",
       "title": "Generate a closed boundary",
       "purpose": "Creates a region or polyline from an enclosed area.",
@@ -2639,7 +2618,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=REGION",
       "verifiedOn": "2026-12-15",
       "name": "REGION",
-      "alias": "—",
       "category": "Draw",
       "title": "Convert closed planar loops to regions",
       "purpose": "Converts closed planar loops into region objects for supported solid-modelling operations.",
@@ -2676,7 +2654,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=OVERKILL",
       "verifiedOn": "2026-12-15",
       "name": "OVERKILL",
-      "alias": "—",
       "category": "Modify",
       "title": "Remove duplicate or overlapping geometry",
       "purpose": "Finds and can remove duplicate or overlapping lines, arcs and other supported objects.",
@@ -2713,7 +2690,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=QSELECT",
       "verifiedOn": "2026-12-15",
       "name": "QSELECT",
-      "alias": "—",
       "category": "Selection",
       "title": "Select objects by properties",
       "purpose": "Builds a selection set using object type and property filters.",
@@ -2750,7 +2726,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=SELECTSIMILAR",
       "verifiedOn": "2026-12-15",
       "name": "SELECTSIMILAR",
-      "alias": "—",
       "category": "Selection",
       "title": "Select similar objects",
       "purpose": "Selects objects that share relevant properties with a chosen object.",
@@ -2787,7 +2762,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=GROUP",
       "verifiedOn": "2026-12-15",
       "name": "GROUP",
-      "alias": "—",
       "category": "Selection",
       "title": "Group objects for coordinated selection",
       "purpose": "Creates a named or unnamed group so related objects can be selected together.",
@@ -2824,7 +2798,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BEDIT",
       "verifiedOn": "2026-12-15",
       "name": "BEDIT",
-      "alias": "—",
       "category": "Blocks",
       "title": "Edit a block definition",
       "purpose": "Opens the block editor to modify the definition of a selected or named block.",
@@ -2861,7 +2834,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BCLOSE",
       "verifiedOn": "2026-12-15",
       "name": "BCLOSE",
-      "alias": "—",
       "category": "Blocks",
       "title": "Close the block editor",
       "purpose": "Closes the Block Editor and returns to the drawing, with an option to save changes.",
@@ -2898,7 +2870,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ATTDEF",
       "verifiedOn": "2026-12-15",
       "name": "ATTDEF",
-      "alias": "—",
       "category": "Blocks",
       "title": "Create an attribute definition",
       "purpose": "Defines an attribute tag, prompt and default value for use in block definitions.",
@@ -2935,7 +2906,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ATTSYNC",
       "verifiedOn": "2026-12-15",
       "name": "ATTSYNC",
-      "alias": "—",
       "category": "Blocks",
       "title": "Synchronize block attributes",
       "purpose": "Updates block references to reflect changes in the attribute definitions of a block.",
@@ -2972,7 +2942,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=MVIEW",
       "verifiedOn": "2026-12-15",
       "name": "MVIEW",
-      "alias": "—",
       "category": "Layouts",
       "title": "Create a layout viewport",
       "purpose": "Creates a floating viewport in a paper-space layout to display model space.",
@@ -3009,7 +2978,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=PAGESETUP",
       "verifiedOn": "2026-12-15",
       "name": "PAGESETUP",
-      "alias": "—",
       "category": "Output",
       "title": "Configure page setup",
       "purpose": "Creates or modifies saved plotting settings for a layout or drawing.",
@@ -3046,7 +3014,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=PDFIMPORT",
       "verifiedOn": "2026-12-15",
       "name": "PDFIMPORT",
-      "alias": "—",
       "category": "Files",
       "title": "Import PDF content",
       "purpose": "Imports supported geometry, fills, raster images and TrueType text from a PDF under supported conditions.",
@@ -3083,7 +3050,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ETRANSMIT",
       "verifiedOn": "2026-12-15",
       "name": "ETRANSMIT",
-      "alias": "—",
       "category": "Files",
       "title": "Package drawing dependencies",
       "purpose": "Creates a transmittal package containing a drawing and selected dependent files.",
@@ -3120,7 +3086,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=RECOVER",
       "verifiedOn": "2026-12-15",
       "name": "RECOVER",
-      "alias": "—",
       "category": "Files",
       "title": "Recover a damaged drawing",
       "purpose": "Attempts to open and repair a drawing file that may contain database errors.",
@@ -3157,7 +3122,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=EXTRUDE",
       "verifiedOn": "2026-12-15",
       "name": "EXTRUDE",
-      "alias": "—",
       "category": "3D",
       "title": "Create a 3D solid or surface by extrusion",
       "purpose": "Extends a planar profile or selected object along a direction or path to create 3D geometry.",
@@ -3194,7 +3158,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=REVOLVE",
       "verifiedOn": "2026-12-15",
       "name": "REVOLVE",
-      "alias": "—",
       "category": "3D",
       "title": "Create a revolved 3D form",
       "purpose": "Revolves a profile around a specified axis to create a 3D solid or surface.",
@@ -3231,7 +3194,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=UNION",
       "verifiedOn": "2026-12-15",
       "name": "UNION",
-      "alias": "—",
       "category": "3D",
       "title": "Combine 3D solids",
       "purpose": "Combines selected 3D solid objects into one composite solid where they overlap or meet as supported.",
@@ -3268,7 +3230,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=SUBTRACT",
       "verifiedOn": "2026-12-15",
       "name": "SUBTRACT",
-      "alias": "—",
       "category": "3D",
       "title": "Subtract one solid from another",
       "purpose": "Removes the volume of selected cutting solids from selected target solids.",
@@ -3305,7 +3266,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=INTERSECT",
       "verifiedOn": "2026-12-15",
       "name": "INTERSECT",
-      "alias": "—",
       "category": "3D",
       "title": "Keep the common volume of solids",
       "purpose": "Creates a solid from the shared volume of selected solids or regions.",
@@ -3342,7 +3302,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=3DORBIT",
       "verifiedOn": "2026-12-15",
       "name": "3DORBIT",
-      "alias": "—",
       "category": "3D",
       "title": "Orbit around a 3D model",
       "purpose": "Changes the viewing direction around model geometry without changing the model itself.",
@@ -3379,7 +3338,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BOX",
       "verifiedOn": "2026-12-15",
       "name": "BOX",
-      "alias": "—",
       "category": "3D",
       "title": "Create a box solid",
       "purpose": "Creates a rectangular 3D solid from corner and height or dimension inputs.",
@@ -3416,7 +3374,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=CYLINDER",
       "verifiedOn": "2026-12-15",
       "name": "CYLINDER",
-      "alias": "—",
       "category": "3D",
       "title": "Create a cylinder solid",
       "purpose": "Creates a cylindrical 3D solid from a base centre, radius and height or supported options.",
@@ -3453,7 +3410,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=SPHERE",
       "verifiedOn": "2026-12-15",
       "name": "SPHERE",
-      "alias": "—",
       "category": "3D",
       "title": "Create a sphere solid",
       "purpose": "Creates a 3D sphere using a centre point and radius or diameter.",
@@ -3490,7 +3446,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=PRESSPULL",
       "verifiedOn": "2026-12-15",
       "name": "PRESSPULL",
-      "alias": "—",
       "category": "3D",
       "title": "Push or pull bounded areas",
       "purpose": "Extrudes bounded areas or faces interactively to create or modify 3D geometry.",
@@ -4472,7 +4427,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=OSMODE",
       "verifiedOn": "2026-12-15",
       "name": "OSMODE",
-      "alias": "—",
       "title": "Object Snap mode control",
       "category": "Settings",
       "purpose": "Stores the running Object Snap mode configuration used for precise point acquisition.",
@@ -4513,7 +4467,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=ORTHOMODE",
       "verifiedOn": "2026-12-15",
       "name": "ORTHOMODE",
-      "alias": "—",
       "title": "Ortho mode setting",
       "category": "Settings",
       "purpose": "Controls whether cursor movement is constrained to orthogonal directions.",
@@ -4554,7 +4507,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=GRIDMODE",
       "verifiedOn": "2026-12-15",
       "name": "GRIDMODE",
-      "alias": "—",
       "title": "Grid display setting",
       "category": "Settings",
       "purpose": "Controls visibility of the drafting grid in the drawing area.",
@@ -4595,7 +4547,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=SNAPMODE",
       "verifiedOn": "2026-12-15",
       "name": "SNAPMODE",
-      "alias": "—",
       "title": "Snap spacing setting",
       "category": "Settings",
       "purpose": "Controls whether cursor movement is constrained to the configured snap interval.",
@@ -4636,7 +4587,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=DYNMODE",
       "verifiedOn": "2026-12-15",
       "name": "DYNMODE",
-      "alias": "—",
       "title": "Dynamic Input setting",
       "category": "Settings",
       "purpose": "Controls Dynamic Input behaviour near the cursor.",
@@ -4677,7 +4627,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PICKFIRST",
       "verifiedOn": "2026-12-15",
       "name": "PICKFIRST",
-      "alias": "—",
       "title": "Preselection behaviour",
       "category": "Settings",
       "purpose": "Controls whether objects can be selected before starting certain commands.",
@@ -4718,7 +4667,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=FILEDIA",
       "verifiedOn": "2026-12-15",
       "name": "FILEDIA",
-      "alias": "—",
       "title": "File dialog display",
       "category": "Settings",
       "purpose": "Controls whether file navigation dialogs are displayed for supported file operations.",
@@ -4759,7 +4707,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=INSUNITS",
       "verifiedOn": "2026-12-15",
       "name": "INSUNITS",
-      "alias": "—",
       "title": "Insertion units",
       "category": "Settings",
       "purpose": "Specifies the drawing units used for automatic scaling of inserted blocks, images and external references where supported.",
@@ -4800,7 +4747,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=LUNITS",
       "verifiedOn": "2026-12-15",
       "name": "LUNITS",
-      "alias": "—",
       "title": "Linear unit format",
       "category": "Settings",
       "purpose": "Controls the display format used for linear measurements.",
@@ -4841,7 +4787,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=LUPREC",
       "verifiedOn": "2026-12-15",
       "name": "LUPREC",
-      "alias": "—",
       "title": "Linear precision",
       "category": "Settings",
       "purpose": "Controls the number of decimal places or precision displayed for linear values.",
@@ -4882,7 +4827,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=MIRRTEXT",
       "verifiedOn": "2026-12-15",
       "name": "MIRRTEXT",
-      "alias": "—",
       "title": "Text mirroring behaviour",
       "category": "Settings",
       "purpose": "Controls whether text objects are reversed when their associated geometry is mirrored.",
@@ -4923,7 +4867,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PEDITACCEPT",
       "verifiedOn": "2026-12-15",
       "name": "PEDITACCEPT",
-      "alias": "—",
       "title": "Polyline conversion prompt",
       "category": "Settings",
       "purpose": "Controls whether PEDIT automatically converts selected supported objects to polylines without the usual confirmation prompt.",
@@ -4964,7 +4907,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=SELECTIONPREVIEW",
       "verifiedOn": "2026-12-15",
       "name": "SELECTIONPREVIEW",
-      "alias": "—",
       "title": "Selection preview display",
       "category": "Settings",
       "purpose": "Controls highlighting or preview feedback when the cursor hovers over selectable objects.",
@@ -5005,7 +4947,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PICKBOX",
       "verifiedOn": "2026-12-15",
       "name": "PICKBOX",
-      "alias": "—",
       "title": "Selection pickbox size",
       "category": "Settings",
       "purpose": "Controls the size of the pickbox cursor used for object selection.",
@@ -5046,7 +4987,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=CURSORSIZE",
       "verifiedOn": "2026-12-15",
       "name": "CURSORSIZE",
-      "alias": "—",
       "title": "Crosshair cursor size",
       "category": "Settings",
       "purpose": "Controls the displayed size of the crosshair cursor in the drawing area.",
@@ -5087,7 +5027,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=ZOOMFACTOR",
       "verifiedOn": "2026-12-15",
       "name": "ZOOMFACTOR",
-      "alias": "—",
       "title": "Mouse wheel zoom increment",
       "category": "Settings",
       "purpose": "Controls the amount of zoom change associated with each mouse wheel step in supported workflows.",
@@ -5128,7 +5067,6 @@
       "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=UCSFOLLOW",
       "verifiedOn": "2026-12-15",
       "name": "UCSFOLLOW",
-      "alias": "—",
       "title": "UCS view-follow behaviour",
       "category": "Settings",
       "purpose": "Controls whether the plan view follows changes to the user coordinate system in the current viewport.",
@@ -5153,7 +5091,6 @@
     },
     {
       "name": "3DALIGN",
-      "alias": "—",
       "category": "3D",
       "purpose": "Aligns objects with other objects in 2D and 3D.",
       "steps": "This is a quick-reference entry. Type 3DALIGN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5189,7 +5126,6 @@
     },
     {
       "name": "3DARRAY",
-      "alias": "—",
       "category": "3D",
       "purpose": "Creates nonassociative rectangular or polar arrays in 3D.",
       "steps": "This is a quick-reference entry. Type 3DARRAY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5225,7 +5161,6 @@
     },
     {
       "name": "3DCLIP",
-      "alias": "—",
       "category": "3D",
       "purpose": "Controls clipping planes in a 3D view.",
       "steps": "This is a quick-reference entry. Type 3DCLIP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5261,7 +5196,6 @@
     },
     {
       "name": "3DCORBIT",
-      "alias": "—",
       "category": "3D",
       "purpose": "Rotates the view in 3D space with continuous motion.",
       "steps": "This is a quick-reference entry. Type 3DCORBIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5297,7 +5231,6 @@
     },
     {
       "name": "3DDISTANCE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Starts an interactive 3D view and changes apparent viewing distance.",
       "steps": "This is a quick-reference entry. Type 3DDISTANCE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5333,7 +5266,6 @@
     },
     {
       "name": "3DFACE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Creates triangular or quadrilateral 3D face objects.",
       "steps": "This is a quick-reference entry. Type 3DFACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5369,7 +5301,6 @@
     },
     {
       "name": "3DFLY",
-      "alias": "—",
       "category": "3D",
       "purpose": "Navigates a 3D drawing interactively in a flying view.",
       "steps": "This is a quick-reference entry. Type 3DFLY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5405,7 +5336,6 @@
     },
     {
       "name": "3DFORBIT",
-      "alias": "—",
       "category": "3D",
       "purpose": "Rotates a 3D view without constraining roll.",
       "steps": "This is a quick-reference entry. Type 3DFORBIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5441,7 +5371,6 @@
     },
     {
       "name": "3DMESH",
-      "alias": "—",
       "category": "3D",
       "purpose": "Creates a free-form polygon mesh.",
       "steps": "This is a quick-reference entry. Type 3DMESH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5477,7 +5406,6 @@
     },
     {
       "name": "3DMOVE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Displays the 3D Move gizmo for directional movement.",
       "steps": "This is a quick-reference entry. Type 3DMOVE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5513,7 +5441,6 @@
     },
     {
       "name": "3DOSNAP",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Sets running object snap modes for 3D objects.",
       "steps": "This is a quick-reference entry. Type 3DOSNAP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5553,7 +5480,6 @@
     },
     {
       "name": "3DPAN",
-      "alias": "—",
       "category": "3D",
       "purpose": "Shifts a 3D view without changing viewing direction or magnification.",
       "steps": "This is a quick-reference entry. Type 3DPAN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5589,7 +5515,6 @@
     },
     {
       "name": "3DPOLY",
-      "alias": "—",
       "category": "3D",
       "purpose": "Creates a 3D polyline.",
       "steps": "This is a quick-reference entry. Type 3DPOLY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5625,7 +5550,6 @@
     },
     {
       "name": "3DPRINT",
-      "alias": "—",
       "category": "3D",
       "purpose": "Prepares drawing geometry and settings for 3D printing.",
       "steps": "This is a quick-reference entry. Type 3DPRINT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5661,7 +5585,6 @@
     },
     {
       "name": "3DROTATE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Displays the 3D Rotate gizmo.",
       "steps": "This is a quick-reference entry. Type 3DROTATE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5697,7 +5620,6 @@
     },
     {
       "name": "3DSCALE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Displays the 3D Scale gizmo.",
       "steps": "This is a quick-reference entry. Type 3DSCALE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5733,7 +5655,6 @@
     },
     {
       "name": "3DWALK",
-      "alias": "—",
       "category": "3D",
       "purpose": "Navigates a 3D drawing interactively in a walking view.",
       "steps": "This is a quick-reference entry. Type 3DWALK at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5769,7 +5690,6 @@
     },
     {
       "name": "3DZOOM",
-      "alias": "—",
       "category": "3D",
       "purpose": "Zooms in and out in a perspective view.",
       "steps": "This is a quick-reference entry. Type 3DZOOM at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5805,7 +5725,6 @@
     },
     {
       "name": "ACISIN",
-      "alias": "—",
       "category": "Files",
       "purpose": "Imports an ACIS SAT file as supported 3D geometry.",
       "steps": "This is a quick-reference entry. Type ACISIN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5841,7 +5760,6 @@
     },
     {
       "name": "ACISOUT",
-      "alias": "—",
       "category": "Files",
       "purpose": "Exports supported solids, regions or bodies to ACIS SAT.",
       "steps": "This is a quick-reference entry. Type ACISOUT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5877,7 +5795,6 @@
     },
     {
       "name": "ADDSELECTED",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Creates a new object using the selected object's type and general properties.",
       "steps": "This is a quick-reference entry. Type ADDSELECTED at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5913,7 +5830,6 @@
     },
     {
       "name": "ADJUST",
-      "alias": "—",
       "category": "Files",
       "purpose": "Adjusts fade, contrast and monochrome settings of supported underlays or images.",
       "steps": "This is a quick-reference entry. Type ADJUST at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5949,7 +5865,6 @@
     },
     {
       "name": "ALIGN",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Aligns selected objects using one, two or three point pairs.",
       "steps": "This is a quick-reference entry. Type ALIGN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -5985,7 +5900,6 @@
     },
     {
       "name": "ANALYSISCURVATURE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Displays a colour gradient to evaluate surface curvature.",
       "steps": "This is a quick-reference entry. Type ANALYSISCURVATURE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6021,7 +5935,6 @@
     },
     {
       "name": "ANALYSISDRAFT",
-      "alias": "—",
       "category": "3D",
       "purpose": "Displays a gradient analysis of draft angles on a 3D model.",
       "steps": "This is a quick-reference entry. Type ANALYSISDRAFT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6057,7 +5970,6 @@
     },
     {
       "name": "ANALYSISZEBRA",
-      "alias": "—",
       "category": "3D",
       "purpose": "Projects stripes onto a 3D model to inspect surface continuity.",
       "steps": "This is a quick-reference entry. Type ANALYSISZEBRA at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6093,7 +6005,6 @@
     },
     {
       "name": "ANIPATH",
-      "alias": "—",
       "category": "3D",
       "purpose": "Creates an animation path for a camera or view through a 3D model.",
       "steps": "This is a quick-reference entry. Type ANIPATH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6129,7 +6040,6 @@
     },
     {
       "name": "ANNORESET",
-      "alias": "—",
       "category": "Annotation",
       "purpose": "Resets alternate scale representations of selected annotative objects.",
       "steps": "This is a quick-reference entry. Type ANNORESET at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6165,7 +6075,6 @@
     },
     {
       "name": "ANNOUPDATE",
-      "alias": "—",
       "category": "Annotation",
       "purpose": "Updates annotative objects to match their current styles.",
       "steps": "This is a quick-reference entry. Type ANNOUPDATE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6201,7 +6110,6 @@
     },
     {
       "name": "APERTURE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls the size of the object snap target box.",
       "steps": "This is a quick-reference entry. Type APERTURE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6241,7 +6149,6 @@
     },
     {
       "name": "APPLOAD",
-      "alias": "—",
       "category": "Customization",
       "purpose": "Loads and unloads supported applications and startup programs.",
       "steps": "This is a quick-reference entry. Type APPLOAD at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6277,7 +6184,6 @@
     },
     {
       "name": "ARCTEXT",
-      "alias": "—",
       "category": "Annotation",
       "purpose": "Places text along an arc using Express Tools.",
       "steps": "This is a quick-reference entry. Type ARCTEXT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6313,7 +6219,6 @@
     },
     {
       "name": "ARRAYEDIT",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Edits associative array objects and their source objects.",
       "steps": "This is a quick-reference entry. Type ARRAYEDIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6349,7 +6254,6 @@
     },
     {
       "name": "ARRAYPATH",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Distributes copies along a selected path.",
       "steps": "This is a quick-reference entry. Type ARRAYPATH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6385,7 +6289,6 @@
     },
     {
       "name": "ARRAYPOLAR",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Distributes copies around a centre point or axis.",
       "steps": "This is a quick-reference entry. Type ARRAYPOLAR at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6421,7 +6324,6 @@
     },
     {
       "name": "ARRAYRECT",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Distributes copies in rows, columns and levels.",
       "steps": "This is a quick-reference entry. Type ARRAYRECT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6457,7 +6359,6 @@
     },
     {
       "name": "ATTDISP",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Controls visibility overrides for block attributes.",
       "steps": "This is a quick-reference entry. Type ATTDISP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6493,7 +6394,6 @@
     },
     {
       "name": "ATTEDIT",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Edits attribute information in a block reference.",
       "steps": "This is a quick-reference entry. Type ATTEDIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6529,7 +6429,6 @@
     },
     {
       "name": "ATTEXT",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Extracts block attribute data to a file.",
       "steps": "This is a quick-reference entry. Type ATTEXT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6565,7 +6464,6 @@
     },
     {
       "name": "ATTIPEDIT",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Edits the text value of a selected block attribute.",
       "steps": "This is a quick-reference entry. Type ATTIPEDIT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6601,7 +6499,6 @@
     },
     {
       "name": "ATTREDEF",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Redefines a block and updates associated attributes.",
       "steps": "This is a quick-reference entry. Type ATTREDEF at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6637,7 +6534,6 @@
     },
     {
       "name": "AUTOCONSTRAIN",
-      "alias": "—",
       "category": "2D Constraints",
       "purpose": "Applies geometric constraints to selected objects based on their relationships.",
       "steps": "This is a quick-reference entry. Type AUTOCONSTRAIN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6673,7 +6569,6 @@
     },
     {
       "name": "AUTOPUBLISH",
-      "alias": "—",
       "category": "Output",
       "purpose": "Publishes drawings automatically to configured output locations.",
       "steps": "This is a quick-reference entry. Type AUTOPUBLISH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6709,7 +6604,6 @@
     },
     {
       "name": "BASE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Sets the insertion base point for the current drawing.",
       "steps": "This is a quick-reference entry. Type BASE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6745,7 +6639,6 @@
     },
     {
       "name": "BATTMAN",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Manages attributes in a selected block definition.",
       "steps": "This is a quick-reference entry. Type BATTMAN at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6781,7 +6674,6 @@
     },
     {
       "name": "BCOUNT",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Reports the number of instances of each block in a selection or drawing.",
       "steps": "This is a quick-reference entry. Type BCOUNT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6817,7 +6709,6 @@
     },
     {
       "name": "BLOCKPALETTE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Opens the Blocks palette for inserting blocks and drawings.",
       "steps": "This is a quick-reference entry. Type BLOCKPALETTE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6853,7 +6744,6 @@
     },
     {
       "name": "BLOCKREPLACE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Replaces instances of a block with another block using Express Tools.",
       "steps": "This is a quick-reference entry. Type BLOCKREPLACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6889,7 +6779,6 @@
     },
     {
       "name": "BMPOUT",
-      "alias": "—",
       "category": "Files",
       "purpose": "Saves selected objects as a bitmap image.",
       "steps": "This is a quick-reference entry. Type BMPOUT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6925,7 +6814,6 @@
     },
     {
       "name": "BREAKATPOINT",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Splits an object into two objects at a specified point.",
       "steps": "This is a quick-reference entry. Type BREAKATPOINT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6961,7 +6849,6 @@
     },
     {
       "name": "BREP",
-      "alias": "—",
       "category": "3D",
       "purpose": "Removes history from supported 3D solids and composite solids.",
       "steps": "This is a quick-reference entry. Type BREP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -6997,7 +6884,6 @@
     },
     {
       "name": "BREPLACE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Replaces selected block references with a different block.",
       "steps": "This is a quick-reference entry. Type BREPLACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7033,7 +6919,6 @@
     },
     {
       "name": "BSAVE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Saves the current block definition in the Block Editor.",
       "steps": "This is a quick-reference entry. Type BSAVE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7069,7 +6954,6 @@
     },
     {
       "name": "BSAVEAS",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Saves a copy of a block definition under a new name.",
       "steps": "This is a quick-reference entry. Type BSAVEAS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7105,7 +6989,6 @@
     },
     {
       "name": "BTABLE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Stores variations of a dynamic block in a Block Properties Table.",
       "steps": "This is a quick-reference entry. Type BTABLE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7141,7 +7024,6 @@
     },
     {
       "name": "BTESTBLOCK",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Opens a test window for previewing a dynamic block.",
       "steps": "This is a quick-reference entry. Type BTESTBLOCK at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7177,7 +7059,6 @@
     },
     {
       "name": "BURST",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Explodes blocks while preserving their layer and converting attribute values to text.",
       "steps": "This is a quick-reference entry. Type BURST at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7213,7 +7094,6 @@
     },
     {
       "name": "BVHIDE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Hides objects in a dynamic block visibility state.",
       "steps": "This is a quick-reference entry. Type BVHIDE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7249,7 +7129,6 @@
     },
     {
       "name": "BVSHOW",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Shows objects in a dynamic block visibility state.",
       "steps": "This is a quick-reference entry. Type BVSHOW at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7285,7 +7164,6 @@
     },
     {
       "name": "BVSTATE",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Creates, sets or deletes dynamic block visibility states.",
       "steps": "This is a quick-reference entry. Type BVSTATE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7321,7 +7199,6 @@
     },
     {
       "name": "CAL",
-      "alias": "—",
       "category": "Inquiry",
       "purpose": "Evaluates mathematical and geometric expressions at the command prompt.",
       "steps": "This is a quick-reference entry. Type CAL at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7357,7 +7234,6 @@
     },
     {
       "name": "CAMERA",
-      "alias": "—",
       "category": "3D",
       "purpose": "Sets a camera and target to create a perspective view.",
       "steps": "This is a quick-reference entry. Type CAMERA at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7393,7 +7269,6 @@
     },
     {
       "name": "CENTERLINE",
-      "alias": "—",
       "category": "Annotation",
       "purpose": "Creates associative centreline geometry for selected lines.",
       "steps": "This is a quick-reference entry. Type CENTERLINE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7429,7 +7304,6 @@
     },
     {
       "name": "CENTERMARK",
-      "alias": "—",
       "category": "Annotation",
       "purpose": "Creates a centre mark for a selected circle or arc.",
       "steps": "This is a quick-reference entry. Type CENTERMARK at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7465,7 +7339,6 @@
     },
     {
       "name": "CHAMFEREDGE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Bevels edges of 3D solids and surfaces.",
       "steps": "This is a quick-reference entry. Type CHAMFEREDGE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7501,7 +7374,6 @@
     },
     {
       "name": "CHANGE",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Changes selected object properties from the command line.",
       "steps": "This is a quick-reference entry. Type CHANGE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7537,7 +7409,6 @@
     },
     {
       "name": "CHECKSTANDARDS",
-      "alias": "—",
       "category": "Utilities",
       "purpose": "Checks a drawing for standards violations.",
       "steps": "This is a quick-reference entry. Type CHECKSTANDARDS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7573,7 +7444,6 @@
     },
     {
       "name": "CHPROP",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Changes properties of selected objects.",
       "steps": "This is a quick-reference entry. Type CHPROP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7609,7 +7479,6 @@
     },
     {
       "name": "CHSPACE",
-      "alias": "—",
       "category": "Layouts",
       "purpose": "Moves selected objects between model space and paper space on a layout.",
       "steps": "This is a quick-reference entry. Type CHSPACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7645,7 +7514,6 @@
     },
     {
       "name": "CLEANSCREENON",
-      "alias": "—",
       "category": "Interface",
       "purpose": "Hides toolbars and dockable windows to maximize the drawing area.",
       "steps": "This is a quick-reference entry. Type CLEANSCREENON at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7681,7 +7549,6 @@
     },
     {
       "name": "CLEANSCREENOFF",
-      "alias": "—",
       "category": "Interface",
       "purpose": "Restores the display state before Clean Screen was enabled.",
       "steps": "This is a quick-reference entry. Type CLEANSCREENOFF at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7717,7 +7584,6 @@
     },
     {
       "name": "CLIP",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Crops supported blocks, xrefs, images, viewports or underlays to a boundary.",
       "steps": "This is a quick-reference entry. Type CLIP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7753,7 +7619,6 @@
     },
     {
       "name": "CLOSE",
-      "alias": "—",
       "category": "Files",
       "purpose": "Closes the current drawing.",
       "steps": "This is a quick-reference entry. Type CLOSE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7789,7 +7654,6 @@
     },
     {
       "name": "CLOSEALL",
-      "alias": "—",
       "category": "Files",
       "purpose": "Closes all open drawings.",
       "steps": "This is a quick-reference entry. Type CLOSEALL at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7825,7 +7689,6 @@
     },
     {
       "name": "COLOR",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Sets the colour for new objects.",
       "steps": "This is a quick-reference entry. Type COLOR at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7865,7 +7728,6 @@
     },
     {
       "name": "COMMANDLINE",
-      "alias": "—",
       "category": "Interface",
       "purpose": "Displays the command window.",
       "steps": "This is a quick-reference entry. Type COMMANDLINE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7901,7 +7763,6 @@
     },
     {
       "name": "COMMANDLINEHIDE",
-      "alias": "—",
       "category": "Interface",
       "purpose": "Hides the command window.",
       "steps": "This is a quick-reference entry. Type COMMANDLINEHIDE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7937,7 +7798,6 @@
     },
     {
       "name": "COMPARE",
-      "alias": "—",
       "category": "Utilities",
       "purpose": "Compares a drawing with the current drawing and highlights differences.",
       "steps": "This is a quick-reference entry. Type COMPARE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -7973,7 +7833,6 @@
     },
     {
       "name": "CONE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Creates a 3D solid cone.",
       "steps": "This is a quick-reference entry. Type CONE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8009,7 +7868,6 @@
     },
     {
       "name": "CONSTRAINTBAR",
-      "alias": "—",
       "category": "2D Constraints",
       "purpose": "Shows or hides geometric constraint bars.",
       "steps": "This is a quick-reference entry. Type CONSTRAINTBAR at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8045,7 +7903,6 @@
     },
     {
       "name": "CONSTRAINTSETTINGS",
-      "alias": "—",
       "category": "2D Constraints",
       "purpose": "Controls display settings for geometric constraints.",
       "steps": "This is a quick-reference entry. Type CONSTRAINTSETTINGS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8081,7 +7938,6 @@
     },
     {
       "name": "CONVERTCTB",
-      "alias": "—",
       "category": "Output",
       "purpose": "Converts a colour-dependent plot style table to a named plot style table.",
       "steps": "This is a quick-reference entry. Type CONVERTCTB at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8117,7 +7973,6 @@
     },
     {
       "name": "CONVERTPOLY",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Converts legacy 2D polylines to optimized lightweight polylines or back.",
       "steps": "This is a quick-reference entry. Type CONVERTPOLY at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8153,7 +8008,6 @@
     },
     {
       "name": "CONVTOMESH",
-      "alias": "—",
       "category": "3D",
       "purpose": "Converts supported 3D objects into mesh objects.",
       "steps": "This is a quick-reference entry. Type CONVTOMESH at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8189,7 +8043,6 @@
     },
     {
       "name": "CONVTONURBS",
-      "alias": "—",
       "category": "3D",
       "purpose": "Converts 3D solids and surfaces into NURBS surfaces.",
       "steps": "This is a quick-reference entry. Type CONVTONURBS at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8225,7 +8078,6 @@
     },
     {
       "name": "CONVTOSOLID",
-      "alias": "—",
       "category": "3D",
       "purpose": "Converts eligible objects to 3D solids.",
       "steps": "This is a quick-reference entry. Type CONVTOSOLID at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8261,7 +8113,6 @@
     },
     {
       "name": "CONVTOSURFACE",
-      "alias": "—",
       "category": "3D",
       "purpose": "Converts eligible objects to 3D surfaces.",
       "steps": "This is a quick-reference entry. Type CONVTOSURFACE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8297,7 +8148,6 @@
     },
     {
       "name": "COPYBASE",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Copies selected objects to the clipboard using a specified base point.",
       "steps": "This is a quick-reference entry. Type COPYBASE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8333,7 +8183,6 @@
     },
     {
       "name": "COPYCLIP",
-      "alias": "—",
       "category": "Modify",
       "purpose": "Copies selected objects to the clipboard.",
       "steps": "This is a quick-reference entry. Type COPYCLIP at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8369,7 +8218,6 @@
     },
     {
       "name": "COUNT",
-      "alias": "—",
       "category": "Inquiry",
       "purpose": "Counts and highlights instances of a selected object or block.",
       "steps": "This is a quick-reference entry. Type COUNT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8408,7 +8256,6 @@
     },
     {
       "name": "COUNTAREA",
-      "alias": "—",
       "category": "Inquiry",
       "purpose": "Defines an area in which to count instances of an object or block.",
       "steps": "This is a quick-reference entry. Type COUNTAREA at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8446,7 +8293,6 @@
     },
     {
       "name": "COUNTTABLE",
-      "alias": "—",
       "category": "Inquiry",
       "purpose": "Inserts a table containing block names and their counts.",
       "steps": "This is a quick-reference entry. Type COUNTTABLE at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8485,7 +8331,6 @@
     },
     {
       "name": "CUI",
-      "alias": "—",
       "category": "Customization",
       "purpose": "Manages and customizes user interface elements.",
       "steps": "This is a quick-reference entry. Type CUI at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8521,7 +8366,6 @@
     },
     {
       "name": "CUIEXPORT",
-      "alias": "—",
       "category": "Customization",
       "purpose": "Exports customized interface settings to a CUIx file.",
       "steps": "This is a quick-reference entry. Type CUIEXPORT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8557,7 +8401,6 @@
     },
     {
       "name": "CUIIMPORT",
-      "alias": "—",
       "category": "Customization",
       "purpose": "Imports customization settings from a CUIx file.",
       "steps": "This is a quick-reference entry. Type CUIIMPORT at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8593,7 +8436,6 @@
     },
     {
       "name": "CUILOAD",
-      "alias": "—",
       "category": "Customization",
       "purpose": "Loads a customization file.",
       "steps": "This is a quick-reference entry. Type CUILOAD at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8629,7 +8471,6 @@
     },
     {
       "name": "CUIUNLOAD",
-      "alias": "—",
       "category": "Customization",
       "purpose": "Unloads a customization file.",
       "steps": "This is a quick-reference entry. Type CUIUNLOAD at the AutoCAD command line and press Enter, then read each prompt and choose the options that match your drawing. Check the Autodesk Help topic for the complete prompt sequence and release-specific behaviour.",
@@ -8665,7 +8506,6 @@
     },
     {
       "name": "GEOMETRYCLEANUPCLOSE",
-      "alias": "—",
       "category": "Version updates",
       "purpose": "Closes the Geometry Cleanup palette.",
       "steps": "Enter GEOMETRYCLEANUPCLOSE at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -8695,7 +8535,6 @@
     },
     {
       "name": "GEOMETRYCLEANUPOPEN",
-      "alias": "—",
       "category": "Version updates",
       "purpose": "Opens the Geometry Cleanup palette to review potential geometry errors.",
       "steps": "Enter GEOMETRYCLEANUPOPEN at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -8726,7 +8565,6 @@
     },
     {
       "name": "GEOMETRYERRORREVIEWCLOSE",
-      "alias": "—",
       "category": "Version updates",
       "purpose": "Closes the Geometry Cleanup review window.",
       "steps": "Enter GEOMETRYERRORREVIEWCLOSE at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -8756,7 +8594,6 @@
     },
     {
       "name": "PUSHTOFORMAOPEN",
-      "alias": "—",
       "category": "Version updates",
       "purpose": "Opens the Push to Forma Data Management palette for publishing supported layouts as PDFs.",
       "steps": "Enter PUSHTOFORMAOPEN at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -8787,7 +8624,6 @@
     },
     {
       "name": "PUSHTOFORMASTATE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Indicates whether the Push to Forma Data Management palette is open or closed.",
       "steps": "Enter PUSHTOFORMASTATE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -8819,7 +8655,6 @@
     },
     {
       "name": "CHECKOUT",
-      "alias": "—",
       "category": "Version updates",
       "purpose": "Checks out selected geometry for editing in the Trace workflow while a collaborator has the drawing open.",
       "steps": "Enter CHECKOUT at the command line in a supported AutoCAD 2027 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -8850,7 +8685,6 @@
     },
     {
       "name": "CHECKOUTDISPLAYMODE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls the visibility of checked-out objects in the trace and drawing.",
       "steps": "Enter CHECKOUTDISPLAYMODE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -8882,7 +8716,6 @@
     },
     {
       "name": "CHECKOUTFADECTL",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls fading when Trace mode is inactive.",
       "steps": "Enter CHECKOUTFADECTL at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -8913,7 +8746,6 @@
     },
     {
       "name": "GEOMETRYCLEANUPSTATE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Indicates whether the Geometry Cleanup palette is open or closed.",
       "steps": "Enter GEOMETRYCLEANUPSTATE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -8944,7 +8776,6 @@
     },
     {
       "name": "GEOMETRYCLEANUPZOOMPAN",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls automatic zooming to highlighted geometry from the Geometry Cleanup list.",
       "steps": "Enter GEOMETRYCLEANUPZOOMPAN at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -8975,7 +8806,6 @@
     },
     {
       "name": "LAYOUTSPATIALFILTERS",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls skipping regeneration of entities outside all viewports when switching layouts.",
       "steps": "Enter LAYOUTSPATIALFILTERS at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9007,7 +8837,6 @@
     },
     {
       "name": "DETECTREVIEWNEXT",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Displays the next set of detected objects for supported Smart Blocks workflows.",
       "steps": "Enter DETECTREVIEWNEXT at the command line in a supported AutoCAD 2026 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -9040,7 +8869,6 @@
     },
     {
       "name": "DETECTREVIEWPREV",
-      "alias": "—",
       "category": "Blocks",
       "purpose": "Displays the previous set of detected objects for supported Smart Blocks workflows.",
       "steps": "Enter DETECTREVIEWPREV at the command line in a supported AutoCAD 2026 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
@@ -9073,7 +8901,6 @@
     },
     {
       "name": "BLOCKEXCLUDECOLOR",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Sets the highlight colour for instances excluded from block conversion.",
       "steps": "Enter BLOCKEXCLUDECOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9104,7 +8931,6 @@
     },
     {
       "name": "BLOCKINCLUDECOLOR",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Sets the highlight colour for instances eligible for block conversion.",
       "steps": "Enter BLOCKINCLUDECOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9135,7 +8961,6 @@
     },
     {
       "name": "BLOCKTARGETCOLOR",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Sets the highlight colour for the target instance used to create a block definition.",
       "steps": "Enter BLOCKTARGETCOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9166,7 +8991,6 @@
     },
     {
       "name": "ACTIVITYINSIGHTSSTATE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Indicates whether the Activity Insights palette is open or closed.",
       "steps": "Enter ACTIVITYINSIGHTSSTATE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9197,7 +9021,6 @@
     },
     {
       "name": "ACTIVITYINSIGHTSSUPPORT",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Enables or disables Activity Insights functionality where supported.",
       "steps": "Enter ACTIVITYINSIGHTSSUPPORT at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9228,7 +9051,6 @@
     },
     {
       "name": "AUTOPLACEMENT",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls whether placement suggestions appear when inserting a block.",
       "steps": "Enter AUTOPLACEMENT at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9259,7 +9081,6 @@
     },
     {
       "name": "BLOCKCREATEMODE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls the behaviour of selected objects after creating a block.",
       "steps": "Enter BLOCKCREATEMODE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9296,7 +9117,6 @@
     },
     {
       "name": "COUNTCHECK",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls error checking for the Count feature.",
       "steps": "Enter COUNTCHECK at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9327,7 +9147,6 @@
     },
     {
       "name": "COUNTCOLOR",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Sets the highlight colour used for counted objects.",
       "steps": "Enter COUNTCOLOR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9358,7 +9177,6 @@
     },
     {
       "name": "REVCLOUDPROPERTIES",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls approximate chord length for revision cloud arcs.",
       "steps": "Enter REVCLOUDPROPERTIES at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9389,7 +9207,6 @@
     },
     {
       "name": "TRIMEXTENDMODE",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Controls the default input mode used by TRIM and EXTEND.",
       "steps": "Enter TRIMEXTENDMODE at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
@@ -9420,7 +9237,6 @@
     },
     {
       "name": "SETVAR",
-      "alias": "—",
       "category": "Settings",
       "purpose": "Lists or changes values of AutoCAD system variables.",
       "steps": "Enter SETVAR at the AutoCAD command line to inspect its current value. Read the prompt carefully before changing it. Record the original value, change only when the workflow requires it, and test the result.",
