@@ -134,7 +134,7 @@ The dataset is a verified first piece of the 2021 baseline, not a claim that the
 ## AutoCAD 2021 detailed-reference enrichment (2026-12-15)
 
 Added three baseline reference datasets:
-- `command-reference-details-2021.json`: 22 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
+- `command-reference-details-2021.json`: 23 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
 - `system-variable-reference-details-2021.json`: 21 variables with official descriptions, initial values, and saved-in locations from linked Autodesk 2021 pages. This is a verified subset, not the complete 847-variable inventory. Types, valid values, read-only status, and ranges remain pending where not stated by the cited pages. Newly verified security/startup variables include STARTMODE, TRUSTEDPATHS, and SECURELOAD.
 - `api-reference-index-2021.json`: maps the official 2021 developer documentation families (AutoLISP, DCL, ActiveX/VBA, Managed .NET, ObjectARX, DXF, and JavaScript) and the compatibility identifiers. It does not claim full API member enumeration or totals.
 
@@ -147,7 +147,7 @@ The current branch contains the structural CUIX audit and normalized alias/syste
 
 ### Additional 2021 command and shortcut enrichment
 
-- `command-reference-details-2021.json` now contains 22 individually verified command records, including EXTEND, OFFSET, 3DMOVE, 3DORBIT, EXTRUDE, and LOFT. It remains a partial detail set against the 722-name command index.
+- `command-reference-details-2021.json` now contains 23 individually verified command records, including EXTEND, OFFSET, 3DMOVE, 3DORBIT, EXTRUDE, and LOFT. It remains a partial detail set against the 722-name command index.
 - `shortcut-reference-2021.json` contains 5 common shortcut examples checked against Autodesk's 2021 Help. The CUIX audit counts 42 unique accelerator bindings; the 5 examples are not represented as the full accelerator inventory.
 - No shortcut binding has been inferred from command aliases. PGP aliases and CUIx keyboard shortcuts remain distinct categories.
 
@@ -205,3 +205,8 @@ Added two individually checked Windows desktop command records to `command-refer
 - `JOIN`: supported source-object types, exclusions, and source-object-dependent joining rules.
 
 Both records link directly to Autodesk's 2021 command reference pages. The detailed command subset is now **22 / 722 indexed command names**; it remains partial. The manifest was updated to the same count and the command JSON was written back successfully. No app UI, logo, Android source, `main` branch, or APK was changed.
+
+
+### AutoCAD LT 2021 command-line array detail
+
+Added `-ARRAY` as a separate command record in `command-reference-details-2021.json`, scoped specifically to **AutoCAD LT / Windows desktop**. The verified 2021 Help page documents the legacy nonassociative 2D rectangular and polar workflows, spacing and angle prompts, SNAPANG behavior, MaxArray limit, and the fact that path arrays and 3D levels require `ARRAY`. The verified detailed-command subset is now **23 / 722 indexed names**. This does not imply that `-ARRAY` and `ARRAY` are interchangeable, nor that the full inventory is complete.
