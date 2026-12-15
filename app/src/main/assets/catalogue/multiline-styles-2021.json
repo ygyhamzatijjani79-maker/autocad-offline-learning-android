@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "multiline-style-index",
+  "product": "AutoCAD",
+  "platform": "Windows desktop",
+  "versions": [
+    "2021"
+  ],
+  "source": {
+    "file": "acad.mln",
+    "recordCount": 1
+  },
+  "items": [
+    {
+      "name": "STANDARD",
+      "recordType": "MLSTYLE",
+      "groupCodes": [
+        [
+          "2",
+          "STANDARD"
+        ],
+        [
+          "70",
+          "0"
+        ],
+        [
+          "3",
+          ""
+        ],
+        [
+          "62",
+          "0"
+        ],
+        [
+          "51",
+          "90.00000000000000"
+        ],
+        [
+          "52",
+          "90.00000000000000"
+        ],
+        [
+          "71",
+          "2"
+        ],
+        [
+          "49",
+          "0.50000000000000"
+        ],
+        [
+          "62",
+          "256"
+        ],
+        [
+          "6",
+          "BYLAYER"
+        ],
+        [
+          "49",
+          "-0.50000000000000"
+        ],
+        [
+          "62",
+          "256"
+        ],
+        [
+          "6",
+          "BYLAYER"
+        ]
+      ]
+    }
+  ]
+}
