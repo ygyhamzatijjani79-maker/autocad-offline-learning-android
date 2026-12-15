@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 documented keyboard shortcut examples",
+  "checkedDate": "2026-12-15",
+  "scope": {
+    "product": "AutoCAD",
+    "platform": "Windows desktop",
+    "version": "2021",
+    "coverageStatus": "partial; common shortcuts documented in Autodesk Help, not the complete CUIX accelerator inventory"
+  },
+  "records": [
+    {
+      "key": "CTRL+S",
+      "action": "Save the current drawing",
+      "category": "keyboard-shortcut",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-DidYouKnow/files/GUID-D2B4BF16-B1F7-4EF2-89AF-88ACE85FAD73.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "key": "CTRL+1",
+      "action": "Open or close the Properties palette",
+      "category": "keyboard-shortcut",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-DidYouKnow/files/GUID-D2B4BF16-B1F7-4EF2-89AF-88ACE85FAD73.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "key": "CTRL+G",
+      "action": "Toggle the grid display",
+      "category": "keyboard-shortcut",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-DidYouKnow/files/GUID-D2B4BF16-B1F7-4EF2-89AF-88ACE85FAD73.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "key": "CTRL+8",
+      "action": "Open or close the Quick Calc palette",
+      "category": "keyboard-shortcut",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-DidYouKnow/files/GUID-D2B4BF16-B1F7-4EF2-89AF-88ACE85FAD73.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "key": "CTRL+0",
+      "action": "Toggle Clean Screen mode",
+      "category": "keyboard-shortcut",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-DidYouKnow/files/GUID-D2B4BF16-B1F7-4EF2-89AF-88ACE85FAD73.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    }
+  ],
+  "notes": [
+    "Autodesk explains that keyboard shortcuts are key combinations and are defined in the CUIx file.",
+    "The source CUIX audit counts 42 unique keyboard accelerator bindings, but the original CUIX accelerator rows are not available in the current repository working set. These five examples must not be mistaken for the complete 42-binding list."
+  ]
+}
