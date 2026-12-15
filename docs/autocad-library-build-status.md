@@ -251,3 +251,10 @@ The record is based on Autodesk's AutoCAD 2021 command page: https://help.autode
 ### AutoCAD 2021 command-reference verification update (2026-12-15)
 
 Added the `STRETCH` command as an individually verified Windows desktop AutoCAD 2021 record. The Autodesk 2021 page documents crossing-window/polygon selection, endpoint and vertex behavior, move-versus-stretch selection semantics, unsupported object types, and displacement prompts. The command-detail dataset now contains **32 / 722** individually verified records. The manifest's duplicated coverage counters have been synchronized to 32. This remains a partial reference subset; no command detail has been fabricated from later-release-only pages. No UI, logo, Android source, `main` branch, or APK was changed.
+
+
+### Bulk AutoCAD 2021 command-reference import (2026-12-15)
+
+Imported 13 additional command records together in one batch, each linked to its individual Autodesk AutoCAD 2021 command page: ATTEDIT, DIMDIAMETER, DIMLINEAR, SUBTRACT, INSERT, SLICE, AREA, OVERKILL, AUDIT, INTERSECT, CYLINDER, EXPORT, and UNION. Each record includes a concise purpose, supported workflow/options where documented, Windows desktop scope, release verification, and source URL.
+
+The detailed command-reference dataset now contains **45 / 722** individually verified command records. Manifest counters and imported-file metadata were synchronized. This is still a verified subset, not the requested 300-command target or a complete command reference. No app UI, logo, Android source, main branch, or APK was changed.
