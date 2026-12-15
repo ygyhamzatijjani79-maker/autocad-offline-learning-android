@@ -113,7 +113,8 @@
     "changeNote",
     "sourceUrls",
     "introducedVersion",
-    "obsoleteVersion"
+    "obsoleteVersion",
+    "updatedVersion"
   ],
   "kindDefinitions": {
     "command": "A native AutoCAD command or a command-line variant.",
