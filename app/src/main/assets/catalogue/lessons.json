@@ -1011,7 +1011,9 @@
         "Windows desktop"
       ],
       "versions": [
-        "2025"
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
       "sourceTitle": "Autodesk AutoCAD 2025 System Variables Reference — MLEADERLAYER",
@@ -1026,7 +1028,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "system-variable-or-setting",
+      "introducedVersion": "2025"
     },
     {
       "name": "BCONVERT",
@@ -1056,7 +1059,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "introducedVersion": "2025"
     },
     {
       "name": "SMART BLOCKS SEARCH / CONVERT",
@@ -8376,6 +8380,8 @@
         "Windows desktop"
       ],
       "versions": [
+        "2022",
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -8396,7 +8402,8 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "introducedVersion": "2022"
     },
     {
       "name": "COUNTAREA",
@@ -8412,6 +8419,7 @@
         "Windows desktop"
       ],
       "versions": [
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -8432,7 +8440,8 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "introducedVersion": "2023"
     },
     {
       "name": "COUNTTABLE",
@@ -8448,6 +8457,8 @@
         "Windows desktop"
       ],
       "versions": [
+        "2022",
+        "2023",
         "2024",
         "2025",
         "2026",
@@ -8468,7 +8479,8 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-workflow"
+      "kind": "command-or-workflow",
+      "introducedVersion": "2022"
     },
     {
       "name": "CUI",
@@ -8708,7 +8720,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-release-feature"
+      "kind": "command-or-release-feature",
+      "introducedVersion": "2027"
     },
     {
       "name": "GEOMETRYERRORREVIEWCLOSE",
@@ -8768,7 +8781,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-release-feature"
+      "kind": "command-or-release-feature",
+      "introducedVersion": "2027"
     },
     {
       "name": "PUSHTOFORMASTATE",
@@ -8799,7 +8813,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "system-variable-or-setting",
+      "introducedVersion": "2027"
     },
     {
       "name": "CHECKOUT",
@@ -8829,7 +8844,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-release-feature"
+      "kind": "command-or-release-feature",
+      "introducedVersion": "2027"
     },
     {
       "name": "CHECKOUTDISPLAYMODE",
@@ -8860,7 +8876,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "system-variable-or-setting",
+      "introducedVersion": "2027"
     },
     {
       "name": "CHECKOUTFADECTL",
@@ -8984,7 +9001,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "system-variable-or-setting",
+      "introducedVersion": "2027"
     },
     {
       "name": "DETECTREVIEWNEXT",
@@ -9246,7 +9264,12 @@
         "Windows desktop"
       ],
       "versions": [
-        "2025"
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "Release-specific reference for AutoCAD 2025; verify availability in the exact edition and update.",
       "sourceTitle": "Autodesk AutoCAD 2025 System Variables Reference — BLOCKCREATEMODE",
@@ -9261,7 +9284,8 @@
       "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "system-variable-or-setting",
+      "introducedVersion": "2022"
     },
     {
       "name": "COUNTCHECK",
@@ -12940,6 +12964,614 @@
       "verifiedOn": "2026-12-15",
       "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
       "introducedVersion": "2021"
+    },
+    {
+      "name": "TRACE",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Opens and manages traces from the command prompt. A trace lets collaborators add feedback and markups without directly changing the host drawing.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type TRACE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use TRACE when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run TRACE, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — TRACE",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=TRACE"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and point-update differences are noted above."
+    },
+    {
+      "name": "COUNTFIELD",
+      "kind": "command",
+      "category": "Inquiry",
+      "purpose": "Creates a field whose value is linked to the current count result.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COUNTFIELD at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COUNTFIELD when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run COUNTFIELD, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — COUNTFIELD",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=COUNTFIELD"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; availability and point-update differences are noted above."
+    },
+    {
+      "name": "MARKUPIMPORT",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Imports a marked-up drawing image or PDF in place into the DWG as a new trace.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type MARKUPIMPORT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use MARKUPIMPORT when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run MARKUPIMPORT, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — MARKUPIMPORT",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=MARKUPIMPORT"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and point-update differences are noted above."
+    },
+    {
+      "name": "MARKUPASSIST",
+      "kind": "command",
+      "category": "Version updates",
+      "purpose": "Analyzes an imported markup and helps place text callouts and revision clouds faster.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type MARKUPASSIST at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use MARKUPASSIST when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run MARKUPASSIST, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — MARKUPASSIST",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=MARKUPASSIST"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and point-update differences are noted above."
+    },
+    {
+      "name": "COMMANDMACROS",
+      "kind": "command",
+      "category": "Customization",
+      "purpose": "Opens the Command Macros palette to manage and use command macro recommendations.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD only; not listed for AutoCAD LT or AutoCAD-based toolsets.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COMMANDMACROS at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COMMANDMACROS when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run COMMANDMACROS, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — COMMANDMACROS",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=COMMANDMACROS"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and point-update differences are noted above."
+    },
+    {
+      "name": "PERFANALYZER",
+      "kind": "command",
+      "category": "Utilities",
+      "purpose": "Opens the Performance Analyzer palette to diagnose AutoCAD operations that seem slow or unresponsive.",
+      "introducedVersion": "2023.1",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD only; introduced in the 2023.1 update.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type PERFANALYZER at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use PERFANALYZER when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run PERFANALYZER, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — PERFANALYZER",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=PERFANALYZER"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023.1; availability and point-update differences are noted above."
+    },
+    {
+      "name": "ACTIVITYINSIGHTSOPEN",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Opens the Activity Insights palette to view past actions performed by you or others in the current drawing.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD in 2024; became available in AutoCAD LT in 2025.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type ACTIVITYINSIGHTSOPEN at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use ACTIVITYINSIGHTSOPEN when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run ACTIVITYINSIGHTSOPEN, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — ACTIVITYINSIGHTSOPEN",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ACTIVITYINSIGHTSOPEN"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and point-update differences are noted above."
+    },
+    {
+      "name": "COPYFROMTRACE",
+      "kind": "command",
+      "category": "Modify",
+      "purpose": "Copies objects from a trace into the host drawing.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type COPYFROMTRACE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use COPYFROMTRACE when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run COPYFROMTRACE, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — COPYFROMTRACE",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=COPYFROMTRACE"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and point-update differences are noted above."
+    },
+    {
+      "name": "ASSISTANTOPEN",
+      "kind": "command",
+      "category": "Interface",
+      "purpose": "Displays Autodesk Assistant, which provides AI-guided help.",
+      "introducedVersion": "2024.1",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT; introduced in the 2024.1 update.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type ASSISTANTOPEN at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use ASSISTANTOPEN when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run ASSISTANTOPEN, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — ASSISTANTOPEN",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ASSISTANTOPEN"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024.1; availability and point-update differences are noted above."
+    },
+    {
+      "name": "DETECT",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Displays the Detect palette and starts object detection for potential block conversion.",
+      "introducedVersion": "2025",
+      "obsoleteVersion": "2026",
+      "versions": [
+        "2025"
+      ],
+      "availability": "AutoCAD only; replaced by BDETECT in AutoCAD 2026.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type DETECT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use DETECT when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run DETECT, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — DETECT",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DETECT"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; availability and point-update differences are noted above."
+    },
+    {
+      "name": "BDETECT",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Displays the Detect palette where object detection can be started and eligible objects managed for conversion into blocks.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type BDETECT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use BDETECT when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run BDETECT, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — BDETECT",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BDETECT"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; availability and point-update differences are noted above."
+    },
+    {
+      "name": "BSEARCH",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Displays the Convert dialog box with options to convert selected entities and identical instances into blocks.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type BSEARCH at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use BSEARCH when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run BSEARCH, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — BSEARCH",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=BSEARCH"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; availability and point-update differences are noted above."
+    },
+    {
+      "name": "IMAGEASYNCWAIT",
+      "kind": "command",
+      "category": "Files",
+      "purpose": "Ensures raster images loading in the background during drawing-file opening are complete before proceeding.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type IMAGEASYNCWAIT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use IMAGEASYNCWAIT when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "Use a copy of a practice drawing, run IMAGEASYNCWAIT, inspect the result, and undo or close the test without overwriting the original drawing.",
+      "sourceTitle": "Autodesk AutoCAD release reference — IMAGEASYNCWAIT",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=IMAGEASYNCWAIT"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; availability and point-update differences are noted above."
+    },
+    {
+      "name": "FASTSHADEDMODE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies whether the cross-platform 3D graphics system is turned on or off.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name FASTSHADEDMODE. Review its current value and check the official Help entry for valid values before making any change.",
+      "whenToUse": "Use FASTSHADEDMODE when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "In a test drawing, inspect FASTSHADEDMODE with SETVAR. Record the current value, consult the Help entry, and change it only if the documented value is understood; restore the original value afterward.",
+      "sourceTitle": "Autodesk AutoCAD release reference — FASTSHADEDMODE",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=FASTSHADEDMODE"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; availability and point-update differences are noted above."
+    },
+    {
+      "name": "TRACEVPSUPPORT",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether markup boxes are actionable within the currently active model-space viewport. The documented behavior differs between AutoCAD and AutoCAD LT.",
+      "introducedVersion": "2024",
+      "versions": [
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD in 2024; became available in AutoCAD LT in 2025, with edition-specific behavior.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name TRACEVPSUPPORT. Review its current value and check the official Help entry for valid values before making any change.",
+      "whenToUse": "Use TRACEVPSUPPORT when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "In a test drawing, inspect TRACEVPSUPPORT with SETVAR. Record the current value, consult the Help entry, and change it only if the documented value is understood; restore the original value afterward.",
+      "sourceTitle": "Autodesk AutoCAD release reference — TRACEVPSUPPORT",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=TRACEVPSUPPORT"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2024; availability and point-update differences are noted above."
+    },
+    {
+      "name": "SSMOPENMODE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies how the Sheet Set Manager opens DST files stored in the cloud.",
+      "introducedVersion": "2026.1.1",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT; introduced in the 2026.1.1 update.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name SSMOPENMODE. Review its current value and check the official Help entry for valid values before making any change.",
+      "whenToUse": "Use SSMOPENMODE when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "In a test drawing, inspect SSMOPENMODE with SETVAR. Record the current value, consult the Help entry, and change it only if the documented value is understood; restore the original value afterward.",
+      "sourceTitle": "Autodesk AutoCAD release reference — SSMOPENMODE",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=SSMOPENMODE"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026.1.1; availability and point-update differences are noted above."
+    },
+    {
+      "name": "CHECKOUTSUPPORT",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Indicates whether the CHECKOUT command and Check Out feature are available for use.",
+      "introducedVersion": "2027.1.1",
+      "versions": [
+        "2027"
+      ],
+      "availability": "AutoCAD and AutoCAD LT; AutoCAD LT support was added in the 2027.1.1 update.",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name CHECKOUTSUPPORT. Review its current value and check the official Help entry for valid values before making any change.",
+      "whenToUse": "Use CHECKOUTSUPPORT when you need the function or setting described above in a compatible AutoCAD release.",
+      "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
+      "practice": "In a test drawing, inspect CHECKOUTSUPPORT with SETVAR. Record the current value, consult the Help entry, and change it only if the documented value is understood; restore the original value afterward.",
+      "sourceTitle": "Autodesk AutoCAD release reference — CHECKOUTSUPPORT",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=CHECKOUTSUPPORT"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2027.1.1; availability and point-update differences are noted above."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
