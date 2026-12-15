@@ -114,5 +114,18 @@
     "sourceUrls",
     "introducedVersion",
     "obsoleteVersion"
-  ]
+  ],
+  "kindDefinitions": {
+    "command": "A native AutoCAD command or a command-line variant.",
+    "system-variable": "A system variable that stores or controls drawing/application state.",
+    "keyboard-shortcut": "A keyboard combination or function key; distinct from command aliases.",
+    "feature": "A release-specific feature or workflow reference.",
+    "release-summary": "An offline summary of release changes.",
+    "command-or-workflow": "A command or multi-step workflow reference.",
+    "system-variable-or-setting": "A setting reference; inspect kind-specific lesson details and Autodesk Help.",
+    "command-or-release-feature": "A release-specific command or feature reference."
+  },
+  "aliasPolicy": "Aliases are user-configurable and can differ by PGP file, workspace, platform, and edition. A keyboard shortcut is a key combination and is not an alias.",
+  "sourcePolicy": "Every lesson must use an Autodesk Help source URL or a clearly identified Autodesk official release reference. Do not use the generic Autodesk Help landing page as a lesson source.",
+  "offlineRuntimePolicy": "The WebView runtime consumes the embedded bundledCatalogue in index.html. Keep it byte-for-byte data-equivalent to catalogue/lessons.json; the app does not load lessons.json dynamically."
 }
