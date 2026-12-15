@@ -23,7 +23,8 @@
     ],
     "release2028Status": "Not present in Autodesk Product Help's supported AutoCAD release catalog as checked 2026-12-15; do not create 2028 command/API records until Autodesk publishes an official release and documentation.",
     "autoCAD2021CuixExpandedTypedEntryCount": 7397,
-    "autoCAD2021CombinedTypedInventoryCount": 8654
+    "autoCAD2021CombinedTypedInventoryCount": 8654,
+    "commandDetails2021": 25
   },
   "localSources": [
     {
@@ -269,7 +270,7 @@
   "baselineCompletionStatus": {
     "commands": {
       "indexedNames": 722,
-      "detailedOfficialPages": 23,
+      "detailedOfficialPages": 25,
       "status": "partial"
     },
     "systemVariables": {
