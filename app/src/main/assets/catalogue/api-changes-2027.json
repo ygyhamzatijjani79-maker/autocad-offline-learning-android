@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "kind": "api-release-delta",
+  "product": "AutoCAD",
+  "platform": "Windows desktop",
+  "release": "2027",
+  "checkedDate": "2026-12-15",
+  "countingNotice": "These are release-delta documentation topics and class-version changes, not total API reference member counts. Preserve two AcGeKnotVector operator= topics separately until their signatures are verified.",
+  "managedDotNet": {
+    "newTopicRows": 9,
+    "items": [
+      {
+        "name": "Autodesk.AutoCAD.Customization.ClassNames.kDraftAssist",
+        "kind": "field",
+        "description": "String containing Geometry Cleanup palette GUID.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.Database.Equals",
+        "kind": "method",
+        "description": "Compares runtime IDs of two databases.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.Database.GetHashCode",
+        "kind": "method",
+        "description": "Gets database hash code.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableRevcloudLayerProperty",
+        "kind": "class",
+        "description": "Controls availability of Revision Cloud Layer ribbon control.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableRevcloudLayerProperty.IsEnabled",
+        "kind": "property",
+        "description": "Indicates whether ribbon item is enabled.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableRevcloudLayerProperty.PropertyChanged",
+        "kind": "event",
+        "description": "Property change notification.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableViewportLayerProperty",
+        "kind": "class",
+        "description": "Controls availability of Viewport Layer ribbon control.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableViewportLayerProperty.IsEnabled",
+        "kind": "property",
+        "description": "Indicates whether ribbon item is enabled.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableViewportLayerProperty.PropertyChanged",
+        "kind": "event",
+        "description": "Property change notification.",
+        "release": "2027",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      }
+    ],
+    "migration": {
+      "targetFramework": ".NET 10.0",
+      "binaryCompatibility": "Breaking change: AutoCAD 2025 and 2026 binaries are not binary-compatible with 2027; recompile apps built for 2026 and earlier.",
+      "removed": [
+        {
+          "name": "Autodesk.AutoCAD.ApplicationServices.Context.IsPostScriptOut",
+          "kind": "field",
+          "replacement": null
+        }
+      ],
+      "changed": [
+        {
+          "name": "Autodesk.AutoCAD.Customization.Version",
+          "kind": "enum",
+          "details": "CurrentVersion 0x15 -> 0x16; add TwoThousandTwentySeven = 0x15; Unknown 0x16 -> 0x17."
+        }
+      ]
+    },
+    "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-_NET_Migration_Guide"
+  },
+  "objectarx": {
+    "newTopicRows": 50,
+    "items": [
+      {
+        "id": "OARX2027-01",
+        "name": "AcDbDate::fromTime",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Creates AcDbDate from std::tm.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-02",
+        "name": "AcDbDwgFiler::getTempStringRef",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Returns reference to string read by readIntoTempString.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-03",
+        "name": "AcDbDwgFiler::readIntoTempString",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Reads string for wstring/CString consumers; use before getTempStringRef.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-04",
+        "name": "AcDbDwgFiler::writeFileReference(AcString&, AcDbObject*)",
+        "kind": "method-overload",
+        "group": "AcDb",
+        "description": "Writes file reference for an object.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-05",
+        "name": "AcDbDwgFiler::writeFileReference(WriteFileReferenceParameters&)",
+        "kind": "method-overload",
+        "group": "AcDb",
+        "description": "Writes file reference using parameter structure.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-06",
+        "name": "AcDbDwgFiler::WriteFileReferenceParameters",
+        "kind": "structure",
+        "group": "AcDb",
+        "description": "Parameters for writing a file reference.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-07",
+        "name": "AcDbExtents::isValid",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Tests whether extents are valid.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-08",
+        "name": "AcDbExtents::reset",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Resets extents to default values.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-09",
+        "name": "AcDbExtents2d::isValid",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Tests whether 2D extents are valid.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-10",
+        "name": "AcDbExtents2d::reset",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Resets 2D extents to default values.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-11",
+        "name": "AcDbHostApplicationServices::AcDbHostApplicationServices",
+        "kind": "constructor",
+        "group": "AcDb",
+        "description": "Class constructor.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-12",
+        "name": "AcDbHostApplicationServices::getRefPtr",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Gets reference to Host Application Services pointer.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-13",
+        "name": "AcDbHostApplicationServices::getSubstituteFont",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Returns substitute font information.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-14",
+        "name": "AcDbLayout::hasThumbnail",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Tests whether layout has a valid thumbnail.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-15",
+        "name": "AcDbLayoutSpatialFilterPE",
+        "kind": "class",
+        "group": "AcDb",
+        "description": "Protocol extension interface for layout spatial filter behavior.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-16",
+        "name": "AcDbLayoutSpatialFilterPE::getGeomExtents",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Overrides extents used by LAYOUTSPATIALFILTERS.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-17",
+        "name": "AcDbSolid::subSetAttributes",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Sets subentity graphical traits.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-18",
+        "name": "AcDbTrace::subSetAttributes",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Sets trace subentity graphical traits.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-19",
+        "name": "AcDbUnderlayDefinition::shouldLoad",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Indicates whether underlay should load.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-20",
+        "name": "AcGeKnotVector::operator=",
+        "kind": "operator-overload",
+        "group": "AcGe",
+        "description": "Assignment operator overload (first documented topic).",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-21",
+        "name": "AcGeKnotVector::operator=",
+        "kind": "operator-overload",
+        "group": "AcGe",
+        "description": "Assignment operator overload (second documented topic; preserve source topic identity pending signature check).",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-22",
+        "name": "AcGeKnotVector::AcGeKnotVector(sequence, tolerance)",
+        "kind": "constructor-overload",
+        "group": "AcGe",
+        "description": "Constructs knot vector from numeric sequence and knot tolerance.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-23",
+        "name": "AcGeKnotVector::AcGeKnotVector(copy)",
+        "kind": "constructor-overload",
+        "group": "AcGe",
+        "description": "Copy constructor.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-24",
+        "name": "AcGePoint2d::origin",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 2D point origin.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-25",
+        "name": "AcGePoint3d::origin",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 3D point origin.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-26",
+        "name": "AcGeScale2d::identity",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns identity 2D scale.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-27",
+        "name": "AcGeScale3d::identity",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns identity 3D scale.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-28",
+        "name": "AcGeVector2d::identity",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns identity 2D vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-29",
+        "name": "AcGeVector2d::xAxis",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 2D x-axis vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-30",
+        "name": "AcGeVector2d::yAxis",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 2D y-axis vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-31",
+        "name": "AcGeVector3d::identity",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns identity 3D vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-32",
+        "name": "AcGeVector3d::xAxis",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 3D x-axis vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-33",
+        "name": "AcGeVector3d::yAxis",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 3D y-axis vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-34",
+        "name": "AcGeVector3d::zAxis",
+        "kind": "static-method",
+        "group": "AcGe",
+        "description": "Returns 3D z-axis vector.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-35",
+        "name": "AcRxClass::subQueryX",
+        "kind": "method",
+        "group": "AcRx",
+        "description": "Finds protocol extension object by class hierarchy.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-36",
+        "name": "AcRxObject::subQueryX",
+        "kind": "virtual-method",
+        "group": "AcRx",
+        "description": "Finds protocol extension object by object's class hierarchy.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-37",
+        "name": "acedGetCustomHatchPatternSwatchImage",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Gets bitmap preview of custom hatch pattern.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-38",
+        "name": "acedGetGradientPatternSwatchImage",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Gets bitmap preview of gradient hatch pattern.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-39",
+        "name": "acedGetHatchPatternSwatchImage",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Gets bitmap preview of standard hatch pattern.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-40",
+        "name": "acgsSetHighlightProperties",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Sets highlight properties for current display.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-41",
+        "name": "acutFNSplit",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Splits a file path into prefix, filename, and extension substrings.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-42",
+        "name": "CAcdUiPathname::Parse",
+        "kind": "method",
+        "group": "MFC Extension",
+        "description": "Parses and validates pathname.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-43",
+        "name": "CAdUiPathname::Parse",
+        "kind": "method",
+        "group": "MFC Extension",
+        "description": "Parses and validates pathname relative to current document/application path.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-44",
+        "name": "CAdUiPathname::ParseRelative",
+        "kind": "method",
+        "group": "MFC Extension",
+        "description": "Parses pathname relative to supplied path.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-45",
+        "name": "CAcTcUiToolPaletteSet::OnGetTabVisualIndicator",
+        "kind": "virtual-method",
+        "group": "Tool Palette",
+        "description": "Internal-use callback for tab visual indicator.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-46",
+        "name": "CAcTcUiToolPaletteSet::PaletteActivated",
+        "kind": "virtual-method",
+        "group": "Tool Palette",
+        "description": "Callback when a palette is activated.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-47",
+        "name": "AcString::getLast",
+        "kind": "method",
+        "group": "Miscellaneous",
+        "description": "Gets last character of string.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-48",
+        "name": "AcDb::kDefaultExtentsCoordinate",
+        "kind": "enum-data-member",
+        "group": "Enum",
+        "description": "Initial extents coordinate constant.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-49",
+        "name": "Adesk::kMaxDouble",
+        "kind": "enum-data-member",
+        "group": "Enum",
+        "description": "Maximum double constant.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2027-50",
+        "name": "Adesk::kMinDouble",
+        "kind": "enum-data-member",
+        "group": "Enum",
+        "description": "Minimum double constant.",
+        "release": "2027",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New"
+      }
+    ],
+    "migration": {
+      "binaryCompatibility": "Breaking change: ObjectARX applications built for AutoCAD 2026 and earlier must be recompiled.",
+      "moved": [
+        {
+          "name": "std::hash<AcString>",
+          "previousClass": null,
+          "currentClass": "std::hash"
+        },
+        {
+          "name": "AcGiContext::forceUseFillTrait",
+          "previousClass": "AcGiContext2",
+          "currentClass": "AcGiContext"
+        },
+        {
+          "name": "AcGiContext::suppressHatchBoundary",
+          "previousClass": "AcGiContext2",
+          "currentClass": "AcGiContext"
+        },
+        {
+          "name": "AcGiContext::suppressHatchSmartMode",
+          "previousClass": "AcGiContext2",
+          "currentClass": "AcGiContext"
+        }
+      ],
+      "deprecated": [
+        {
+          "name": "AcDbDwgFiler::readItem(ACHAR**)",
+          "replacement": "AcDbDwgFiler::readItem(AcString&)"
+        },
+        {
+          "name": "AcDbHostApplicationServices::getSubstituteFont"
+        },
+        {
+          "name": "AcDbObjectId::isValid"
+        },
+        {
+          "name": "AcDbSpline::toPolyline(AcDbCurve*&, int, int*, unsigned int)",
+          "replacement": "overload including bool bConvertAsArcs and bool bToLWPolyline"
+        },
+        {
+          "name": "CAdUiPathname::Parse(wchar_t*, bool)",
+          "replacement": "Parse(wchar_t*, bool, bool)"
+        }
+      ],
+      "removed": [
+        "acedDowngradeDocOpen",
+        "acedFNSplit(const ACHAR*,...)",
+        "acedFNSplit(const wchar_t*,size_t,...)",
+        "acedUpgradeDocOpen",
+        "AcCmColor::color",
+        "AcCmColor::setBlue",
+        "AcCmColor::setColor",
+        "AcCmColor::setColorMethod",
+        "AcCmColor::setGreen",
+        "AcCmColor::setRed",
+        "AcCmColorBase::color",
+        "AcCmColorBase::setBlue",
+        "AcCmColorBase::setColor",
+        "AcCmColorBase::setColorMethod",
+        "AcCmColorBase::setGreen",
+        "AcCmColorBase::setRed",
+        "AcCmComplexColor::color",
+        "AcCmComplexColor::setBlue",
+        "AcCmComplexColor::setColor",
+        "AcCmComplexColor::setColorMethod",
+        "AcCmComplexColor::setGreen",
+        "AcCmComplexColor::setRed",
+        "AcCmEntityColor::AcCmEntityColor()",
+        "AcCmEntityColor::color",
+        "AcCmEntityColor::lookUpACI",
+        "AcCmEntityColor::lookUpRGB",
+        "AcCmEntityColor::setBlue",
+        "AcCmEntityColor::setColor",
+        "AcCmEntityColor::setColorMethod",
+        "AcCmEntityColor::setGreen",
+        "AcCmEntityColor::setRed",
+        "AcCmEntityColor::setTrueColor"
+      ]
+    },
+    "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-ObjectARX_Migration_Guide"
+  },
+  "activex": {
+    "changedClassCount": 4,
+    "items": [
+      {
+        "name": "AcadAcCmColor",
+        "kind": "class-version-change",
+        "fromVersion": "25",
+        "toVersion": "26",
+        "progid": "ProgID AutoCAD.AcCmColor.26",
+        "release": "2027",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F6CC58AF-B36D-4BFA-8701-3D976E5D82B6"
+      },
+      {
+        "name": "AcadApplication",
+        "kind": "class-version-change",
+        "fromVersion": "25",
+        "toVersion": "26",
+        "progid": "ProgID AutoCAD.Application.26",
+        "release": "2027",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F6CC58AF-B36D-4BFA-8701-3D976E5D82B6"
+      },
+      {
+        "name": "AcadLayerStateManager",
+        "kind": "class-version-change",
+        "fromVersion": "25",
+        "toVersion": "26",
+        "progid": "ProgID AutoCAD.AcadLayerStateManager.26",
+        "release": "2027",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F6CC58AF-B36D-4BFA-8701-3D976E5D82B6"
+      },
+      {
+        "name": "AcadSecurityParams",
+        "kind": "class-version-change",
+        "fromVersion": "25",
+        "toVersion": "26",
+        "progid": "ProgID AutoCAD.SecurityParams.26",
+        "release": "2027",
+        "source": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F6CC58AF-B36D-4BFA-8701-3D976E5D82B6"
+      }
+    ]
+  },
+  "sourcePolicy": "Autodesk release-delta pages are not total reference inventories. Total API counts require enumerating all reference index pages per release, canonicalizing overloads/signatures, and de-duplicating inherited members."
+}
