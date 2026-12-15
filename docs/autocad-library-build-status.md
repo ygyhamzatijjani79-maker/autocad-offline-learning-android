@@ -238,3 +238,11 @@ Added three individually verified Windows desktop command records:
 - `CONVTONURBS`: conversion of 3D solids and procedural surfaces to NURBS surfaces, including the documented prerequisite for mesh objects.
 
 The pages are from Autodesk AutoCAD 2021 Help. The verified detail subset is now **30 / 722** command names; it remains partial. Later-release-only pages and Mac-only documentation were not treated as Windows 2021 sources.
+
+
+### Additional AutoCAD 2021 point-cloud command detail (2026-12-15)
+
+Added one individually verified Windows desktop command record to `command-reference-details-2021.json`:
+- `POINTCLOUDCROPSTATE`: select a point cloud, save its current crop state under a name, restore a named state, delete one or more named states (comma-separated), delete all saved states with `*`, or list saved states with `?`.
+
+The record is based on Autodesk's AutoCAD 2021 command page: https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8460430-A6AA-4969-A8B5-056B243EF0D7.htm. The individually verified detail subset is now **31 / 722** command names. This is a small, verified increment—not completion of the requested command reference. The manifest count was synchronized. No UI, logo, Android source, `main` branch, or APK was changed.
