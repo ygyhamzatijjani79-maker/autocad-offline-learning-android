@@ -163,3 +163,22 @@ Added `app/src/main/assets/catalogue/library-inventory-2021.json` with a dedupli
 - CUIX macro/control/menu/accelerator records not yet individually materialized: **3,529**. They remain aggregate counts only; no fabricated macro names, button definitions, menu structures or shortcut bindings have been generated.
 
 This **5,508 is an inventory count, not a count of fully documented lessons or working app UI controls**. The command index and system-variable index remain partly name-only; the CUIX detailed records and full API member census remain incomplete. The 2022–2027 release-change and API datasets remain partial/delta evidence and are not added to this 2021 baseline count.
+
+
+## Expanded AutoCAD 2021 CUIX inventory (2026-12-15)
+
+The user-supplied `acad.CUIX` was reopened and parsed as a ZIP package. It contains 19 CUI/XML data parts plus package metadata/relationship files. The expanded audit now includes additional typed families omitted from the earlier six-family 4,251 count.
+
+- Earlier six-family structural baseline: **4,251** (macro definitions, CLI command names, Ribbon command buttons, Toolbar button bindings, keyboard accelerators, pop-up menu definitions).
+- Additional unique typed XML records: **3,148**, deduplicated within each element family after removing source UID attributes and ModifiedRev/Revision nodes while preserving element type, names, aliases, attributes, text, child order and references.
+- Expanded CUIX typed-entry inventory: **7,399**.
+- Additional non-CUIX records from the 2021 baseline: 847 system-variable names, 400 unique PGP alias mappings, 9 external command definitions and 1 multiline style.
+- Combined 2021 typed inventory count under these rules: **8,656**.
+
+The additional 3,148 records include Ribbon toggle/button/split/control/gallery/dropdown definitions, Ribbon tabs/panels/selectors, Toolbar controls/flyouts/toolbars, pop-up menu items, Screen and Tablet menus/items, double-click actions, mouse/digitizer items, override items, image menus/items, Quick Access Toolbar items, Quick Properties and Rollover object/property metadata, and workspace/configuration records.
+
+**Counting qualification:** 7,399 and 8,656 are typed-entry inventory counts, not counts of distinct native AutoCAD commands or independently executable tools. Menu items and UI placements, references, object-property metadata and workspace configuration are included as their own typed records. Deduplication is within each XML element family; semantically similar records in different families are not collapsed because they have different roles. Do not add the 722 CLI command names again: they are already inside the 4,251 baseline. Raw occurrence totals are not presented as a grand total because source lists overlap and represent different layers.
+
+Detailed machine-readable audit: `app/src/main/assets/catalogue/autocad-2021-cuix-expanded-inventory.json`.
+
+This completes the expanded structural count of the supplied CUIX, but does **not** complete the full descriptive Library: command/system-variable explanations, API member census, full 2022–2027 release history, and application integration remain separate unfinished work. No app UI or `main` branch was changed.
