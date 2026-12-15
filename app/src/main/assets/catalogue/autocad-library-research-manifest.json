@@ -243,7 +243,7 @@
     },
     {
       "path": "app/src/main/assets/catalogue/command-reference-details-2021.json",
-      "records": 16,
+      "records": 19,
       "kind": "individually verified command reference subset",
       "coverage": "partial; not a full inventory"
     },
@@ -269,7 +269,7 @@
   "baselineCompletionStatus": {
     "commands": {
       "indexedNames": 722,
-      "detailedOfficialPages": 16,
+      "detailedOfficialPages": 19,
       "status": "partial"
     },
     "systemVariables": {
