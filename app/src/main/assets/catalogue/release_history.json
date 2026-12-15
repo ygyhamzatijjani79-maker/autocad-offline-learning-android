@@ -365,8 +365,7 @@
         {
           "version": "2026.1.1",
           "systemVariables": [
-            "SSMOPENMODE",
-            "SSMDETECTMODE (deprecated)"
+            "SSMOPENMODE"
           ]
         }
       ],
@@ -424,9 +423,7 @@
       "pointUpdates": [
         {
           "version": "2027.1.1",
-          "commands": [
-            "CHECKOUT"
-          ],
+          "commands": [],
           "systemVariables": [
             "CHECKOUTSUPPORT"
           ]
@@ -481,6 +478,12 @@
         {
           "name": "SHAREVIEWTYPE",
           "change": "Removed."
+        }
+      ],
+      "availabilityChanged": [
+        {
+          "name": "CHECKOUT",
+          "availability": "Introduced for AutoCAD in 2027; now also available in AutoCAD LT 2027.1.1."
         }
       ]
     }
