@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "source": "User-uploaded acad.CUIX",
+  "product": "AutoCAD 2021",
+  "platform": "Windows desktop",
+  "method": {
+    "normalization": "Within each typed XML element family, count unique semantic XML subtrees after removing source UID attributes and ModifiedRev/Revision nodes. Preserve element type, remaining attributes, text, child order, names, aliases, and macro references.",
+    "qualification": "Counts are unique within each listed family, not globally deduplicated across different element types. Nested menu items and UI placements are counted as typed entries, not as independent native AutoCAD commands. Existing six-family structural audit remains the baseline and is not recalculated by this extension."
+  },
+  "baselineSixFamilies": {
+    "uniqueEntries": 4251,
+    "includes": [
+      "Menu macro definitions",
+      "CLI command names",
+      "Ribbon command button definitions",
+      "Toolbar button bindings",
+      "Keyboard accelerator bindings",
+      "Pop-up menu definitions"
+    ]
+  },
+  "additionalFamilies": {
+    "Ribbon toggle buttons": {
+      "raw": 125,
+      "unique": 89
+    },
+    "Ribbon buttons": {
+      "raw": 71,
+      "unique": 68
+    },
+    "Ribbon split buttons": {
+      "raw": 87,
+      "unique": 80
+    },
+    "Ribbon controls": {
+      "raw": 151,
+      "unique": 132
+    },
+    "Ribbon gallery controls": {
+      "raw": 19,
+      "unique": 16
+    },
+    "Ribbon data-bound dropdowns": {
+      "raw": 15,
+      "unique": 15
+    },
+    "Ribbon tab sources": {
+      "raw": 51,
+      "unique": 51
+    },
+    "Ribbon panel sources": {
+      "raw": 189,
+      "unique": 189
+    },
+    "Ribbon tab selectors": {
+      "raw": 35,
+      "unique": 35
+    },
+    "Toolbar controls": {
+      "raw": 23,
+      "unique": 19
+    },
+    "Toolbar flyouts": {
+      "raw": 14,
+      "unique": 14
+    },
+    "Toolbars": {
+      "raw": 52,
+      "unique": 52
+    },
+    "Pop-up menu items": {
+      "raw": 1241,
+      "unique": 821
+    },
+    "Screen menus": {
+      "raw": 88,
+      "unique": 88
+    },
+    "Screen menu items": {
+      "raw": 1929,
+      "unique": 603
+    },
+    "Tablet menus": {
+      "raw": 4,
+      "unique": 4
+    },
+    "Tablet menu items": {
+      "raw": 616,
+      "unique": 247
+    },
+    "Double-click actions": {
+      "raw": 52,
+      "unique": 52
+    },
+    "Mouse button items": {
+      "raw": 15,
+      "unique": 11
+    },
+    "Digitizer button items": {
+      "raw": 10,
+      "unique": 9
+    },
+    "Override items": {
+      "raw": 74,
+      "unique": 72
+    },
+    "Image menus": {
+      "raw": 3,
+      "unique": 3
+    },
+    "Image menu items": {
+      "raw": 25,
+      "unique": 25
+    },
+    "Quick Access Toolbar items": {
+      "raw": 9,
+      "unique": 9
+    },
+    "Quick property object types": {
+      "raw": 67,
+      "unique": 67
+    },
+    "Quick property categories": {
+      "raw": 320,
+      "unique": 95
+    },
+    "Quick properties": {
+      "raw": 429,
+      "unique": 198
+    },
+    "Rollover object types": {
+      "raw": 27,
+      "unique": 27
+    },
+    "Rollover categories": {
+      "raw": 142,
+      "unique": 32
+    },
+    "Rollover properties": {
+      "raw": 89,
+      "unique": 19
+    },
+    "Workspaces": {
+      "raw": 3,
+      "unique": 3
+    },
+    "Workspace configs": {
+      "raw": 3,
+      "unique": 3
+    }
+  },
+  "totals": {
+    "additionalUniqueTypedEntries": 3148,
+    "extendedCUIXUniqueTypedEntries": 7399,
+    "additionalRawOccurrences": 5978,
+    "rawOccurrencesAcrossBaselineAndAdditional": 17209,
+    "additionalNonCUIXRecords": {
+      "systemVariables": 847,
+      "uniqueAliasMappings": 400,
+      "externalCommandDefinitions": 9,
+      "multilineStyles": 1
+    },
+    "combinedUniqueTypedEntries": 8656
+  },
+  "cautions": [
+    "This is an expanded typed-entry inventory, not a count of distinct native commands or unique visible buttons.",
+    "Some entries are placements, references, menu items, object-property metadata, or workspace configuration records.",
+    "The counts are deduplicated within each XML element family; same semantic behavior across different families is intentionally not merged because the types have different roles.",
+    "The earlier 4,251 remains the count under its original six-family scope. It must not be described as the count of all CUIX data.",
+    "The 2021 command and system-variable detail enrichment, API census, and 2022–2027 release-delta work remain separate incomplete tasks."
+  ],
+  "verifiedOn": "2026-12-15"
+}
