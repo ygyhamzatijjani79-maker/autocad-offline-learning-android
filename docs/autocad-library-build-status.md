@@ -70,6 +70,11 @@ Added `app/src/main/assets/catalogue/api-changes-2026.json`:
 - ActiveX: AcadApplication version 25.0 → 25.1; ProgID side-by-side installation caveat retained.
 - Update note: AutoCAD 2026.1.2 introduces .NET 10.0 compatibility considerations, while Autodesk's base-release compatibility table still lists AutoCAD 2026 as .NET 8.0. These are stored as separate base-release vs update-level facts.
 
+Added `app/src/main/assets/catalogue/api-changes-2025.json`:
+- Managed .NET: 30 new What's New topic rows captured.
+- ActiveX: 4 class-version changes captured (24 → 25).
+- ObjectARX: the expected 2025 What's New GUID returned Autodesk Page Not Found during this extraction. This is marked unresolved, **not** interpreted as zero new APIs.
+
 ## Not changed
 
 - App UI, logo, and Android source code were not changed.
