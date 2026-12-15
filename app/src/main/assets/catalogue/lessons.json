@@ -614,13 +614,11 @@
         "2027"
       ],
       "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — OSNAP",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=OSNAP",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — OSNAP",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=OSNAP",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=OSNAP",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=OSNAP",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=OSNAP",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=OSNAP",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=OSNAP",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=OSNAP",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=OSNAP",
@@ -632,7 +630,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "ORTHO",
@@ -653,13 +651,11 @@
         "2027"
       ],
       "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — ORTHO",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=ORTHO",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — ORTHO",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ORTHO",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=ORTHO",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=ORTHO",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=ORTHO",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=ORTHO",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=ORTHO",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=ORTHO",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=ORTHO",
@@ -671,7 +667,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "UNITS",
@@ -693,13 +689,11 @@
         "2027"
       ],
       "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — UNITS",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=UNITS",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — UNITS",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=UNITS",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=UNITS",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=UNITS",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=UNITS",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=UNITS",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=UNITS",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=UNITS",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=UNITS",
@@ -711,7 +705,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "BLOCK",
@@ -1631,13 +1625,11 @@
         "2027"
       ],
       "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — PROPERTIES",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PROPERTIES",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — PROPERTIES",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=PROPERTIES",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=PROPERTIES",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=PROPERTIES",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=PROPERTIES",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=PROPERTIES",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PROPERTIES",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=PROPERTIES",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=PROPERTIES",
@@ -1649,7 +1641,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "PURGE",
@@ -1891,13 +1883,11 @@
         "2027"
       ],
       "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — LINETYPE",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=LINETYPE",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — LINETYPE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LINETYPE",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=LINETYPE",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=LINETYPE",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=LINETYPE",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=LINETYPE",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=LINETYPE",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=LINETYPE",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=LINETYPE",
@@ -1909,7 +1899,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "DIMSTYLE",
@@ -2075,13 +2065,11 @@
         "2027"
       ],
       "availability": "Standard command lesson; exact aliases, prompts and options may vary by platform, workspace, PGP customization and release.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — UCS",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=UCS",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — UCS",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=UCS",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=UCS",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=UCS",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=UCS",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=UCS",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=UCS",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=UCS",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=UCS",
@@ -2093,7 +2081,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "products": [
@@ -5457,13 +5445,11 @@
         "2027"
       ],
       "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — 3DOSNAP",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=3DOSNAP",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — 3DOSNAP",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=3DOSNAP",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=3DOSNAP",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=3DOSNAP",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=3DOSNAP",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=3DOSNAP",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=3DOSNAP",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=3DOSNAP",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=3DOSNAP",
@@ -5475,7 +5461,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "3DPAN",
@@ -7705,13 +7691,11 @@
         "2027"
       ],
       "availability": "Official AutoCAD command-reference entry; availability can differ by product edition, platform, Express Tools installation and update.",
-      "sourceTitle": "Autodesk AutoCAD 2027 System Variables Reference — COLOR",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=COLOR",
+      "sourceTitle": "Autodesk AutoCAD 2027 Command Reference — COLOR",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=COLOR",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2024/ENU/?page=sysvars&q=COLOR",
-        "https://help.autodesk.com/view/ACD/2025/ENU/?page=sysvars&q=COLOR",
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=sysvars&q=COLOR",
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=COLOR",
         "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=COLOR",
         "https://help.autodesk.com/view/ACD/2024/ENU/?page=commands&q=COLOR",
         "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=COLOR",
@@ -7723,7 +7707,7 @@
       "changeNote": "Shared workflow reference; prompts, aliases, and interface placement may vary by release, edition, workspace, and customization.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "system-variable-or-setting"
+      "kind": "command-or-workflow"
     },
     {
       "name": "COMMANDLINE",
