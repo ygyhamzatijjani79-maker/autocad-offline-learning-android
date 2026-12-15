@@ -134,8 +134,8 @@ The dataset is a verified first piece of the 2021 baseline, not a claim that the
 ## AutoCAD 2021 detailed-reference enrichment (2026-12-15)
 
 Added three baseline reference datasets:
-- `command-reference-details-2021.json`: 19 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
-- `system-variable-reference-details-2021.json`: 20 variables with official descriptions, initial values, and saved-in locations from linked Autodesk 2021 pages. This is a verified subset, not the complete 847-variable inventory. Types, valid values, read-only status, and ranges remain pending where not stated by the cited pages. Newly verified security/startup variables include STARTMODE, TRUSTEDPATHS, and SECURELOAD.
+- `command-reference-details-2021.json`: 20 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
+- `system-variable-reference-details-2021.json`: 21 variables with official descriptions, initial values, and saved-in locations from linked Autodesk 2021 pages. This is a verified subset, not the complete 847-variable inventory. Types, valid values, read-only status, and ranges remain pending where not stated by the cited pages. Newly verified security/startup variables include STARTMODE, TRUSTEDPATHS, and SECURELOAD.
 - `api-reference-index-2021.json`: maps the official 2021 developer documentation families (AutoLISP, DCL, ActiveX/VBA, Managed .NET, ObjectARX, DXF, and JavaScript) and the compatibility identifiers. It does not claim full API member enumeration or totals.
 
 The AutoCAD 2021 Developer Help landing page confirms separate reference sections for AutoLISP/DCL, ActiveX/VBA, Managed .NET, ObjectARX, JavaScript, and DXF. The full API member indexes still need to be enumerated and canonicalized before exact totals can be reported.
@@ -147,7 +147,7 @@ The current branch contains the structural CUIX audit and normalized alias/syste
 
 ### Additional 2021 command and shortcut enrichment
 
-- `command-reference-details-2021.json` now contains 19 individually verified command records, including EXTEND, OFFSET, 3DMOVE, 3DORBIT, and EXTRUDE. It remains a partial detail set against the 722-name command index.
+- `command-reference-details-2021.json` now contains 20 individually verified command records, including EXTEND, OFFSET, 3DMOVE, 3DORBIT, EXTRUDE, and LOFT. It remains a partial detail set against the 722-name command index.
 - `shortcut-reference-2021.json` contains 5 common shortcut examples checked against Autodesk's 2021 Help. The CUIX audit counts 42 unique accelerator bindings; the 5 examples are not represented as the full accelerator inventory.
 - No shortcut binding has been inferred from command aliases. PGP aliases and CUIx keyboard shortcuts remain distinct categories.
 
