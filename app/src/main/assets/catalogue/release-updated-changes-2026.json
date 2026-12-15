@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2026 command and system-variable updated-change records",
+  "checkedDate": "2026-12-15",
+  "scope": {
+    "product": "AutoCAD desktop",
+    "release": "2026",
+    "platform": "Windows desktop",
+    "applicability": "AutoCAD and AutoCAD LT flags are transcribed from Autodesk's consolidated reference."
+  },
+  "countingNotes": [
+    "Records represent release/update change events, not unique command or system-variable definitions.",
+    "Repeated names across update headings are preserved as separate events.",
+    "These are updated items only; new and obsolete items are tracked separately."
+  ],
+  "sources": {
+    "updated": "https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58"
+  },
+  "updatedChanges": [
+    {
+      "releaseHeading": "2026.1.1",
+      "name": "BDETECT",
+      "kind": "command",
+      "description": "Starts object detection and manages objects eligible for conversion.",
+      "change": "Smart Blocks: Detect and Convert is fully implemented and no longer in Tech Preview.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1.1",
+      "name": "SHEETSET",
+      "kind": "command",
+      "description": "Opens the Sheet Set Manager.",
+      "change": "Starting with AutoCAD 2026.1.1, Sheet Set Manager for Web is no longer available; its functionality is consolidated with Sheet Set Manager.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1",
+      "name": "BDETECT",
+      "kind": "command",
+      "description": "Starts object detection and manages objects eligible for conversion.",
+      "change": "Adds support for BCONVERTLAYER, which can assign objects to Layer 0.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1",
+      "name": "BSEARCH",
+      "kind": "command",
+      "description": "Converts selected entities and identical instances into blocks.",
+      "change": "Adds support for BCONVERTLAYER, which can assign objects to Layer 0.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1",
+      "name": "MVIEW",
+      "kind": "command",
+      "description": "Creates and controls layout viewports.",
+      "change": "New viewports are created on the layer specified by VIEWPORTLAYER.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1",
+      "name": "REVCLOUD",
+      "kind": "command",
+      "description": "Creates or modifies a revision cloud.",
+      "change": "New revision clouds use REVCLOUDLAYER; revision-cloud bump scale is controlled by REVCLOUDSCALEMODE.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1",
+      "name": "TABLE",
+      "kind": "command",
+      "description": "Creates an empty table object.",
+      "change": "New tables are created on the layer specified by TABLELAYER.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026.1",
+      "name": "VPORTS",
+      "kind": "command",
+      "description": "Creates multiple viewports in model space or a layout.",
+      "change": "New viewports are created on the layer specified by VIEWPORTLAYER.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "CENTERLINE",
+      "kind": "command",
+      "description": "Creates centerline geometry associated with selected lines and linear polyline segments.",
+      "change": "Added Layer option to specify the layer for new centerlines.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "CENTERMARK",
+      "kind": "command",
+      "description": "Creates an associative cross-shaped mark at the center of a selected circle or arc.",
+      "change": "Added Layer option to specify the layer for new center marks.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "NEW",
+      "kind": "command",
+      "description": "Starts a new drawing.",
+      "change": "Drawing Template File Location changes based on whether the current drawing is part of an Autodesk Docs project using Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "OPTIONS",
+      "kind": "command",
+      "description": "Customizes program settings.",
+      "change": "Some Files-tab path settings become project-aware for drawings opened from an Autodesk Docs project.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "QNEW",
+      "kind": "command",
+      "description": "Starts a new drawing from a specified drawing template file.",
+      "change": "The default template changes based on whether the current drawing is part of an Autodesk Docs project using Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "UPDATEFIELD",
+      "kind": "command",
+      "description": "Updates fields in selected objects.",
+      "change": "Verifies the field evaluation flag is enabled; re-enables it if disabled.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "ACADPREFIX",
+      "kind": "system-variable",
+      "description": "Lists Support File Search paths specified in Options > Files.",
+      "change": "Adds support for Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "LEGACYCODESEARCH",
+      "kind": "system-variable",
+      "description": "Controls whether executable-file searching includes the folder from which the program is started.",
+      "change": "Adds support for Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "SECURELOAD",
+      "kind": "system-variable",
+      "description": "Controls whether executable files are restricted to trusted folders.",
+      "change": "Adds support for Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "TRUSTEDPATHS",
+      "kind": "system-variable",
+      "description": "Specifies folders permitted to load and execute code-containing files.",
+      "change": "Adds support for Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2026",
+      "name": "*_TOOLPALETTEPATH",
+      "kind": "system-variable",
+      "description": "Controls the path(s) used for Tool Palette Windows.",
+      "change": "Adds support for Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "source": "updated"
+    }
+  ]
+}
