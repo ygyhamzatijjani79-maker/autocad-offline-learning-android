@@ -365,7 +365,8 @@
         {
           "version": "2026.1.1",
           "systemVariables": [
-            "SSMOPENMODE"
+            "SSMOPENMODE",
+            "SSMDETECTMODE (deprecated)"
           ]
         }
       ],
@@ -385,6 +386,20 @@
       ],
       "notes": [
         "BDETECT is not listed as available in AutoCAD LT; BSEARCH and -BSEARCH are listed for both AutoCAD and AutoCAD LT."
+      ],
+      "obsoleteSystemVariables": [
+        {
+          "name": "CLOUDCOLLABMODIFIEDOPTION",
+          "change": "Deprecated; no longer used starting with Desktop Connector 16.0."
+        },
+        {
+          "name": "ENABLEDSTLOCK",
+          "change": "Deprecated; no longer used starting with AutoCAD 2021 Update 1."
+        },
+        {
+          "name": "SSMDETECTMODE",
+          "change": "Deprecated; no longer used starting with AutoCAD 2026.1.1."
+        }
       ]
     },
     {
@@ -449,6 +464,24 @@
       ],
       "notes": [
         "Push to Autodesk Docs commands were replaced by Push to Forma Data Management commands."
+      ],
+      "obsoleteSystemVariables": [
+        {
+          "name": "PUSHTODOCSSTATE",
+          "change": "Removed and replaced by PUSHTOFORMASTATE."
+        },
+        {
+          "name": "SHAREDVIEWSTATE",
+          "change": "Removed."
+        },
+        {
+          "name": "SHAREVIEWPROPERTIES",
+          "change": "Removed."
+        },
+        {
+          "name": "SHAREVIEWTYPE",
+          "change": "Removed."
+        }
       ]
     }
   ]
