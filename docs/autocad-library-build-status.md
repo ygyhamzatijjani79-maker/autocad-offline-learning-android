@@ -246,3 +246,8 @@ Added one individually verified Windows desktop command record to `command-refer
 - `POINTCLOUDCROPSTATE`: select a point cloud, save its current crop state under a name, restore a named state, delete one or more named states (comma-separated), delete all saved states with `*`, or list saved states with `?`.
 
 The record is based on Autodesk's AutoCAD 2021 command page: https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8460430-A6AA-4969-A8B5-056B243EF0D7.htm. The individually verified detail subset is now **31 / 722** command names. This is a small, verified increment—not completion of the requested command reference. The manifest count was synchronized. No UI, logo, Android source, `main` branch, or APK was changed.
+
+
+### AutoCAD 2021 command-reference verification update (2026-12-15)
+
+Added the `STRETCH` command as an individually verified Windows desktop AutoCAD 2021 record. The Autodesk 2021 page documents crossing-window/polygon selection, endpoint and vertex behavior, move-versus-stretch selection semantics, unsupported object types, and displacement prompts. The command-detail dataset now contains **32 / 722** individually verified records. The manifest's duplicated coverage counters have been synchronized to 32. This remains a partial reference subset; no command detail has been fabricated from later-release-only pages. No UI, logo, Android source, `main` branch, or APK was changed.
