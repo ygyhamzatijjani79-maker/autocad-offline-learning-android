@@ -1,6 +1,5 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/autocad-library.schema.json",
   "title": "AutoCAD Offline Learning Library",
   "type": "object",
   "required": [
