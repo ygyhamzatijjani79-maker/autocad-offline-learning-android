@@ -152,7 +152,6 @@
     "additionalUniqueTypedEntries": 3148,
     "extendedCUIXUniqueTypedEntries": 7399,
     "additionalRawOccurrences": 5978,
-    "rawOccurrencesAcrossBaselineAndAdditional": 17209,
     "additionalNonCUIXRecords": {
       "systemVariables": 847,
       "uniqueAliasMappings": 400,
@@ -166,7 +165,8 @@
     "Some entries are placements, references, menu items, object-property metadata, or workspace configuration records.",
     "The counts are deduplicated within each XML element family; same semantic behavior across different families is intentionally not merged because the types have different roles.",
     "The earlier 4,251 remains the count under its original six-family scope. It must not be described as the count of all CUIX data.",
-    "The 2021 command and system-variable detail enrichment, API census, and 2022–2027 release-delta work remain separate incomplete tasks."
+    "The 2021 command and system-variable detail enrichment, API census, and 2022–2027 release-delta work remain separate incomplete tasks.",
+    "Raw source occurrences are intentionally not presented as one grand total because source lists overlap and represent different layers of definitions and placements."
   ],
   "verifiedOn": "2026-12-15"
 }
