@@ -129,3 +129,17 @@ Added `app/src/main/assets/catalogue/release-changes-2021.json` from Autodesk's 
 - AutoCAD vs AutoCAD LT applicability is preserved per Autodesk's tables.
 
 The dataset is a verified first piece of the 2021 baseline, not a claim that the full command, variable, UI, or API reference Library is complete. Sources are embedded in the JSON dataset.
+
+
+## AutoCAD 2021 detailed-reference enrichment (2026-12-15)
+
+Added three baseline reference datasets:
+- `command-reference-details-2021.json`: 13 commands with individually checked Autodesk 2021 pages, including summaries and command usage/prompts where available. This is a verified subset, not the complete 722-command inventory.
+- `system-variable-reference-details-2021.json`: 15 variables with official descriptions, initial values, and saved-in locations from linked Autodesk 2021 pages. This is a verified subset, not the complete 847-variable inventory. Types, valid values, read-only status, and ranges remain pending where not stated by the cited pages.
+- `api-reference-index-2021.json`: maps the official 2021 developer documentation families (AutoLISP, DCL, ActiveX/VBA, Managed .NET, ObjectARX, DXF, and JavaScript) and the compatibility identifiers. It does not claim full API member enumeration or totals.
+
+The AutoCAD 2021 Developer Help landing page confirms separate reference sections for AutoLISP/DCL, ActiveX/VBA, Managed .NET, ObjectARX, JavaScript, and DXF. The full API member indexes still need to be enumerated and canonicalized before exact totals can be reported.
+
+## Source availability limitation
+
+The current branch contains the structural CUIX audit and normalized alias/system-variable/CLI name indexes, but the original `acad.CUIX`, `acad.pgp`, and `default.svf` source binaries/text are not present as independently readable files in the current repository working set. Detailed CUIX macro/control records must be generated from the original CUIX package, not reconstructed from aggregate counts. Profile-specific SVF values must not be presented as universal defaults.
