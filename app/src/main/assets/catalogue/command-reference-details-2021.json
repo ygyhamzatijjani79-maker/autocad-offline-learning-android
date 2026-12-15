@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 23 individually verified command records"
+    "coverageStatus": "partial; 25 individually verified Autodesk 2021 command pages; not a full inventory"
   },
   "records": [
     {
@@ -655,6 +655,74 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:revolve",
+      "kind": "command",
+      "canonicalName": "REVOLVE",
+      "summary": "Creates a 3D solid or surface by sweeping a selected profile around an axis.",
+      "usage": "Select the objects to revolve, choose whether the result is a solid or surface when the Mode option is available, define the axis by two points or an existing linear object, and specify a start angle and angle of revolution. Positive angles revolve counterclockwise and negative angles clockwise under the right-hand rule. Profiles may be open or closed, planar or non-planar, and may include supported curves, regions, solids, surfaces, and subobject edges. Objects inside blocks and objects that would self-intersect cannot be revolved. Polyline width is ignored; the operation uses the polyline center path.",
+      "relatedSystemVariables": [
+        "DELOBJ",
+        "SURFACEMODELINGMODE",
+        "SURFACEASSOCIATIVITY"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-6FF936FD-99BA-432A-A43B-4573FD924AF3.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-44020C98-A94C-42C9-976B-D032FEF014E6.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command and modeling references",
+        "status": "verified",
+        "notes": "2021 command page confirms solid/surface output, supported profile classes, axis options, direction, angle and restrictions. General modeling page confirms open profiles create surfaces and closed profiles can create solids or surfaces depending on Mode."
+      }
+    },
+    {
+      "id": "command:autocad:windows:sweep",
+      "kind": "command",
+      "canonicalName": "SWEEP",
+      "summary": "Creates a 3D solid or surface by sweeping a 2D object or subobject along an open or closed path.",
+      "usage": "Select a profile object, then select an open or closed path. Open-ended profiles create surfaces; profiles enclosing an area can create solids or surfaces according to Mode. Options include Alignment (whether the profile is aligned normal to the path tangent), Base Point, Scale, Twist, and Bank for supported 3D paths. Supported profiles and paths include splines, polylines, arcs, circles, ellipses, lines, regions, traces, helices, and supported solid/surface/mesh subobject edges. Ctrl-selection is used for face and edge subobjects.",
+      "relatedSystemVariables": [
+        "DELOBJ",
+        "SURFACEMODELINGMODE",
+        "SURFACEASSOCIATIVITY"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-2391CE97-3794-402C-8BC1-E2DCB452DD13.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-44020C98-A94C-42C9-976B-D032FEF014E6.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command and modeling references",
+        "status": "verified",
+        "notes": "2021 command page documents profile/path object types, Mode, Alignment, Base Point, Scale, Twist and Bank. For associative surfaces, DELOBJ is ignored and source geometry is retained."
       }
     }
   ],
