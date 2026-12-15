@@ -265,8 +265,6 @@
     {
       "version": "2025",
       "newCommands": [
-        "ACTIVITYINSIGHTSCLOSE",
-        "ACTIVITYINSIGHTSOPEN",
         "BCONVERT",
         "-BCONVERT",
         "DETECT",
@@ -287,8 +285,7 @@
         "DX12FRAMERATEUNLIMITED",
         "HPDRAWMODE",
         "HPPATHALIGNMENT",
-        "HPPATHWIDTH",
-        "TRACEVPSUPPORT"
+        "HPPATHWIDTH"
       ],
       "updated": [],
       "pointUpdates": [
@@ -316,6 +313,26 @@
       ],
       "notes": [
         "DETECT-related tools are not available in AutoCAD LT in the Autodesk new-command reference."
+      ],
+      "availabilityChanged": [
+        {
+          "name": "ACTIVITYINSIGHTSCLOSE",
+          "availability": "Now available in AutoCAD LT; already present in AutoCAD."
+        },
+        {
+          "name": "ACTIVITYINSIGHTSOPEN",
+          "availability": "Now available in AutoCAD LT; already present in AutoCAD."
+        },
+        {
+          "name": "TRACEVPSUPPORT",
+          "availability": "Now available in AutoCAD LT; introduced for AutoCAD in 2024."
+        }
+      ],
+      "obsoleteSystemVariables": [
+        {
+          "name": "DWGHISTORYSTATE",
+          "change": "Replaced by ACTIVITYINSIGHTSSTATE."
+        }
       ]
     },
     {
