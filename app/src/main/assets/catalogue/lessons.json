@@ -1047,7 +1047,7 @@
       "versions": [
         "2025"
       ],
-      "availability": "Built-in lesson content; actual feature availability depends on AutoCAD product, platform, edition and update.",
+      "availability": "AutoCAD and AutoCAD LT; replaced by BSEARCH in 2026.",
       "sourceTitle": "Autodesk AutoCAD 2025 Command Reference — BCONVERT",
       "sourceUrl": "https://help.autodesk.com/view/ACD/2025/ENU/?page=commands&q=BCONVERT",
       "verifiedOn": "2026-12-15",
@@ -1056,11 +1056,12 @@
       ],
       "whenToUse": "Use it when the task described in this lesson is required in your drawing.",
       "practice": "Use a copy of a practice drawing, try the tool on simple sample geometry, inspect the result, and undo the test.",
-      "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
+      "changeNote": "Introduced in 2025; replaced by BSEARCH in 2026.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "kind": "command-or-workflow",
-      "introducedVersion": "2025"
+      "introducedVersion": "2025",
+      "obsoleteVersion": "2026"
     },
     {
       "name": "SMART BLOCKS SEARCH / CONVERT",
@@ -9007,7 +9008,7 @@
     {
       "name": "DETECTREVIEWNEXT",
       "alias": "—",
-      "category": "Version updates",
+      "category": "Blocks",
       "purpose": "Displays the next set of detected objects for supported Smart Blocks workflows.",
       "steps": "Enter DETECTREVIEWNEXT at the command line in a supported AutoCAD 2026 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
       "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
@@ -9018,26 +9019,29 @@
         "Windows desktop"
       ],
       "versions": [
-        "2026"
+        "2025"
       ],
-      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
-      "sourceTitle": "Autodesk AutoCAD 2026 Command Reference — DETECTREVIEWNEXT",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=DETECTREVIEWNEXT",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=DETECTREVIEWNEXT"
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "whenToUse": "Use it when checking whether a command or feature changed in a particular release.",
       "practice": "Choose one item in this release summary and verify its availability and behavior in the installed AutoCAD edition and update.",
-      "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
+      "changeNote": "Listed as a 2025 Detect workflow command; do not assume it is available in later releases.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-release-feature"
+      "kind": "command",
+      "introducedVersion": "2025"
     },
     {
       "name": "DETECTREVIEWPREV",
       "alias": "—",
-      "category": "Version updates",
+      "category": "Blocks",
       "purpose": "Displays the previous set of detected objects for supported Smart Blocks workflows.",
       "steps": "Enter DETECTREVIEWPREV at the command line in a supported AutoCAD 2026 installation. Review all prompts and confirm the result. This offline guide describes the workflow; it does not run the command.",
       "whenNotToUse": "Do not change unfamiliar system variables without understanding their effect. Some features depend on product edition, update, entitlement or connected services.",
@@ -9048,21 +9052,24 @@
         "Windows desktop"
       ],
       "versions": [
-        "2026"
+        "2025"
       ],
-      "availability": "Release-specific reference for AutoCAD 2026; verify availability in the exact edition and update.",
-      "sourceTitle": "Autodesk AutoCAD 2026 Command Reference — DETECTREVIEWPREV",
-      "sourceUrl": "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=DETECTREVIEWPREV",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "verifiedOn": "2026-12-15",
       "sourceUrls": [
-        "https://help.autodesk.com/view/ACD/2026/ENU/?page=commands&q=DETECTREVIEWPREV"
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "whenToUse": "Use it when checking whether a command or feature changed in a particular release.",
       "practice": "Choose one item in this release summary and verify its availability and behavior in the installed AutoCAD edition and update.",
-      "changeNote": "Release-specific entry; confirm availability in the exact AutoCAD edition and point update.",
+      "changeNote": "Listed as a 2025 Detect workflow command; do not assume it is available in later releases.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
-      "kind": "command-or-release-feature"
+      "kind": "command",
+      "introducedVersion": "2025"
     },
     {
       "name": "BLOCKEXCLUDECOLOR",
@@ -13307,7 +13314,7 @@
       "versions": [
         "2025"
       ],
-      "availability": "AutoCAD only; replaced by BDETECT in AutoCAD 2026.",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "products": [
@@ -13320,16 +13327,15 @@
       "whenToUse": "Use DETECT when you need the function or setting described above in a compatible AutoCAD release.",
       "whenNotToUse": "Do not rely on this entry if the selected edition or update does not support it, or if its required palette, trace, source file, or drawing state is unavailable.",
       "practice": "Use a copy of a practice drawing, run DETECT, inspect the result, and undo or close the test without overwriting the original drawing.",
-      "sourceTitle": "Autodesk AutoCAD release reference — DETECT",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
-        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
-        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
-        "https://help.autodesk.com/view/ACD/2027/ENU/?page=commands&q=DETECT"
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2025; availability and point-update differences are noted above."
+      "changeNote": "Listed as a 2025 Detect workflow command; do not assume it is available in later releases."
     },
     {
       "name": "BDETECT",
@@ -14146,15 +14152,15 @@
       "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
       "practice": "In a copy of a practice drawing, run DETECTCONVERT under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
       "availability": "AutoCAD only; part of the 2025 Detect workflow.",
-      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
-        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2025; availability and workflow prerequisites are noted above."
+      "changeNote": "Listed as a 2025 Detect workflow command; do not assume it is available in later releases."
     },
     {
       "name": "DETECTREMOVE",
@@ -14178,15 +14184,15 @@
       "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
       "practice": "In a copy of a practice drawing, run DETECTREMOVE under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
       "availability": "AutoCAD only; part of the 2025 Detect workflow.",
-      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
-        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2025; availability and workflow prerequisites are noted above."
+      "changeNote": "Listed as a 2025 Detect workflow command; do not assume it is available in later releases."
     },
     {
       "name": "DETECTPRIMARY",
@@ -14210,15 +14216,15 @@
       "whenNotToUse": "Do not use this command if its required active state, palette, count, trace, block set, or online service is unavailable. Check the release and edition before relying on it.",
       "practice": "In a copy of a practice drawing, run DETECTPRIMARY under the stated prerequisites, inspect the result, and close or undo the test without overwriting the original.",
       "availability": "AutoCAD only; part of the 2025 Detect workflow.",
-      "sourceTitle": "Autodesk AutoCAD New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
-        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2025; availability and workflow prerequisites are noted above."
+      "changeNote": "Listed as a 2025 Detect workflow command; do not assume it is available in later releases."
     },
     {
       "name": "-BSEARCH",
@@ -15009,6 +15015,71 @@
       ],
       "verifiedOn": "2026-12-15",
       "changeNote": "Introduced in AutoCAD 2025.1; edition and point-update availability are noted above."
+    },
+    {
+      "name": "DETECTCLOSE",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Ends the Detect review workflow.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type DETECTCLOSE at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use DETECTCLOSE when you need the function described above in AutoCAD 2025.",
+      "whenNotToUse": "Do not use this entry in a later release without checking whether the workflow was replaced or changed.",
+      "practice": "Use a copy of a practice drawing, run DETECTCLOSE, inspect the result, and undo the test without overwriting the original.",
+      "availability": "AutoCAD only; part of the 2025 Detect workflow.",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Listed as part of the 2025 Detect workflow; verify the installed release."
+    },
+    {
+      "name": "-BCONVERT",
+      "kind": "command",
+      "category": "Blocks",
+      "purpose": "Command-line version of BCONVERT for converting selected geometry and identical instances into blocks.",
+      "introducedVersion": "2025",
+      "obsoleteVersion": "2026",
+      "versions": [
+        "2025"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Type -BCONVERT at the Command prompt and follow the displayed prompts. Press Esc to cancel if needed.",
+      "whenToUse": "Use -BCONVERT when you need the function described above in AutoCAD 2025.",
+      "whenNotToUse": "Do not use this entry in a later release without checking whether the workflow was replaced or changed.",
+      "practice": "Use a copy of a practice drawing, run -BCONVERT, inspect the result, and undo the test without overwriting the original.",
+      "availability": "AutoCAD and AutoCAD LT; replaced by -BSEARCH in 2026.",
+      "sourceTitle": "Autodesk AutoCAD 2025 New Commands and System Variables Reference",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2025/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in 2025; replaced by -BSEARCH in 2026."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
