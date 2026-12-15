@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD API reference member census",
+  "checkedDate": "2026-12-15",
+  "scope": {
+    "product": "AutoCAD desktop",
+    "versions": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "platform": "Windows desktop unless Autodesk reference explicitly marks broader scope",
+    "excluded": [
+      "AutoCAD for Mac-only APIs",
+      "AutoCAD Web/Mobile APIs",
+      "vertical-toolset-only extensions unless separately identified",
+      "third-party SDKs"
+    ]
+  },
+  "countingRules": [
+    "Count canonical public API members, not documentation pages, headings, examples, overload rows, or change-topic links.",
+    "For .NET, count public types and their public constructors, methods, properties, events, fields, and enum members separately; report type count and member count independently.",
+    "For ObjectARX, count public classes/structs/enums and public methods, properties/accessors, data members, enum values, and global functions; do not merge ObjectARX and Managed .NET namespaces.",
+    "For ActiveX, count documented coclasses/interfaces, methods, properties, and events separately; inherited members must be counted once per canonical declaring interface, not repeated for every derived class.",
+    "Keep total reference-surface counts separate from new/changed/removed members in a release.",
+    "Deduplicate by canonical identity (namespace/type/member/signature or COM interface/member/signature), while preserving overloads as distinct signatures.",
+    "A What's New page is a delta/change source, never evidence for the total API surface."
+  ],
+  "families": {
+    "managedDotNet": {
+      "label": "Managed .NET",
+      "reference": "Reference Guide",
+      "delta": [
+        "What's New",
+        "Changed",
+        "Compatibility"
+      ],
+      "memberKinds": [
+        "type",
+        "constructor",
+        "method",
+        "property",
+        "event",
+        "field",
+        "enum",
+        "enum-member"
+      ]
+    },
+    "objectarx": {
+      "label": "ObjectARX C++",
+      "reference": "Reference Guide",
+      "delta": [
+        "What's New",
+        "Changed",
+        "Compatibility"
+      ],
+      "memberKinds": [
+        "class",
+        "struct",
+        "enum",
+        "method",
+        "global-function",
+        "data-member",
+        "enum-member",
+        "interface"
+      ]
+    },
+    "activex": {
+      "label": "ActiveX/VBA",
+      "reference": "AutoCAD ActiveX Library Reference Guide and Object Model",
+      "delta": [
+        "What's New and Changed",
+        "Compatibility"
+      ],
+      "memberKinds": [
+        "coclass",
+        "interface",
+        "method",
+        "property",
+        "event",
+        "enum",
+        "enum-member"
+      ]
+    },
+    "autolisp": {
+      "label": "AutoLISP/DCL",
+      "reference": "AutoLISP Reference Guide",
+      "delta": [
+        "What's New and Changed",
+        "Compatibility"
+      ],
+      "memberKinds": [
+        "function",
+        "special-form",
+        "system-variable",
+        "DCL-tile",
+        "DCL-attribute"
+      ]
+    }
+  },
+  "releaseSources": [
+    {
+      "version": "2021",
+      "landingPage": "https://help.autodesk.com/view/OARX/2021/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    },
+    {
+      "version": "2022",
+      "landingPage": "https://help.autodesk.com/view/OARX/2022/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    },
+    {
+      "version": "2023",
+      "landingPage": "https://help.autodesk.com/view/OARX/2023/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    },
+    {
+      "version": "2024",
+      "landingPage": "https://help.autodesk.com/view/OARX/2024/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    },
+    {
+      "version": "2025",
+      "landingPage": "https://help.autodesk.com/view/OARX/2025/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    },
+    {
+      "version": "2026",
+      "landingPage": "https://help.autodesk.com/view/OARX/2026/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    },
+    {
+      "version": "2027",
+      "landingPage": "https://help.autodesk.com/view/OARX/2027/ENU/",
+      "managedDotNet": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "objectarx": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "activex": {
+        "referenceStatus": "available-on-landing-page",
+        "totalTypeCount": null,
+        "totalMemberCount": null,
+        "newMemberCount": null,
+        "changedMemberCount": null,
+        "removedMemberCount": null,
+        "censusStatus": "not-yet-enumerated"
+      },
+      "autolisp": {
+        "referenceStatus": "available-on-landing-page",
+        "totalFunctionCount": null,
+        "newFunctionCount": null,
+        "changedFunctionCount": null,
+        "removedFunctionCount": null,
+        "censusStatus": "not-yet-enumerated"
+      }
+    }
+  ],
+  "verified2027DeltaEvidence": {
+    "managedDotNetWhat'sNewTopicLinks": 9,
+    "objectarxWhat'sNewTopicLinks": 50,
+    "activexChangedClasses": 4,
+    "warning": "These are change-page topic/class counts only. They are not total API type or member counts."
+  },
+  "sourceLandingPages": {
+    "2021": "https://help.autodesk.com/view/OARX/2021/ENU/",
+    "2022": "https://help.autodesk.com/view/OARX/2022/ENU/",
+    "2023": "https://help.autodesk.com/view/OARX/2023/ENU/",
+    "2024": "https://help.autodesk.com/view/OARX/2024/ENU/",
+    "2025": "https://help.autodesk.com/view/OARX/2025/ENU/",
+    "2026": "https://help.autodesk.com/view/OARX/2026/ENU/",
+    "2027": "https://help.autodesk.com/view/OARX/2027/ENU/"
+  }
+}
