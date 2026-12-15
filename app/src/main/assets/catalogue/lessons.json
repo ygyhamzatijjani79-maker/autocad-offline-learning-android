@@ -12107,18 +12107,24 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024"
       ],
       "availability": "AutoCAD and AutoCAD LT; a supported cloud storage provider is required.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021",
+      "obsoleteVersion": "2025"
     },
     {
       "name": "DWGHISTORYCLOSE",
@@ -12138,18 +12144,24 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021",
+      "obsoleteVersion": "2025"
     },
     {
       "name": "-INSERTCONTENT",
@@ -12169,18 +12181,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "MAKELISPAPP",
@@ -12200,18 +12220,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD only; not listed for AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "-PAGESETUP",
@@ -12231,18 +12259,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPARE",
@@ -12262,18 +12298,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT; requires a suitable attached xref and accessible referenced drawing.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPARECLOSE",
@@ -12293,18 +12337,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPARERCNEXT",
@@ -12324,18 +12376,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT; use during an active xref comparison.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPARERCPREV",
@@ -12355,18 +12415,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT; use during an active xref comparison.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use."
+      "changeNote": "Introduced in AutoCAD 2021; verify edition and cloud/file prerequisites before use.",
+      "introducedVersion": "2021"
     },
     {
       "name": "BLOCKSRECENTFOLDER",
@@ -12386,18 +12454,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "COMPARESHOWCONTEXT",
@@ -12417,18 +12493,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "DWGHISTORYSTATE",
@@ -12448,18 +12532,24 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021",
+      "obsoleteVersion": "2025"
     },
     {
       "name": "LISPSYS",
@@ -12479,18 +12569,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD only; not listed for AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "REVCLOUDAPPROXARCLEN",
@@ -12510,18 +12608,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "REVCLOUDARCVARIANCE",
@@ -12541,18 +12647,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "RTREGENAUTO",
@@ -12572,18 +12686,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "TEXTGAPSELECTION",
@@ -12603,18 +12725,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "TRIMEDGES",
@@ -12634,18 +12764,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPAREBAKPATH",
@@ -12665,18 +12803,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPAREBAKSIZE",
@@ -12696,18 +12842,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPARECOLORMODE",
@@ -12727,18 +12881,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     },
     {
       "name": "XCOMPAREENABLE",
@@ -12758,18 +12920,26 @@
       "product": "AutoCAD",
       "platform": "Windows desktop",
       "versions": [
-        "2021"
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
       ],
       "availability": "AutoCAD and AutoCAD LT.",
       "sourceTitle": "Autodesk AutoCAD 2021 New Commands and System Variables Reference",
-      "sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+      "sourceUrl": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
       "sourceUrls": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules."
+      "changeNote": "Introduced in AutoCAD 2021; check edition availability and the variable's read-only/value rules.",
+      "introducedVersion": "2021"
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
