@@ -210,3 +210,12 @@ Both records link directly to Autodesk's 2021 command reference pages. The detai
 ### AutoCAD LT 2021 command-line array detail
 
 Added `-ARRAY` as a separate command record in `command-reference-details-2021.json`, scoped specifically to **AutoCAD LT / Windows desktop**. The verified 2021 Help page documents the legacy nonassociative 2D rectangular and polar workflows, spacing and angle prompts, SNAPANG behavior, MaxArray limit, and the fact that path arrays and 3D levels require `ARRAY`. The verified detailed-command subset is now **23 / 722 indexed names**. This does not imply that `-ARRAY` and `ARRAY` are interchangeable, nor that the full inventory is complete.
+
+
+### Additional AutoCAD 2021 3D command-reference enrichment (2026-12-15)
+
+Added two individually verified Windows desktop command records to `command-reference-details-2021.json`:
+- `REVOLVE`: solid/surface generation around an axis; supported profile types; axis definition; positive/negative angle direction; and restrictions on block-contained or self-intersecting geometry.
+- `SWEEP`: solid/surface generation along a path; supported profile/path types; Mode, Alignment, Base Point, Scale, Twist and Bank options; and the interaction with `DELOBJ` for associative surfaces.
+
+Both records are based on Autodesk AutoCAD 2021 command-reference pages and the 2021 modeling overview. The individually verified command-detail subset is now **25 records** against the 722-name CLI command index. It remains partial. No app UI, logo, Android source, `main` branch, or APK was changed.
