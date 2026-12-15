@@ -98,7 +98,8 @@
             "managed-dotnet-member",
             "objectarx-member",
             "dxf-item",
-            "release-change"
+            "release-change",
+            "external-command"
           ]
         },
         "apiFamily": {
