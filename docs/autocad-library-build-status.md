@@ -219,3 +219,12 @@ Added two individually verified Windows desktop command records to `command-refe
 - `SWEEP`: solid/surface generation along a path; supported profile/path types; Mode, Alignment, Base Point, Scale, Twist and Bank options; and the interaction with `DELOBJ` for associative surfaces.
 
 Both records are based on Autodesk AutoCAD 2021 command-reference pages and the 2021 modeling overview. The individually verified command-detail subset is now **25 records** against the 722-name CLI command index. It remains partial. No app UI, logo, Android source, `main` branch, or APK was changed.
+
+
+### Additional AutoCAD 2021 surface-command reference enrichment (2026-12-15)
+
+Added two more individually verified Windows desktop command records:
+- `SURFNETWORK`: U/V direction networks, curve and edge-subobject selection, associativity, and Bulge Magnitude behavior.
+- `SURFOFFSET`: offset distance and direction, Both Sides, Solid, Connect, and Expression options.
+
+Both records use Autodesk AutoCAD 2021 command-reference pages. The individually verified command-detail subset is now **27 / 722 indexed command names**. This remains a partial reference subset; pages found only in later releases were not imported as 2021 documentation. No UI, logo, Android source, `main` branch, or APK was changed.
