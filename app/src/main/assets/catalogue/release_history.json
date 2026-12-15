@@ -124,7 +124,9 @@
         "TRACEOSNAP",
         "TRACEPALETTESTATE",
         "TRACEPAPERCTL",
-        "WBLOCKCREATEMODE"
+        "WBLOCKCREATEMODE",
+        "CLOUDCOLLABMODIFIEDOPTION",
+        "ENABLEDSTLOCK"
       ],
       "updated": [
         {
