@@ -1,23 +1,32 @@
 # Multi-version coverage policy
 
-## Requested release coverage
+## Baseline and release-delta model
 
-The intended coverage is **AutoCAD 2021–2028**, with AutoCAD 2021 as the baseline/default data set because the user supplied the most extensive local source package for that release.
+**AutoCAD 2021 is the only full Library baseline.** The Library is not intended to rebuild a separate complete catalogue for every annual release.
 
-| Release | Status as checked 2026-12-15 | Library treatment |
-|---|---|---|
-| 2021 | Official release and local source package inspected | Baseline: import verified SVF, CUIX, PGP and MLN data, then enrich from Autodesk documentation. |
-| 2022 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
-| 2023 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
-| 2024 | Official Autodesk Help release documentation available | Collect its own release-specific new/updated/obsolete command and system-variable events and API history. |
-| 2025 | Official Autodesk Help release documentation available | Collect release-specific changes; distinguish base 2025 (.NET 8.0) from 2025.1.4 update (.NET 10.0 compatibility considerations). |
-| 2026 | Official Autodesk Help release documentation available | Include 2026.1, 2026.1.1, and 2026.1.2 as distinct update events. In particular, 2026.1.2 introduces .NET 10.0 compatibility considerations even though the base 2026 compatibility row is .NET 8.0. |
-| 2027 | Official Autodesk Help release documentation available | Include 2027, 2027.1, and 2027.1.1 as distinct update events, including the later CHECKOUT availability change for AutoCAD LT. |
-| 2028 | Not listed in Autodesk's available AutoCAD release catalog as checked 2026-12-15 | Pending only. Do not invent 2028 features, commands, API versions, or compatibility. Add after official Autodesk publication. |
+- Build and enrich the complete reference Library from AutoCAD 2021.
+- For AutoCAD 2022–2027, record only Autodesk-verified differences relative to the baseline or the immediately preceding release: added, modified, deprecated, removed, replaced, and update-specific availability/behavior changes.
+- An unchanged 2021 record is inherited by later releases unless an official source documents a change. Do not duplicate its full content for every version.
+- When a change occurs, retain one canonical record and attach the release/update event, affected product/edition/platform, behavior change, and official source.
+- If an item is removed or replaced, keep its baseline record searchable and mark the version-specific status accurately.
+- AutoCAD 2028 is out of scope until Autodesk officially publishes the release and authoritative documentation. Do not invent records.
 
-## Baseline and version history
+## Release coverage
 
-AutoCAD 2021 is the default baseline, not a claim that every feature remains unchanged in later releases. Each logical item should have one canonical identity and a version history:
+| Release | Library treatment |
+|---|---|
+| 2021 | Sole full baseline. Complete and enrich the commands, aliases, system variables, UI/tools, shortcuts, settings/styles, AutoLISP/DCL, API references, and DXF reference that are in the agreed scope. |
+| 2022 | Verified change events only; inherit unchanged baseline records. |
+| 2023 | Verified change events only; inherit unchanged baseline records. |
+| 2024 | Verified change events only; inherit unchanged baseline records. |
+| 2025 | Verified change events only; distinguish base release from updates and preserve API/runtime compatibility changes as versioned events. |
+| 2026 | Verified change events only; represent 2026.1, 2026.1.1, and 2026.1.2 separately where Autodesk documents a difference. |
+| 2027 | Verified change events only; represent 2027.1 and 2027.1.1 separately where Autodesk documents a difference. |
+| 2028 | Not included until an official release and documentation are published. |
+
+## Baseline record identity and version history
+
+Each logical item should have one canonical identity. Keep its baseline description and attach release history rather than creating duplicate annual copies. Useful history fields include:
 
 - introducedIn
 - lastVerifiedIn
@@ -31,11 +40,11 @@ AutoCAD 2021 is the default baseline, not a claim that every feature remains unc
 - editionScope
 - sourceReferences
 
-If an item exists in 2021 and changes in 2024, keep one canonical record with a 2021 description and a 2024 change event. If it is removed in 2025, the record remains searchable and must say it is unavailable in 2025 and later verified versions.
+A command introduced in 2021 and changed in 2024 remains one canonical record with a 2024 change event. If it is removed in 2025, retain the record and show it as unavailable from the documented release onward.
 
 ## Source and category separation
 
-Keep these data types separate:
+Keep these data types distinct:
 - Commands
 - Tools / UI controls
 - Command aliases from PGP
@@ -43,28 +52,30 @@ Keep these data types separate:
 - System variables
 - Settings and styles
 - Menu macros
-- AutoLISP functions
-- ActiveX API
+- AutoLISP / DCL reference
+- ActiveX / VBA API
 - Managed .NET API
-- ObjectARX API
+- ObjectARX C++ API
 - DXF reference and group codes
 - Release notes and change events
 
-A Ribbon button or Toolbar button is a UI placement/control linked to an underlying command or macro; it must not be misrepresented as a second native command. Keep its placement metadata separately.
+A Ribbon or Toolbar control is a UI placement linked to a command or macro; it must not automatically be counted as a second native command.
 
 ## Per-version comparison behavior
 
-When a learner selects a release, the record should show only the behavior and UI path verified for that release. If a command, option, variable, API member, or workflow did not exist in that release, show an explicit “Not available in AutoCAD [year]” state. Do not display later-release instructions as if they applied to the selected older version.
+When a learner selects a release, resolve the 2021 baseline record plus all verified changes applicable through the selected release/update. Show only behavior and UI paths verified for that release. If an item did not yet exist or has been removed, show an explicit version-specific availability state. Do not display later-release instructions as though they applied to an earlier release.
 
-## Source quality
+## Source quality and completion gate
 
-Prefer Autodesk Product Help, developer references, release notes, and SDK/API compatibility tables. Preserve source title, URL, release/update heading, product applicability, platform, and verification date. Third-party sources may supplement but must not override official Autodesk behavior without a clear conflict note.
+Prefer Autodesk Product Help, Developer Help, release notes, and SDK/API compatibility tables. Preserve source title, URL, release/update heading, product applicability, platform, and verification date. Third-party sources may supplement but must not override official Autodesk behavior without a clear conflict note.
 
-## Offline and app integration sequence
+The Library is complete only after the 2021 baseline is sufficiently populated and checked, all 2022–2027 release/update change events in scope have been verified and recorded, and duplicate/cross-reference/schema/source audits pass.
 
-1. Complete research and normalization of the Library dataset.
-2. Run duplicate and cross-reference audits.
-3. Validate version coverage and source citations.
-4. Only after the Library is complete, wire the app's buttons, search scopes, filters, and version selector to this one dataset.
-5. Verify the app's search behavior and version-specific unavailable states.
-6. Remove the old embedded catalogue only after the new Library is verified end-to-end.
+## App integration sequence
+
+1. Complete research and normalization of the 2021 baseline.
+2. Complete and verify the 2022–2027 change-event history.
+3. Run duplicate, cross-reference, source, and schema audits.
+4. Only after Library completion, connect the app's search, filters, and version selector to this one baseline-plus-deltas dataset.
+5. Verify offline search and version-specific availability states.
+6. Remove the old embedded catalogue only after the new Library passes end-to-end checks.
