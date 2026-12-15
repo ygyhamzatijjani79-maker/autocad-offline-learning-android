@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2027 command and system-variable release changes",
+  "checkedDate": "2026-12-15",
+  "scope": {
+    "product": "AutoCAD desktop",
+    "release": "2027",
+    "platform": "Windows desktop",
+    "applicability": "AutoCAD and AutoCAD LT flags are transcribed from Autodesk's consolidated reference tables."
+  },
+  "countingNotes": [
+    "Each record represents a release/update change event, not a unique command or system-variable definition.",
+    "Repeated names across base release and update headings are intentionally retained as separate events.",
+    "Availability updates are distinct from the original introduction event.",
+    "Descriptions and changed-behavior notes are concise transcriptions/paraphrases of Autodesk's official reference."
+  ],
+  "sources": {
+    "new": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+    "updated": "https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58"
+  },
+  "newOrAvailabilityChanges": [
+    {
+      "releaseHeading": "2027",
+      "name": "CHECKOUT",
+      "kind": "command",
+      "description": "Checks out and modifies selected geometry in the Trace workspace.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "GEOMETRYCLEANUPCLOSE",
+      "kind": "command",
+      "description": "Closes the Geometry Cleanup palette.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "GEOMETRYCLEANUPOPEN",
+      "kind": "command",
+      "description": "Opens Geometry Cleanup to review potential gap, overshoot, undershoot, and angular errors.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "GEOMETRYERRORREVIEWCLOSE",
+      "kind": "command",
+      "description": "Closes the Geometry Cleanup review window.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "PUSHTOFORMACLOSE",
+      "kind": "command",
+      "description": "Closes the Push to Forma Data Management palette.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "PUSHTOFORMAOPEN",
+      "kind": "command",
+      "description": "Opens Push to Forma Data Management to upload selected layouts as PDFs.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "CHECKOUTDISPLAYMODE",
+      "kind": "system-variable",
+      "description": "Controls visibility of checked-out objects in Trace and the drawing.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "CHECKOUTFADECTL",
+      "kind": "system-variable",
+      "description": "Controls fading when TRACEMODE is inactive.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "GEOMETRYCLEANUPSTATE",
+      "kind": "system-variable",
+      "description": "Reports whether Geometry Cleanup is open or closed.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "GEOMETRYCLEANUPZOOMPAN",
+      "kind": "system-variable",
+      "description": "Controls automatic zooming to highlighted instances from the Geometry Cleanup tree.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "LAYOUTSPATIALFILTERS",
+      "kind": "system-variable",
+      "description": "Controls skipping regeneration of entities outside all viewports when switching layout tabs.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "PUSHTOFORMASTATE",
+      "kind": "system-variable",
+      "description": "Reports whether the Push to Forma Data Management palette is open or closed.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "CHECKOUTSUPPORT",
+      "kind": "system-variable",
+      "description": "Reports whether CHECKOUT and the Check Out feature are available.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027.1.1",
+      "name": "CHECKOUT",
+      "kind": "command",
+      "description": "CHECKOUT becomes available in AutoCAD LT.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "availability-update",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2027.1.1",
+      "name": "CHECKOUTSUPPORT",
+      "kind": "system-variable",
+      "description": "CHECKOUTSUPPORT becomes available in AutoCAD LT.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "availability-update",
+      "source": "new"
+    }
+  ],
+  "updatedChanges": [
+    {
+      "releaseHeading": "2027.1",
+      "name": "ARRAYEDIT",
+      "kind": "command",
+      "change": "In-place associative-array editing no longer switches visual style from 2D Wireframe to Wireframe (Fast).",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "ASSISTANTOPEN",
+      "kind": "command",
+      "change": "Assistant functionality enhanced; personalized recommendations added.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "ATTDEF",
+      "kind": "command",
+      "change": "Ctrl+A in the Default text box selects all text.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "ATTEDIT",
+      "kind": "command",
+      "change": "Ctrl+A in a Value text box selects all text.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "CHECKOUT",
+      "kind": "command",
+      "change": "General usability enhancements.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "EATTEDIT",
+      "kind": "command",
+      "change": "Ctrl+A in a Value text box selects all text.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "EXTERNALREFERENCES",
+      "kind": "command",
+      "change": "Paths of missing DREF references can be updated; DREF support is Civil 3D only.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "OPTIONS",
+      "kind": "command",
+      "change": "Trusted paths are searched recursively for Connected Support files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "SAVEAS",
+      "kind": "command",
+      "change": "Performs a full save rather than an incremental save.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027.1",
+      "name": "SHEETSET",
+      "kind": "command",
+      "change": "Multiple sheets can be selected and common properties edited.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "BAUTHORPALETTE",
+      "kind": "command",
+      "change": "Authoring palettes can load from an Autodesk project for a project-aware drawing.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "CUI",
+      "kind": "command",
+      "change": "Partial customization (CUIX) files can load from an Autodesk project.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "CUSTOMIZE",
+      "kind": "command",
+      "change": "Adds a Current Project placeholder palette for palettes loaded through Connected Support Files.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "EXPORT",
+      "kind": "command",
+      "change": "No longer exports EPS/PS; Autodesk recommends configuring a PC3 and using PLOT.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "EXTERNALREFERENCES",
+      "kind": "command",
+      "change": "Adds support for connected external reference drawings and updating missing reference paths.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "OPTIONS",
+      "kind": "command",
+      "change": "Tool Palette, Authoring Palette, and Customization Files paths become project-aware.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "TOOLPALETTES",
+      "kind": "command",
+      "change": "Tool palettes can load from an Autodesk project for a project-aware drawing.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2027",
+      "name": "FASTSHADEDMODE",
+      "kind": "system-variable",
+      "change": "Realistic visual style is supported in Fast Shaded mode.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "source": "updated"
+    }
+  ]
+}
