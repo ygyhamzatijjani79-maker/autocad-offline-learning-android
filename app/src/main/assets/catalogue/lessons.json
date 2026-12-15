@@ -14494,6 +14494,521 @@
       ],
       "verifiedOn": "2026-12-15",
       "changeNote": "Introduced in AutoCAD 2027; availability and workflow prerequisites are noted above."
+    },
+    {
+      "name": "BSEARCHINCLUDEEXISTINGBLOCKS",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether existing block instances are selected by BSEARCH by default.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name BSEARCHINCLUDEEXISTINGBLOCKS. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use BSEARCHINCLUDEEXISTINGBLOCKS when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect BSEARCHINCLUDEEXISTINGBLOCKS with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — BSEARCHINCLUDEEXISTINGBLOCKS",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BSEARCHINCLUDEEXISTINGBLOCKS",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BSEARCHINCLUDEEXISTINGBLOCKS",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; edition and point-update availability are noted above."
+    },
+    {
+      "name": "IMAGEASYNC",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether raster images load asynchronously in the background while a drawing opens.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name IMAGEASYNC. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use IMAGEASYNC when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect IMAGEASYNC with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — IMAGEASYNC",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=IMAGEASYNC",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=IMAGEASYNC",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; edition and point-update availability are noted above."
+    },
+    {
+      "name": "MAXINTERSECTIONCURVEPOINTS",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Sets the upper limit for control points or vertices in splines and polylines used in intersection calculations.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name MAXINTERSECTIONCURVEPOINTS. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use MAXINTERSECTIONCURVEPOINTS when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect MAXINTERSECTIONCURVEPOINTS with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — MAXINTERSECTIONCURVEPOINTS",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=MAXINTERSECTIONCURVEPOINTS",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=MAXINTERSECTIONCURVEPOINTS",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; edition and point-update availability are noted above."
+    },
+    {
+      "name": "PROJECTAWARE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Informs the user or developer about the project-path state of the current drawing.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name PROJECTAWARE. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use PROJECTAWARE when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect PROJECTAWARE with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — PROJECTAWARE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PROJECTAWARE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=PROJECTAWARE",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; edition and point-update availability are noted above."
+    },
+    {
+      "name": "TEXTTOATTRIBUTE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether text variations are searched for conversion into block attributes when text objects are selected in BSEARCH.",
+      "introducedVersion": "2026",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name TEXTTOATTRIBUTE. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use TEXTTOATTRIBUTE when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect TEXTTOATTRIBUTE with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — TEXTTOATTRIBUTE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=TEXTTOATTRIBUTE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=TEXTTOATTRIBUTE",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026; edition and point-update availability are noted above."
+    },
+    {
+      "name": "BCONVERTLAYER",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether objects in a converted block definition are moved to Layer 0.",
+      "introducedVersion": "2026.1",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name BCONVERTLAYER. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use BCONVERTLAYER when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect BCONVERTLAYER with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — BCONVERTLAYER",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BCONVERTLAYER",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BCONVERTLAYER",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026.1; edition and point-update availability are noted above."
+    },
+    {
+      "name": "REVCLOUDLAYER",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies the default layer for new revision clouds.",
+      "introducedVersion": "2026.1",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name REVCLOUDLAYER. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use REVCLOUDLAYER when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect REVCLOUDLAYER with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — REVCLOUDLAYER",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=REVCLOUDLAYER",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=REVCLOUDLAYER",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026.1; edition and point-update availability are noted above."
+    },
+    {
+      "name": "REVCLOUDSCALEMODE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls the scaling of revision-cloud arc lengths based on the current DIMSCALE value.",
+      "introducedVersion": "2026.1",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name REVCLOUDSCALEMODE. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use REVCLOUDSCALEMODE when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect REVCLOUDSCALEMODE with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — REVCLOUDSCALEMODE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=REVCLOUDSCALEMODE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=REVCLOUDSCALEMODE",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026.1; edition and point-update availability are noted above."
+    },
+    {
+      "name": "TABLELAYER",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies the default layer for new tables.",
+      "introducedVersion": "2026.1",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name TABLELAYER. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use TABLELAYER when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect TABLELAYER with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — TABLELAYER",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=TABLELAYER",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=TABLELAYER",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026.1; edition and point-update availability are noted above."
+    },
+    {
+      "name": "VIEWPORTLAYER",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies the default layer for new viewports.",
+      "introducedVersion": "2026.1",
+      "versions": [
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name VIEWPORTLAYER. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use VIEWPORTLAYER when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect VIEWPORTLAYER with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — VIEWPORTLAYER",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=VIEWPORTLAYER",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=VIEWPORTLAYER",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2026.1; edition and point-update availability are noted above."
+    },
+    {
+      "name": "ENABLESYNCPDF",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether AutoCAD embeds source-drawing information in PDFs plotted or published to Autodesk Docs using AutoCAD PDF plotter configurations.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name ENABLESYNCPDF. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use ENABLESYNCPDF when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect ENABLESYNCPDF with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD only; not listed for AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — ENABLESYNCPDF",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=ENABLESYNCPDF",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=ENABLESYNCPDF",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; edition and point-update availability are noted above."
+    },
+    {
+      "name": "HPDRAWMODE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls the drawing mode used when defining new hatch or fill boundaries.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name HPDRAWMODE. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use HPDRAWMODE when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect HPDRAWMODE with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — HPDRAWMODE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=HPDRAWMODE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=HPDRAWMODE",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; edition and point-update availability are noted above."
+    },
+    {
+      "name": "HPPATHALIGNMENT",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies the alignment of newly drawn paths to be hatched or filled.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name HPPATHALIGNMENT. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use HPPATHALIGNMENT when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect HPPATHALIGNMENT with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — HPPATHALIGNMENT",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=HPPATHALIGNMENT",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=HPPATHALIGNMENT",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; edition and point-update availability are noted above."
+    },
+    {
+      "name": "HPPATHWIDTH",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Specifies the width of newly drawn paths to be hatched or filled.",
+      "introducedVersion": "2025",
+      "versions": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name HPPATHWIDTH. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use HPPATHWIDTH when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect HPPATHWIDTH with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — HPPATHWIDTH",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=HPPATHWIDTH",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=HPPATHWIDTH",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025; edition and point-update availability are noted above."
+    },
+    {
+      "name": "BCONVERTINCLUDEEXISTINGBLOCKS",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls whether existing block instances are selected by BCONVERT by default.",
+      "introducedVersion": "2025.1",
+      "versions": [
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name BCONVERTINCLUDEEXISTINGBLOCKS. Review the current value and consult the official Help entry for valid values before changing it.",
+      "whenToUse": "Use BCONVERTINCLUDEEXISTINGBLOCKS when you need to control or inspect the setting described above.",
+      "whenNotToUse": "Do not change a system variable without understanding its accepted values, saved location, and effect on the current drawing or session. Some variables are read-only.",
+      "practice": "In a test drawing, inspect BCONVERTINCLUDEEXISTINGBLOCKS with SETVAR, record the current value, check the official Help entry, and only test a documented value. Restore the original value afterward.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — BCONVERTINCLUDEEXISTINGBLOCKS",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BCONVERTINCLUDEEXISTINGBLOCKS",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BCONVERTINCLUDEEXISTINGBLOCKS",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2025.1; edition and point-update availability are noted above."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
