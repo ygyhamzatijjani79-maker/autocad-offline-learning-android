@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 30 individually verified Autodesk 2021 command pages; not a full inventory"
+    "coverageStatus": "partial; 31 individually verified Autodesk 2021 command pages; not a full inventory"
   },
   "records": [
     {
@@ -878,6 +878,34 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference and 3D command index",
         "status": "verified",
         "notes": "The individual 2021 command page confirms conversion of solids and procedural surfaces; the 2021 3D command index confirms release inclusion."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pointcloudcropstate",
+      "kind": "command",
+      "canonicalName": "POINTCLOUDCROPSTATE",
+      "summary": "Saves, restores, lists, and deletes named crop states for a selected point cloud.",
+      "usage": "Select the point cloud whose crop state is to be managed. Choose Save and enter a name to store the current cropped state; choose Restore and enter a saved state name to restore it; choose Delete and enter one or more names separated by commas to remove saved states. Enter * at the Delete prompt to delete all saved point-cloud crop states. Enter ? to list all saved crop states. This command manages named crop-state snapshots; it does not itself describe or replace the geometric crop operation.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8460430-A6AA-4969-A8B5-056B243EF0D7.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "The 2021 command page explicitly documents the Select point cloud prompt and Save, Restore, Delete, and ? options, including comma-separated deletion names and * to delete all saved states."
       }
     }
   ],
