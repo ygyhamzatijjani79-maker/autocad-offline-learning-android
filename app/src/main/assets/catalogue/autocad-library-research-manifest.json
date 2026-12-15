@@ -269,7 +269,7 @@
   "baselineCompletionStatus": {
     "commands": {
       "indexedNames": 722,
-      "detailedOfficialPages": 14,
+      "detailedOfficialPages": 15,
       "status": "partial"
     },
     "systemVariables": {
