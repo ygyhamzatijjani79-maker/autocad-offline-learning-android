@@ -249,7 +249,7 @@
     },
     {
       "path": "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
-      "records": 17,
+      "records": 20,
       "kind": "individually verified system-variable detail subset",
       "coverage": "partial; not a full inventory"
     },
@@ -274,7 +274,7 @@
     },
     "systemVariables": {
       "indexedNames": 847,
-      "detailedOfficialPages": 17,
+      "detailedOfficialPages": 20,
       "status": "partial"
     },
     "apiFamilies": {
