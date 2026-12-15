@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "libraryId": "autocad-offline-learning",
   "baselineVersion": "2021",
   "supportedReleaseDeltaYears": [
@@ -10,7 +10,7 @@
     "2026",
     "2027"
   ],
-  "countingRule": "Count distinct typed reference records. The 4,251 CUIX structural total already includes the 722 CLI command names; do not add those 722 a second time.",
+  "countingRule": "The 2021 expanded CUIX inventory uses normalized-subtree deduplication within 34 selected XML element families. Do not add the historical six-family count to the expanded CUIX count.",
   "structuralCUIXEntries": 4251,
   "cuixBreakdown": {
     "macroDefinitions": 2164,
@@ -28,13 +28,11 @@
     "multilineStyles": 1
   },
   "totals": {
-    "structuralCUIXEntries": 4251,
-    "additionalTypedRecords": 1257,
-    "combinedUniqueTypedEntries": 5508,
-    "individuallyMaterializedRecords": 1979,
-    "cuixRecordsNotYetMaterialized": 3529
+    "expandedCUIXUniqueTypedRecords": 7397,
+    "additionalNonCUIXRecords": 1257,
+    "combined2021TypedInventory": 8654
   },
-  "qualification": "The combined total is an inventory count, not a claim that every entry has full instructions or is already rendered in the app. CUIX macros, ribbon controls, toolbar bindings, accelerators and pop-up menus remain represented only by aggregate counts until the original acad.CUIX is supplied and parsed. Commands and system variables also remain partly name-only.",
+  "qualification": "8,654 is a typed inventory count including UI placements, references, menu items, property metadata and workspace records. It is not a count of unique native commands or independently executable tools. Full descriptive command/system-variable/API coverage and app integration remain incomplete.",
   "sources": {
     "cliCommands": "cli-commands-2021.json",
     "systemVariables": "system-variables-2021.json",
@@ -43,5 +41,16 @@
     "multilineStyles": "multiline-styles-2021.json",
     "cuixAudit": "autocad-2021-cuix-audit.json"
   },
-  "verifiedOn": "2026-12-15"
+  "verifiedOn": "2026-12-15",
+  "historicalSixFamilyCount": {
+    "count": 4251,
+    "qualification": "Earlier category-specific structural audit; historical scope only and not additive to the expanded inventory."
+  },
+  "expandedCuixInventory": {
+    "rawOccurrences": 11142,
+    "typedElementFamilies": 34,
+    "uniqueTypedRecords": 7397,
+    "sourceFile": "autocad-2021-cuix-expanded-inventory.json",
+    "deduplication": "Remove UID attributes and ModifiedRev child elements recursively; preserve all other XML structure; deduplicate within each element family."
+  }
 }
