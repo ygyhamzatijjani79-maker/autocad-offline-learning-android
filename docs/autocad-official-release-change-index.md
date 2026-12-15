@@ -139,3 +139,64 @@ The two tables intentionally preserve repeated command names when Autodesk docum
 
 - New commands/system variables: https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm
 - Updated commands/system variables: https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58
+
+
+## Verified AutoCAD 2021 baseline release events
+
+The following records were transcribed from Autodesk's AutoCAD 2021 New, Updated, and Obsolete reference pages. The structured dataset is `app/src/main/assets/catalogue/release-changes-2021.json`.
+
+### New commands and system variables — 2021
+
+| Release heading | Item | Type | AutoCAD | AutoCAD LT | Autodesk-documented purpose |
+|---|---|---|---:|---:|---|
+| 2021 | BREAKATPOINT | Command | Yes | Yes | Breaks a selected object into two objects at a specified point. |
+| 2021 | DWGHISTORY | Command | Yes | Yes | Opens Drawing History for supported cloud-stored drawings. |
+| 2021 | DWGHISTORYCLOSE | Command | Yes | Yes | Closes the Drawing History palette. |
+| 2021 | -INSERTCONTENT | Command | Yes | Yes | Command-line insertion of a drawing or block. |
+| 2021 | MAKELISPAPP | Command | Yes | No | Compiles AutoLISP source files into a VLX application. |
+| 2021 | -PAGESETUP | Command | Yes | Yes | Command-line PAGESETUP variant for scripts and customization. |
+| 2021 | REVCLOUDPROPERTIES | Command | Yes | Yes | Controls approximate revision-cloud arc chord length. |
+| 2021 | XCOMPARE | Command | Yes | Yes | Compares an attached external reference with its latest referenced drawing state. |
+| 2021 | XCOMPARECLOSE | Command | Yes | Yes | Closes Xref Compare and ends comparison. |
+| 2021 | XCOMPARERCNEXT | Command | Yes | Yes | Moves to the next Xref Compare change set. |
+| 2021 | XCOMPARERCPREV | Command | Yes | Yes | Moves to the previous Xref Compare change set. |
+| 2021.1 | BLOCKSYNCFOLDER | System variable | Yes | Yes | Sets the storage path for recent and favorite blocks. |
+| 2021 | BLOCKSRECENTFOLDER | System variable | Yes | Yes | Sets the storage path for recently inserted or created blocks. |
+| 2021 | COMPARESHOWCONTEXT | System variable | Yes | Yes | Controls visibility of objects not used in an external-reference comparison. |
+| 2021 | DWGHISTORYSTATE | System variable | Yes | Yes | Reports whether Drawing History is open or closed. |
+| 2021 | LISPSYS | System variable | Yes | No | Controls the default AutoLISP development environment launched by VLISP. |
+| 2021 | REVCLOUDAPPROXARCLEN | System variable | Yes | Yes | Stores the approximate arc length for revision clouds. |
+| 2021 | REVCLOUDARCVARIANCE | System variable | Yes | Yes | Controls varying or uniform revision-cloud arc lengths. |
+| 2021 | RTREGENAUTO | System variable | Yes | Yes | Controls automatic regeneration during real-time pan and zoom. |
+| 2021 | TEXTGAPSELECTION | System variable | Yes | Yes | Controls selection of text objects in gaps between characters. |
+| 2021 | TRIMEDGES | System variable | Yes | Yes | Controls trimming/extending to hatches in Quick mode. |
+| 2021 | TRIMEXTENDMODE | System variable | Yes | Yes | Controls whether TRIM and EXTEND use streamlined inputs by default. |
+| 2021 | XCOMPAREBAKPATH | System variable | Yes | Yes | Specifies the external-reference comparison backup path. |
+| 2021 | XCOMPAREBAKSIZE | System variable | Yes | Yes | Sets the external-reference comparison backup-folder size. |
+| 2021 | XCOMPARECOLORMODE | System variable | Yes | Yes | Switches the visual effect used during external-reference comparison. |
+| 2021 | XCOMPAREENABLE | System variable | Yes | Yes | Enables external-reference comparison. |
+
+### Updated commands and system variables — 2021 / 2021.1
+
+| Release heading | Item | Type | AutoCAD | AutoCAD LT | Change |
+|---|---|---|---:|---:|---|
+| 2021 | -BLOCK | Command | Yes | Yes | Adds a Mode option to control the effect on source objects. |
+| 2021 | BLOCKSPALETTE | Command | Yes | Yes | Libraries tab gains previews/list view and Recent blocks can sync across devices. |
+| 2021 | COMPAREEXPORT | Command | Yes | Yes | Snapshot availability is announced; snapshot no longer opens automatically. |
+| 2021 | EXTEND | Command | Yes | Yes | Default changes to Quick mode, governed by TRIMEXTENDMODE. |
+| 2021 | -INSERT | Command | Yes | Yes | Adds Explode and Repeat command-line options. |
+| 2021 | MEASUREGEOM | Command | Yes | Yes | Quick mode measures enclosed area and perimeter in plan view. |
+| 2021 | REVCLOUD | Command | Yes | Yes | Uses a single approximate chord length; Properties identifies a Revcloud object. |
+| 2021 | TRIM | Command | Yes | Yes | Default changes to Quick mode; selected objects that cannot be trimmed are deleted. |
+| 2021 | VLISP | Command | Yes | No | Opens Visual LISP IDE or VS Code according to preference. |
+| 2021 | -WBLOCK | Command | Yes | Yes | Adds a Mode option to control block-creation effect on source objects. |
+| 2021.1 | BLOCKNAVIGATE | System variable | Yes | Yes | Changes take effect without restarting AutoCAD. |
+| 2021 | BLOCKNAVIGATE | System variable | Yes | Yes | Folder paths are supported in the Blocks palette Libraries tab. |
+
+Autodesk's obsolete-reference page explicitly says no commands or system variables were designated obsolete in AutoCAD 2021. This is recorded as zero obsolete events for the 2021 release, not as a statement about other releases.
+
+### Official 2021 source pages
+
+- New: https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm
+- Updated: https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm
+- Obsolete: https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm
