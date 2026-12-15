@@ -64,6 +64,12 @@ Added `app/src/main/assets/catalogue/api-changes-2027.json` from Autodesk's 2027
 
 These are release-delta imports, not total API member counts. The full 2027 ActiveX alphabetical reference index and ObjectARX/Managed .NET full reference indexes still need enumeration and deduplication; the same full-reference census remains outstanding for 2021–2026.
 
+Added `app/src/main/assets/catalogue/api-changes-2026.json`:
+- Managed .NET: 10 new What's New topic rows.
+- ObjectARX: 15 new What's New topic rows.
+- ActiveX: AcadApplication version 25.0 → 25.1; ProgID side-by-side installation caveat retained.
+- Update note: AutoCAD 2026.1.2 introduces .NET 10.0 compatibility considerations, while Autodesk's base-release compatibility table still lists AutoCAD 2026 as .NET 8.0. These are stored as separate base-release vs update-level facts.
+
 ## Not changed
 
 - App UI, logo, and Android source code were not changed.
