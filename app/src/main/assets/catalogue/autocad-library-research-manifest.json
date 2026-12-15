@@ -282,8 +282,12 @@
     },
     "cuix": {
       "structuralUniqueEntries": 4251,
+      "expandedUniqueTypedEntries": 7399,
+      "additionalUniqueTypedRecords": 3148,
       "detailedNormalizedRecords": false,
-      "status": "audit only; original CUIX source required"
+      "sourceSuppliedAndParsed": true,
+      "expandedAudit": "autocad-2021-cuix-expanded-inventory.json",
+      "status": "expanded structural audit complete; app-ready normalized record import pending"
     },
     "releaseHistory": {
       "baseline2021Dataset": "release-changes-2021.json",
@@ -294,7 +298,7 @@
       "documentedExamples": 5,
       "cuixAuditAccelerators": 42,
       "fullBindingsImported": false,
-      "status": "partial examples; detailed CUIX bindings pending"
+      "status": "partial examples; full bindings present in source CUIX but normalized app-ready import pending"
     }
   }
 }
