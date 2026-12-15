@@ -206,7 +206,7 @@
       "url": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=AUTOCAD_2026_UPDATES"
     }
   ],
-  "integrationStatus": "The 2021 source inventory and version/API documentation are committed. The four listed normalized source indexes are imported. The PGP alias mapping records and the detailed CUIX macro/Ribbon/Toolbar/accelerator/pop-up-menu records are still pending normalization/import. The complete per-release command/API change indexes are also pending extraction. The Android app's embedded catalogue remains unchanged by design.",
+  "integrationStatus": "AutoCAD 2021 is the sole full baseline. The imported 2021 indexes include system-variable names, CLI command names, PGP aliases, external commands, and the multiline style record. The PGP alias JSON is imported (400 retained mapping rows; 399 unique alias names). The CUIX file currently has a structural deduplication audit only; detailed normalized macro, Ribbon, Toolbar, accelerator, and pop-up-menu records are not yet imported. The 2021 baseline still requires enrichment and completion from official Autodesk references. Releases 2022–2027 are represented by verified change events against the 2021 baseline, not by separate full Library inventories. The release-change datasets are not yet exhaustive across every release/update. The Android app's embedded catalogue remains unchanged by design.",
   "importedDataFiles": [
     {
       "path": "app/src/main/assets/catalogue/system-variables-2021.json",
@@ -217,6 +217,11 @@
       "path": "app/src/main/assets/catalogue/cli-commands-2021.json",
       "records": 722,
       "identity": "unique CLI command names"
+    },
+    {
+      "path": "app/src/main/assets/catalogue/command-aliases-2021.json",
+      "records": 400,
+      "identity": "retained PGP alias mapping rows; 399 unique alias names; conflicting DDUCS targets preserved"
     },
     {
       "path": "app/src/main/assets/catalogue/external-commands-2021.json",
