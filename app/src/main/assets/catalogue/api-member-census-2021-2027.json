@@ -347,7 +347,31 @@
         "newMemberCount": null,
         "changedMemberCount": null,
         "removedMemberCount": null,
-        "censusStatus": "not-yet-enumerated"
+        "censusStatus": "not-yet-enumerated",
+        "referenceLandingPage": "https://help.autodesk.com/view/OARX/2027/ENU/",
+        "whatsNewUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-What_s_New",
+        "migrationGuideUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-ManagedRefGuide-Migration_Guide",
+        "whatsNewTopicRows": 9,
+        "migrationChanges": {
+          "targetFramework": ".NET 10.0",
+          "binaryCompatibility": "breaks binary compatibility with AutoCAD 2025 and 2026; applications built for AutoCAD 2026 and earlier must be recompiled",
+          "removedMembers": [
+            {
+              "type": "Autodesk.AutoCAD.ApplicationServices.Context",
+              "member": "IsPostScriptOut",
+              "kind": "field",
+              "replacement": null
+            }
+          ],
+          "changedEnums": [
+            {
+              "type": "Autodesk.AutoCAD.Customization.Version",
+              "member": "Version",
+              "change": "CurrentVersion changes from 0x15 to 0x16; new TwoThousandTwentySeven value 0x15; Unknown changes from 0x16 to 0x17"
+            }
+          ]
+        },
+        "migrationCensusStatus": "verified migration changes; full API reference member census pending"
       },
       "objectarx": {
         "referenceStatus": "available-on-landing-page",
@@ -356,7 +380,41 @@
         "newMemberCount": null,
         "changedMemberCount": null,
         "removedMemberCount": null,
-        "censusStatus": "not-yet-enumerated"
+        "censusStatus": "reference taxonomy enumerated; member enumeration pending",
+        "referenceUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-ObjectARX_Reference_Guide",
+        "whatsNewUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=OARX-RefGuide-What_s_New",
+        "referenceTaxonomy": [
+          "AcAp Classes",
+          "AcAx Classes (WIN)",
+          "AcBr Classes",
+          "AcCm Classes",
+          "AcDb Classes",
+          "AcEd Classes (WIN)",
+          "AcFd and CAcFdUi Classes",
+          "AcGe Classes",
+          "AcGi Classes",
+          "AcGs Classes (WIN)",
+          "AcLy Classes",
+          "AcPl Classes (WIN)",
+          "AcPublish Classes (WIN)",
+          "AcRx Classes",
+          "AcTransaction Classes",
+          "AcTrayItem Classes (WIN)",
+          "MFC Extension Classes (WIN)",
+          "DWF Metadata Manager Classes (WIN)",
+          "Property Palette Classes and Interfaces (WIN)",
+          "Global Enums",
+          "Global Functions",
+          "Miscellaneous Classes",
+          "Macros",
+          "Structs",
+          "Types and Unions",
+          "DesignCenter Interfaces (WIN)",
+          "eTransmit Interfaces (WIN)",
+          "CAD Standards Interfaces (WIN)",
+          "Tool Palette Classes and Interfaces (WIN)"
+        ],
+        "referenceDescription": "Autodesk states this reference documents ObjectARX and RealDWG C++ classes, member functions, global functions, namespaces, enumerations, structures, and macros."
       },
       "activex": {
         "referenceStatus": "available-on-landing-page",
@@ -365,7 +423,7 @@
         "newMemberCount": null,
         "changedMemberCount": null,
         "removedMemberCount": null,
-        "censusStatus": "reference-index-identified; member enumeration pending",
+        "censusStatus": "reference index structure and initial letter-A pages verified; full alphabetical member extraction pending",
         "referenceUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-5D302758-ED3F-4062-A254-FB57BAB01C44",
         "referenceIndexStructure": {
           "properties": "Alphabetical A-Z index pages",
@@ -383,7 +441,21 @@
           "AcadSecurityParams"
         ],
         "classVersionTransition": "25 to 26",
-        "changedClassCount": 4
+        "changedClassCount": 4,
+        "indexPages": {
+          "propertiesA": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-4937623F-878A-48C7-A973-45EC32034117",
+          "methodsA": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-D7452A46-F70C-4E24-B982-DF0E4CBC2C66",
+          "eventsA": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-5D6EDE06-E22D-4989-9915-A7EFBAE120D0",
+          "objectsHash": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-B32489E5-45C6-4B1D-823B-88E5EFB35931"
+        },
+        "verifiedIndexStructure": {
+          "properties": "Alphabetical A-Z",
+          "methods": "Alphabetical A-Z",
+          "events": "Alphabetical A-Z",
+          "objects": "Alphabetical # and A-Z",
+          "obsolete": "Dedicated obsolete listing",
+          "note": "Object index explicitly warns that not all objects are available or fully supported in AutoCAD LT."
+        }
       },
       "autolisp": {
         "referenceStatus": "available-on-landing-page",
