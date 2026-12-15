@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 25 individually verified Autodesk 2021 command pages; not a full inventory"
+    "coverageStatus": "partial; 27 individually verified Autodesk 2021 command pages; not a full inventory"
   },
   "records": [
     {
@@ -723,6 +723,66 @@
         "sourceType": "Autodesk AutoCAD 2021 official command and modeling references",
         "status": "verified",
         "notes": "2021 command page documents profile/path object types, Mode, Alignment, Base Point, Scale, Twist and Bank. For associative surfaces, DELOBJ is ignored and source geometry is retained."
+      }
+    },
+    {
+      "id": "command:autocad:windows:surfnetwork",
+      "kind": "command",
+      "canonicalName": "SURFNETWORK",
+      "summary": "Creates a surface in the space between networks of curves or surface/solid edge subobjects in the U and V directions.",
+      "usage": "Select a network of open curves, open surface edges, or region edges for the first direction, then select a corresponding network for the second direction. Select edges rather than the surfaces or regions themselves. A network surface can be created between curve networks or edges of other 3D surfaces or solids. When SURFACEASSOCIATIVITY is set to 1, the resulting surface remains dependent on the source curves or edges. The Bulge Magnitude option controls edge roundness; Autodesk documents a range from 0 to 1 with a default of 0.5 when the option is available for qualifying solid/surface edges.",
+      "relatedSystemVariables": [
+        "SURFACEASSOCIATIVITY"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-FB04C267-5F15-4A63-B33A-ACA65356943E.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 command page confirms the U/V curve or edge networks, supported edge types, associativity behavior, and conditional Bulge Magnitude option."
+      }
+    },
+    {
+      "id": "command:autocad:windows:surfoffset",
+      "kind": "command",
+      "canonicalName": "SURFOFFSET",
+      "summary": "Creates a parallel surface at a specified distance from an existing surface.",
+      "usage": "Specify the offset distance, then use Flip Direction to reverse the offset direction. Both Sides creates two offset surfaces, one on each side. Solid creates a solid from the offset, similar to THICKEN. Connect joins multiple offset surfaces when the original surfaces are connected. Expression accepts a formula or equation for the offset distance.",
+      "relatedSystemVariables": [],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-F242D0E4-0D58-4469-AE69-99BC842D0B25.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 command page confirms offset distance, direction reversal, Both Sides, Solid, Connect, and Expression options."
       }
     }
   ],
