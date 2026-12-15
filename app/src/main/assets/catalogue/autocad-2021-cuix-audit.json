@@ -32,9 +32,9 @@
     },
     "toolbarButtons": {
       "raw": 483,
-      "unique": 402,
+      "unique": 374,
       "separatorsExcluded": 81,
-      "identity": "non-UID definition"
+      "identity": "case-insensitive display name + linked MenuMacroID; 402 non-separator button occurrences"
     },
     "keyboardAccelerators": {
       "raw": 42,
@@ -44,18 +44,18 @@
     },
     "popupMenus": {
       "raw": 186,
-      "unique": 186,
-      "identity": "source UID"
+      "unique": 166,
+      "identity": "normalized menu name + aliases + ordered item definitions (separator/name reference/macro reference/DIESEL flag), excluding source UIDs"
     }
   },
-  "uniqueLibraryEntryCount": 4299,
+  "uniqueLibraryEntryCount": 4251,
   "uniqueEntryBreakdown": {
     "macroDefinitions": 2164,
     "cliCommandNames": 722,
     "ribbonButtons": 783,
-    "toolbarButtons": 402,
+    "toolbarButtons": 374,
     "keyboardAccelerators": 42,
-    "popupMenus": 186
+    "popupMenus": 166
   },
   "crossReferences": {
     "distinctMacroIdsReferenced": 1717,
@@ -67,7 +67,9 @@
     "UI buttons are controls linked to macros, not additional commands.",
     "Repeated display names are retained when their macro behavior or CLI command differs.",
     "This audit is not proof of app integration; the app currently embeds its catalogue in index.html.",
-    "Additional AutoCAD 2021 sources inspected: default.svf (847 unique variable names), acad.pgp (409 unique alias mappings across 408 alias names, with DDUCS conflict), and acad.mln (one STANDARD multiline style)."
+    "Additional AutoCAD 2021 sources inspected: default.svf (847 unique variable names), acad.pgp (409 unique alias mappings across 408 alias names, with DDUCS conflict), and acad.mln (one STANDARD multiline style).",
+    "A stricter structural re-audit reduced Toolbar button definitions from 402 occurrences to 374 unique name+macro bindings, and Pop-up menus from 186 source UIDs to 166 unique normalized menu definitions.",
+    "The earlier 4,299 total was an overcount because it treated all 402 non-separator Toolbar occurrences and all 186 Pop-up menu UIDs as unique. Corrected source-level unique count is 4,251 under the stated identity rules."
   ],
   "additionalSources": {
     "systemVariables": {
