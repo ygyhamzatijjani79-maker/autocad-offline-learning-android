@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "title": "AutoCAD release change reference",
+  "scope": {
+    "product": "AutoCAD",
+    "releases": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "platform": "Windows desktop",
+    "note": "Curated release-change highlights, not an exhaustive command or system-variable dictionary. Availability can differ by AutoCAD edition, LT, platform, and point update."
+  },
+  "sources": {
+    "newAndChanged": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+    "updated": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+    "obsolete": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+    "releaseOverview": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Customization/files/GUID-1B228E5E-AD48-4CE9-B844-9D2406C60AC6.htm"
+  },
+  "releases": [
+    {
+      "version": "2021",
+      "newCommands": [
+        "BREAKATPOINT",
+        "DWGHISTORY",
+        "DWGHISTORYCLOSE",
+        "-INSERTCONTENT",
+        "MAKELISPAPP",
+        "-PAGESETUP",
+        "REVCLOUDPROPERTIES",
+        "XCOMPARE",
+        "XCOMPARECLOSE",
+        "XCOMPARERCNEXT",
+        "XCOMPARERCPREV"
+      ],
+      "newSystemVariables": [
+        "BLOCKSRECENTFOLDER",
+        "COMPARESHOWCONTEXT",
+        "DWGHISTORYSTATE",
+        "LISPSYS",
+        "REVCLOUDAPPROXARCLEN",
+        "REVCLOUDARCVARIANCE",
+        "RTREGENAUTO",
+        "TEXTGAPSELECTION",
+        "TRIMEDGES",
+        "TRIMEXTENDMODE",
+        "XCOMPAREBAKPATH",
+        "XCOMPAREBAKSIZE",
+        "XCOMPARECOLORMODE",
+        "XCOMPAREENABLE"
+      ],
+      "updated": [
+        {
+          "name": "TRIM",
+          "change": "Quick mode became the default behavior; TRIMEXTENDMODE controls the streamlined input behavior."
+        },
+        {
+          "name": "EXTEND",
+          "change": "Quick mode became the default behavior; TRIMEXTENDMODE controls the streamlined input behavior."
+        },
+        {
+          "name": "-BLOCK",
+          "change": "The Mode option was added to the command-line prompts."
+        },
+        {
+          "name": "-WBLOCK",
+          "change": "The Mode option was added to the command-line prompts."
+        }
+      ],
+      "pointUpdates": [
+        {
+          "version": "2021.1",
+          "systemVariables": [
+            "BLOCKSYNCFOLDER"
+          ]
+        }
+      ],
+      "obsolete": [],
+      "notes": [
+        "MAKELISPAPP is not listed as available in AutoCAD LT in the Autodesk new-command reference."
+      ]
+    },
+    {
+      "version": "2022",
+      "newCommands": [
+        "COUNT",
+        "COUNTCLOSE",
+        "COUNTFIELD",
+        "COUNTLIST",
+        "COUNTLISTCLOSE",
+        "COUNTNAVNEXT",
+        "COUNTNAVPREV",
+        "COUNTTABLE",
+        "PURGEAECDATA",
+        "PUSHTODOCSOPEN",
+        "PUSHTODOCSCLOSE",
+        "SHARE",
+        "TRACE",
+        "TRACEBACK",
+        "TRACEFRONT",
+        "TRACEPALETTECLOSE",
+        "TRACEPALETTEOPEN"
+      ],
+      "newSystemVariables": [
+        "BGCOREPUBLISH",
+        "BLOCKCREATEMODE",
+        "COUNTCHECK",
+        "COUNTCOLOR",
+        "COUNTERRORCOLOR",
+        "COUNTERRORNUM",
+        "COUNTNUMBER",
+        "COUNTPALETTESTATE",
+        "COUNTSERVICE",
+        "MTEXTEDENCODING",
+        "SYSFLOATING",
+        "TRACECURRENT",
+        "TRACEDISPLAYMODE",
+        "TRACEFADECTL",
+        "TRACEMODE",
+        "TRACEOSNAP",
+        "TRACEPALETTESTATE",
+        "TRACEPAPERCTL",
+        "WBLOCKCREATEMODE"
+      ],
+      "updated": [
+        {
+          "name": "BLOCKREDEFINEMODE",
+          "change": "Value 2 was added to display the redefinition prompt on the command line."
+        }
+      ],
+      "pointUpdates": [
+        {
+          "version": "2022.1",
+          "systemVariables": [
+            "DISPSILHBLOCKS"
+          ]
+        }
+      ],
+      "obsolete": [],
+      "notes": [
+        "Autodesk states that no commands or system variables were designated obsolete in the 2022 release."
+      ]
+    },
+    {
+      "version": "2023",
+      "newCommands": [
+        "ARCTEXT",
+        "COMMANDMACROS",
+        "COMMANDMACROSCLOSE",
+        "COUNTAREA",
+        "COUNTAREACLOSE",
+        "CUTBASE",
+        "MARKUPASSIST",
+        "-MARKUPASSIST",
+        "MARKUPIMPORT",
+        "-MARKUPIMPORT",
+        "SELECTCOUNT",
+        "TRACEEDIT",
+        "TRACEVIEW"
+      ],
+      "newSystemVariables": [
+        "ANNOSCALEZOOM",
+        "COMMANDMACROSSTATE",
+        "FASTSHADEDMODE",
+        "JIGZOOMMAX",
+        "JIGZOOMMIN",
+        "MACROINSIGHTSSUPPORT",
+        "MACRONOTIFY",
+        "MARKUPASSISTMODE",
+        "MARKUPPAPERDISPLAY",
+        "MARKUPPAPERTRANSPARENCY",
+        "PASTESPECMODE",
+        "SSMDETECTMODE",
+        "STYLUSFORCETHRESHOLD"
+      ],
+      "updated": [
+        {
+          "name": "COUNT",
+          "change": "Options were added to define a count area."
+        },
+        {
+          "name": "TRACE",
+          "change": "Options were added to create traces and remove contributions."
+        },
+        {
+          "name": "GRAPHICSCONFIG",
+          "change": "Fast Shaded mode option was added for the cross-platform 3D graphics system."
+        }
+      ],
+      "pointUpdates": [
+        {
+          "version": "2023.1",
+          "commands": [
+            "PERFANALYZER",
+            "PERFANALYZERCLOSE"
+          ]
+        }
+      ],
+      "obsolete": [
+        {
+          "name": "3DTECHPREVIEW",
+          "change": "Replaced by FASTSHADEDMODE."
+        }
+      ],
+      "notes": [
+        "ARCTEXT became available in AutoCAD LT in this release; other new commands and variables have their own edition-specific availability."
+      ]
+    },
+    {
+      "version": "2024",
+      "newCommands": [
+        "ACTIVITYINSIGHTSCLOSE",
+        "ACTIVITYINSIGHTSOPEN",
+        "BLOCKSDATAOPTION",
+        "BREPLACE",
+        "-BREPLACE",
+        "COPYFROMTRACE",
+        "FADEMARKUP",
+        "-FADEMARKUP"
+      ],
+      "newSystemVariables": [
+        "ACTIVITYINSIGHTSPATH",
+        "ACTIVITYINSIGHTSSTATE",
+        "ACTIVITYINSIGHTSVIEWEDLOGGING",
+        "AUTOPLACEMENT",
+        "BLOCKSDATACOLLECTION",
+        "COMMENTHIGHLIGHT",
+        "HPMAXLOOPS",
+        "MARKUPSELECTIONMODE",
+        "PLACEMENTSWITCH",
+        "TRACEMARKUPFADECTL",
+        "TRACEVPSUPPORT"
+      ],
+      "updated": [],
+      "pointUpdates": [
+        {
+          "version": "2024.1",
+          "commands": [
+            "ASSISTANTCLOSE",
+            "ASSISTANTOPEN"
+          ],
+          "systemVariables": [
+            "ASSISTANTSTATE"
+          ]
+        }
+      ],
+      "obsolete": [
+        {
+          "name": "GEOLOCATEME",
+          "change": "Removed."
+        },
+        {
+          "name": "PCINWIZARD",
+          "change": "Removed because PCP and PC2 plot-settings import is no longer supported."
+        }
+      ],
+      "notes": [
+        "Some Activity Insights commands and variables are edition-specific; check Autodesk's AutoCAD and AutoCAD LT columns."
+      ]
+    },
+    {
+      "version": "2025",
+      "newCommands": [
+        "ACTIVITYINSIGHTSCLOSE",
+        "ACTIVITYINSIGHTSOPEN",
+        "BCONVERT",
+        "-BCONVERT",
+        "DETECT",
+        "DETECTCLOSE",
+        "DETECTCONVERT",
+        "DETECTPRIMARY",
+        "DETECTREMOVE",
+        "DETECTREVIEWNEXT",
+        "DETECTREVIEWPREV"
+      ],
+      "newSystemVariables": [
+        "ACTIVITYINSIGHTSSTATE",
+        "ACTIVITYINSIGHTSSUPPORT",
+        "BLOCKEXCLUDECOLOR",
+        "BLOCKINCLUDECOLOR",
+        "BLOCKTARGETCOLOR",
+        "ENABLESYNCPDF",
+        "DX12FRAMERATEUNLIMITED",
+        "HPDRAWMODE",
+        "HPPATHALIGNMENT",
+        "HPPATHWIDTH",
+        "TRACEVPSUPPORT"
+      ],
+      "updated": [],
+      "pointUpdates": [
+        {
+          "version": "2025.1",
+          "systemVariables": [
+            "MLEADERLAYER",
+            "BCONVERTINCLUDEEXISTINGBLOCKS"
+          ]
+        }
+      ],
+      "obsolete": [
+        {
+          "name": "DWGHISTORY",
+          "change": "Replaced by Activity Insights."
+        },
+        {
+          "name": "DWGHISTORYCLOSE",
+          "change": "Replaced by Activity Insights."
+        },
+        {
+          "name": "TRUSTEDDOMAINS",
+          "change": "Removed."
+        }
+      ],
+      "notes": [
+        "DETECT-related tools are not available in AutoCAD LT in the Autodesk new-command reference."
+      ]
+    },
+    {
+      "version": "2026",
+      "newCommands": [
+        "BDETECT",
+        "-BSEARCH",
+        "BSEARCH",
+        "IMAGEASYNCWAIT"
+      ],
+      "newSystemVariables": [
+        "BSEARCHINCLUDEEXISTINGBLOCKS",
+        "IMAGEASYNC",
+        "MAXINTERSECTIONCURVEPOINTS",
+        "PROJECTAWARE",
+        "TEXTTOATTRIBUTE"
+      ],
+      "updated": [],
+      "pointUpdates": [
+        {
+          "version": "2026.1",
+          "systemVariables": [
+            "BCONVERTLAYER",
+            "REVCLOUDLAYER",
+            "REVCLOUDSCALEMODE",
+            "TABLELAYER",
+            "VIEWPORTLAYER"
+          ]
+        },
+        {
+          "version": "2026.1.1",
+          "systemVariables": [
+            "SSMOPENMODE"
+          ]
+        }
+      ],
+      "obsolete": [
+        {
+          "name": "BCONVERT",
+          "change": "Replaced by BSEARCH and -BSEARCH."
+        },
+        {
+          "name": "-BCONVERT",
+          "change": "Replaced by BSEARCH and -BSEARCH."
+        },
+        {
+          "name": "DETECT",
+          "change": "Replaced by BDETECT."
+        }
+      ],
+      "notes": [
+        "BDETECT is not listed as available in AutoCAD LT; BSEARCH and -BSEARCH are listed for both AutoCAD and AutoCAD LT."
+      ]
+    },
+    {
+      "version": "2027",
+      "newCommands": [
+        "CHECKOUT",
+        "GEOMETRYCLEANUPCLOSE",
+        "GEOMETRYCLEANUPOPEN",
+        "GEOMETRYERRORREVIEWCLOSE",
+        "PUSHTOFORMACLOSE",
+        "PUSHTOFORMAOPEN"
+      ],
+      "newSystemVariables": [
+        "CHECKOUTDISPLAYMODE",
+        "CHECKOUTFADECTL",
+        "GEOMETRYCLEANUPSTATE",
+        "GEOMETRYCLEANUPZOOMPAN",
+        "LAYOUTSPATIALFILTERS",
+        "PUSHTOFORMASTATE"
+      ],
+      "updated": [],
+      "pointUpdates": [
+        {
+          "version": "2027.1.1",
+          "commands": [
+            "CHECKOUT"
+          ],
+          "systemVariables": [
+            "CHECKOUTSUPPORT"
+          ]
+        }
+      ],
+      "obsolete": [
+        {
+          "name": "OPENFROMWEBMOBILE",
+          "change": "Removed."
+        },
+        {
+          "name": "PSOUT",
+          "change": "Removed."
+        },
+        {
+          "name": "SAVETOWEBMOBILE",
+          "change": "Removed."
+        },
+        {
+          "name": "SHAREDVIEWS",
+          "change": "Removed."
+        },
+        {
+          "name": "SHAREDVIEWSCLOSE",
+          "change": "Removed."
+        },
+        {
+          "name": "SHAREVIEW",
+          "change": "Removed."
+        },
+        {
+          "name": "-SHAREVIEW",
+          "change": "Removed."
+        }
+      ],
+      "notes": [
+        "Push to Autodesk Docs commands were replaced by Push to Forma Data Management commands."
+      ]
+    }
+  ]
+}
