@@ -6,7 +6,7 @@
     "product": "AutoCAD",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 17 variables verified from official 2021 Help pages"
+    "coverageStatus": "partial; 20 variables verified from official 2021 Help pages"
   },
   "records": [
     {
@@ -520,6 +520,134 @@
         "status": "official-page-checked",
         "release": "2021",
         "notes": "Autodesk documents different capabilities for AutoCAD-based products and AutoCAD LT. For AutoCAD, SURFACEASSOCIATIVITY=1 overrides DELOBJ. LT has a narrower description focused on spline-fit polyline/spline conversion."
+      }
+    },
+    {
+      "id": "system-variable:autocad:windows:startmode",
+      "kind": "system-variable",
+      "canonicalName": "STARTMODE",
+      "description": "Controls the display of the Start tab.",
+      "type": "Integer",
+      "initialValue": "1",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "Closes the Start tab and disables it the next time the application launches."
+        },
+        {
+          "value": "1",
+          "description": "Enables and displays the Start tab."
+        }
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-143F3607-7D7F-4CC9-9BE4-2A221DF2D776.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "Changing STARTMODE from 0 to 1 requires restarting AutoCAD; SDI mode can also affect when the tab appears."
+      }
+    },
+    {
+      "id": "system-variable:autocad:windows:trustedpaths",
+      "kind": "system-variable",
+      "canonicalName": "TRUSTEDPATHS",
+      "description": "Specifies folders that are trusted locations for loading and executing files that contain code.",
+      "type": "String",
+      "initialValue": "Varies; may be locked by a CAD administrator",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "Semicolon-separated quoted folder paths",
+          "description": "Permits executable files from the specified folders."
+        },
+        {
+          "value": "Empty string or .",
+          "description": "No additional trusted folders beyond implicitly trusted locations."
+        },
+        {
+          "value": "Path ending in \\\\...",
+          "description": "Also trusts subfolders of that folder."
+        }
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-2FB4611D-F141-48D5-9B6E-460EB59351AF.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "The reference lists implicitly trusted Program Files folders and explains interaction with SECURELOAD."
+      }
+    },
+    {
+      "id": "system-variable:autocad:windows:secureload",
+      "kind": "system-variable",
+      "canonicalName": "SECURELOAD",
+      "description": "Controls whether executable files are restricted to loading only from trusted folders.",
+      "type": "Integer",
+      "initialValue": "1; may be locked by a CAD administrator",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "Loads executable files from any location without warning; legacy behavior, not recommended."
+        },
+        {
+          "value": "1",
+          "description": "Loads from TRUSTEDPATHS locations and warns for other locations."
+        },
+        {
+          "value": "2",
+          "description": "Allows loading only from TRUSTEDPATHS locations."
+        }
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-541566C6-2738-49DD-87C3-C1490E924A02.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "Autodesk identifies executable file types affected and links behavior to TRUSTEDPATHS, LEGACYCODESEARCH, and ACADLSPASDOC."
       }
     }
   ],
