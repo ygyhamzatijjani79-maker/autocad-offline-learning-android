@@ -55,6 +55,15 @@ Autodesk Developer Help landing pages have been located for all seven releases 2
 
 The new/obsolete command and system-variable index also remains a starter extraction. It must not be represented as the full set of release changes until every Autodesk row and applicable update heading has been parsed.
 
+### New verified AutoCAD 2027 API delta import
+
+Added `app/src/main/assets/catalogue/api-changes-2027.json` from Autodesk's 2027 Developer Help:
+- Managed .NET: 9 new What's New topic rows, plus the documented .NET 10.0 migration target, one removed field (`Context.IsPostScriptOut`), and the changed `Autodesk.AutoCAD.Customization.Version` enum.
+- ObjectARX: all 50 What's New topic rows captured as delta records (including overload topic rows), plus migration-guide records for moved, deprecated, and removed APIs. Autodesk explicitly says 2027 is binary-breaking and earlier applications must be recompiled.
+- ActiveX: 4 class-version changes captured (25 → 26). These are class version changes, not a count of changed properties/methods/events.
+
+These are release-delta imports, not total API member counts. The full 2027 ActiveX alphabetical reference index and ObjectARX/Managed .NET full reference indexes still need enumeration and deduplication; the same full-reference census remains outstanding for 2021–2026.
+
 ## Not changed
 
 - App UI, logo, and Android source code were not changed.
