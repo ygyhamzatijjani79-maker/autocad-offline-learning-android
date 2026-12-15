@@ -365,7 +365,25 @@
         "newMemberCount": null,
         "changedMemberCount": null,
         "removedMemberCount": null,
-        "censusStatus": "not-yet-enumerated"
+        "censusStatus": "reference-index-identified; member enumeration pending",
+        "referenceUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-5D302758-ED3F-4062-A254-FB57BAB01C44",
+        "referenceIndexStructure": {
+          "properties": "Alphabetical A-Z index pages",
+          "methods": "Alphabetical A-Z index pages",
+          "events": "Alphabetical A-Z index pages",
+          "objects": "Alphabetical #/A-Z index pages",
+          "obsolete": "Dedicated obsolete index",
+          "censusMethod": "Enumerate each alphabetic index page, extract canonical member names, normalize inherited duplicates, and count by category."
+        },
+        "apiHistoryUrl": "https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-F6CC58AF-B36D-4BFA-8701-3D976E5D82B6",
+        "changedClasses": [
+          "AcadAcCmColor",
+          "AcadApplication",
+          "AcadLayerStateManager",
+          "AcadSecurityParams"
+        ],
+        "classVersionTransition": "25 to 26",
+        "changedClassCount": 4
       },
       "autolisp": {
         "referenceStatus": "available-on-landing-page",
