@@ -228,3 +228,13 @@ Added two more individually verified Windows desktop command records:
 - `SURFOFFSET`: offset distance and direction, Both Sides, Solid, Connect, and Expression options.
 
 Both records use Autodesk AutoCAD 2021 command-reference pages. The individually verified command-detail subset is now **27 / 722 indexed command names**. This remains a partial reference subset; pages found only in later releases were not imported as 2021 documentation. No UI, logo, Android source, `main` branch, or APK was changed.
+
+
+### Additional AutoCAD 2021 surface and conversion command details (2026-12-15)
+
+Added three individually verified Windows desktop command records:
+- `PLANESURF`: planar surface creation from a rectangular work-plane region or supported closed profile objects; SURFU/SURFV display controls.
+- `CONVTOSURFACE`: eligible source-object types, smooth/faceted mesh conversion, SMOOTHMESHCONVERT, and DELOBJ behavior.
+- `CONVTONURBS`: conversion of 3D solids and procedural surfaces to NURBS surfaces, including the documented prerequisite for mesh objects.
+
+The pages are from Autodesk AutoCAD 2021 Help. The verified detail subset is now **30 / 722** command names; it remains partial. Later-release-only pages and Mac-only documentation were not treated as Windows 2021 sources.
