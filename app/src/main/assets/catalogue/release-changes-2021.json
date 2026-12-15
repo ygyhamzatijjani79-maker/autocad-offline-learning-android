@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 baseline introduction and release-change events",
+  "checkedDate": "2026-12-15",
+  "scope": {
+    "product": "AutoCAD desktop",
+    "release": "2021",
+    "platform": "Windows desktop",
+    "applicability": "AutoCAD and AutoCAD LT flags are transcribed from Autodesk's official 2021 reference tables."
+  },
+  "countingNotes": [
+    "Each row is a documented release/update event, not a count of all available commands or system variables.",
+    "New-in-2021 and New-in-2021.1 entries are recorded as baseline introductions.",
+    "Repeated names across 2021 and 2021.1 headings are retained as separate change events.",
+    "Autodesk lists no commands or system variables as obsolete in AutoCAD 2021.",
+    "Descriptions and change notes are concise paraphrases of Autodesk's official tables."
+  ],
+  "sources": {
+    "new": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+    "updated": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+    "obsolete": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+  },
+  "newOrAvailabilityChanges": [
+    {
+      "releaseHeading": "2021",
+      "name": "BREAKATPOINT",
+      "kind": "command",
+      "description": "Breaks a selected object into two objects at a specified point.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "DWGHISTORY",
+      "kind": "command",
+      "description": "Opens Drawing History for supported cloud-stored drawings.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "DWGHISTORYCLOSE",
+      "kind": "command",
+      "description": "Closes the Drawing History palette.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "-INSERTCONTENT",
+      "kind": "command",
+      "description": "Command-line command for inserting a drawing or block.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "MAKELISPAPP",
+      "kind": "command",
+      "description": "Compiles AutoLISP source files into a VLX application.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "-PAGESETUP",
+      "kind": "command",
+      "description": "Command-line PAGESETUP variant for scripts and customization.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "REVCLOUDPROPERTIES",
+      "kind": "command",
+      "description": "Controls approximate chord length for selected revision-cloud arcs.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPARE",
+      "kind": "command",
+      "description": "Compares an attached external reference with its latest referenced drawing state.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPARECLOSE",
+      "kind": "command",
+      "description": "Closes the Xref Compare toolbar and ends comparison.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPARERCNEXT",
+      "kind": "command",
+      "description": "Moves to the next change set in Xref Compare results.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPARERCPREV",
+      "kind": "command",
+      "description": "Moves to the previous change set in Xref Compare results.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021.1",
+      "name": "BLOCKSYNCFOLDER",
+      "kind": "system-variable",
+      "description": "Sets the storage path for recent and favorite blocks.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "BLOCKSRECENTFOLDER",
+      "kind": "system-variable",
+      "description": "Sets the storage path for recently inserted or created blocks.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "COMPARESHOWCONTEXT",
+      "kind": "system-variable",
+      "description": "Controls visibility of objects not used in an external-reference comparison.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "DWGHISTORYSTATE",
+      "kind": "system-variable",
+      "description": "Reports whether the Drawing History palette is open or closed.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "LISPSYS",
+      "kind": "system-variable",
+      "description": "Controls the default AutoLISP development environment launched by VLISP.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "REVCLOUDAPPROXARCLEN",
+      "kind": "system-variable",
+      "description": "Stores the current approximate arc length for revision clouds.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "REVCLOUDARCVARIANCE",
+      "kind": "system-variable",
+      "description": "Controls whether revision-cloud arcs use varying or uniform chord lengths.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "RTREGENAUTO",
+      "kind": "system-variable",
+      "description": "Controls automatic regeneration during real-time pan and zoom.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "TEXTGAPSELECTION",
+      "kind": "system-variable",
+      "description": "Controls selection of text objects in gaps between characters.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "TRIMEDGES",
+      "kind": "system-variable",
+      "description": "Controls trimming/extending to hatches in Quick mode.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "TRIMEXTENDMODE",
+      "kind": "system-variable",
+      "description": "Controls whether TRIM and EXTEND use streamlined inputs by default.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPAREBAKPATH",
+      "kind": "system-variable",
+      "description": "Specifies the storage path for external-reference comparison backups.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPAREBAKSIZE",
+      "kind": "system-variable",
+      "description": "Sets the size limit for the external-reference comparison backup folder.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPARECOLORMODE",
+      "kind": "system-variable",
+      "description": "Switches the visual effect used during external-reference comparison.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "XCOMPAREENABLE",
+      "kind": "system-variable",
+      "description": "Enables comparison between an external reference and its referenced drawing.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "changeType": "introduced",
+      "source": "new"
+    }
+  ],
+  "updatedChanges": [
+    {
+      "releaseHeading": "2021",
+      "name": "-BLOCK",
+      "kind": "command",
+      "description": "Creates a block definition from selected objects.",
+      "change": "Adds a Mode option at the command prompt to control the effect on source objects.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "BLOCKSPALETTE",
+      "kind": "command",
+      "description": "Displays the Blocks palette.",
+      "change": "The Libraries tab can show previews or lists from a drawing/folder; Recent blocks can sync across devices.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "COMPAREEXPORT",
+      "kind": "command",
+      "description": "Exports comparison results to a snapshot drawing.",
+      "change": "A balloon notification announces availability; the snapshot no longer opens automatically.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "EXTEND",
+      "kind": "command",
+      "description": "Extends objects to meet other object edges.",
+      "change": "Default behavior changes to Quick mode governed by TRIMEXTENDMODE; all objects can be potential boundaries.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "-INSERT",
+      "kind": "command",
+      "description": "Inserts a block or drawing.",
+      "change": "Explode and Repeat options are available at the command prompt.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "MEASUREGEOM",
+      "kind": "command",
+      "description": "Measures distance, radius, angle, area, and volume.",
+      "change": "Quick mode can measure area and perimeter enclosed by geometric objects in plan view.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "REVCLOUD",
+      "kind": "command",
+      "description": "Creates or modifies a revision cloud.",
+      "change": "Uses one approximate chord-length value; Properties identifies the object as a Revcloud rather than a Polyline.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "TRIM",
+      "kind": "command",
+      "description": "Trims objects to meet other object edges.",
+      "change": "Default behavior changes to Quick mode governed by TRIMEXTENDMODE; selected objects that cannot be trimmed are deleted.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "VLISP",
+      "kind": "command",
+      "description": "Displays the Visual LISP development environment.",
+      "change": "Opens the Visual LISP IDE or VS Code according to the user's preference.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": false
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "-WBLOCK",
+      "kind": "command",
+      "description": "Writes selected objects or a block to a drawing file.",
+      "change": "Adds a Mode option at the command prompt to control the effect of block creation on source objects.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021.1",
+      "name": "BLOCKNAVIGATE",
+      "kind": "system-variable",
+      "description": "Controls folders, files, and blocks shown in the Blocks palette Libraries tab.",
+      "change": "Changes to the variable take effect without restarting AutoCAD.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    },
+    {
+      "releaseHeading": "2021",
+      "name": "BLOCKNAVIGATE",
+      "kind": "system-variable",
+      "description": "Controls folders, files, and blocks shown in the Blocks palette Libraries tab.",
+      "change": "Folder paths are supported in the Libraries tab.",
+      "applicability": {
+        "autoCAD": true,
+        "autoCADLT": true
+      },
+      "source": "updated"
+    }
+  ],
+  "obsoleteChanges": [],
+  "summary": {
+    "newOrAvailabilityChangeEvents": 26,
+    "updatedChangeEvents": 12,
+    "obsoleteChangeEvents": 0,
+    "totalDocumentedEvents": 38
+  }
+}
