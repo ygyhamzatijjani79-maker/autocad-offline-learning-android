@@ -20,7 +20,7 @@ main{padding:14px 20px 18px}
 .search input{font-size:16px;padding-left:18px}.search button{width:78px;font-size:28px}
 .sectionTitle{display:none}
 .cats{gap:12px}
-.cat{min-height:0;aspect-ratio:1.17/1;padding:10px 7px;gap:7px;border-radius:18px;background:linear-gradient(145deg,#20242c,#14171d);border:1px solid #4b515c}
+.cat{min-height:0;min-width:0;aspect-ratio:1.17/1;padding:10px 7px;gap:7px;border-radius:18px;background:linear-gradient(145deg,#20242c,#14171d);border:1px solid #4b515c;overflow:hidden}.cat b,.cat small{display:block;width:100%;max-width:100%;min-width:0;text-align:center;white-space:normal;overflow-wrap:anywhere;word-break:normal;line-height:1.25}.cat b{font-size:clamp(11px,2.1vw,18px)}.cat small{font-size:clamp(9px,1.55vw,14px)}
 .cat .ico{font-size:clamp(24px,4.2vw,42px);font-weight:800;color:#f21c35}
 .cat b{font-size:clamp(12px,2.2vw,19px)}.cat small{font-size:clamp(9px,1.7vw,15px);line-height:1.28}
 .featured{margin-top:22px;padding:14px 16px 15px;border-radius:20px;background:#11151d}
@@ -67,23 +67,23 @@ main{padding:12px 12px 16px}.hero{aspect-ratio:4.12/1;border-radius:14px}
 <button class="cat" onclick="openCategory('2D Drawing')"><span class="ico">▣</span><b>2D Drawing</b><small>Drafting techniques</small></button>
 <button class="cat" onclick="openCategory('3D Modeling')"><span class="ico">◇</span><b>3D Modeling</b><small>3D design concepts</small></button>
 <button class="cat" onclick="openCategory('Layers')"><span class="ico">▱</span><b>Layers</b><small>Layer management</small></button>
-<button class="cat" onclick="openCategory('More Topics')"><span class="ico">▦</span><b>More Topics</b><small>Explore all topics</small></button>
+<button class="cat" onclick="openMoreTopics()"><span class="ico">▦</span><b>More Topics</b><small>Explore all topics</small></button>
 </div>
 <div class="featured"><h2>Featured Lessons <button class="viewAll" onclick="openCategory('Commands')">View All →</button></h2><div class="featureBody"><div class="featureVisual"><img src="images/file_0000000014b08210b0380dcd00c21e5d.png" alt="AutoCAD drawing workspace preview"></div><div class="featureText"><h3>The LINE Command</h3><p>Learn how to draw precise lines with different options and methods.</p><div class="ticks"><span>✓</span> Function &amp; Purpose<br><span>✓</span> Step-by-Step Guide<br><span>✓</span> Visual Demonstration<br><span>✓</span> Examples &amp; Tips</div><button class="primary" onclick="openLessonByName('LINE')">▶ Start Learning</button></div></div></div>
 
 </section>
 <section id="catalogue" class="page"><button class="back" onclick="showPage('home')">← Back to Home</button><h2 id="catalogueTitle">Commands</h2><div class="search"><input id="listSearch" placeholder="Search by name or shortcut..." oninput="renderList()"></div><div class="list" id="lessonList"></div></section>
 <section id="detail" class="page lesson"><button class="back" onclick="showPage('catalogue')">← Back</button><div id="detailContent"></div></section>
-<section id="recent" class="page"><h2>Recent</h2><p style="color:var(--muted)">Lessons you opened recently appear here.</p><div class="list" id="recentList"></div></section>
+<section id="recent" class="page"><h2>Recent</h2><p style="color:var(--muted)">Your latest opened lessons appear here automatically.</p><div class="list" id="recentList"></div></section>
 <section id="favorites" class="page"><h2>Favorites</h2><div class="list" id="favoriteList"></div></section>
-<section id="history" class="page"><h2>My Learning</h2><p style="color:var(--muted)">Your completed lessons are kept on this phone.</p><div class="list" id="completedList"></div></section>
+<section id="history" class="page"><h2>History</h2><p style="color:var(--muted)">Every lesson you open is saved here automatically on this phone.</p><div class="list" id="completedList"></div></section>
 <section id="about" class="page"><h2>About this guide</h2><p>This learning guide works without internet. It teaches AutoCAD with clear text lessons and written practice examples.</p><p>It is a learning guide, not the full Autodesk AutoCAD application. It does not create or save real DWG files.</p></section>
 <section id="settings" class="page"><h2>Settings</h2><button class="item" onclick="clearProgress()">Reset learning progress</button><p style="color:var(--muted)">All lessons and practice examples are stored inside this app. Internet is not required.</p></section>
 </main>
 <nav class="bottom"><button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>Home</button><button data-page="recent" onclick="showPage('recent')"><span>◷</span>Recent</button><button data-page="favorites" onclick="showPage('favorites')"><span>★</span>Favorites</button><button data-page="history" onclick="showPage('history')"><span>▣</span>History</button><button data-page="about" onclick="showPage('about')"><span>⋯</span>About</button></nav>
 
 <script>
-let data=[],version='All',current=null,category='Commands',recent=JSON.parse(localStorage.recent||'[]'),favorites=JSON.parse(localStorage.favorites||'[]'),completed=JSON.parse(localStorage.completed||'[]');
+let data=[],version='All',current=null,category='Commands',activeCategoryKeys=null,recent=JSON.parse(localStorage.recent||'[]'),history=JSON.parse(localStorage.history||'[]'),favorites=JSON.parse(localStorage.favorites||'[]'),completed=JSON.parse(localStorage.completed||'[]');
 const $=id=>document.getElementById(id);
 const bundledCatalogue={
   "schemaVersion": 1,
@@ -7967,15 +7967,19 @@ const bundledCatalogue={
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
 }; data=bundledCatalogue.lessons||[]; updateStats(); renderList();
-function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='recent')renderSaved('recentList',recent);if(id==='favorites')renderSaved('favoriteList',favorites);if(id==='history')renderSaved('completedList',completed)}
+function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='recent')renderSaved('recentList',recent);if(id==='favorites')renderSaved('favoriteList',favorites);if(id==='history')renderSaved('completedList',history)}
 function setVersion(v,el){version=v;document.querySelectorAll('.version button').forEach(b=>b.classList.remove('active'));el.classList.add('active');updateStats();renderList()}
-function filtered(){return data.filter(x=>(version==='All'||(x.versions||[]).includes(version))&&(!category||category==='Commands'||category==='Tools'||category==='Shortcuts'||category==='More Topics'||category==='Settings'||category==='2D Drawing'||category==='3D Modeling'||category==='Layers'||(x.category||'').toLowerCase().includes(category.toLowerCase())))}
+const categoryGroups={Commands:['Draw','Modify','Annotation','Blocks','Output','Files','View','Inquiry','Layers','Selection','Layouts','3D','2D Constraints'],Tools:['Utilities','Interface','Customization'],Shortcuts:['Shortcuts'],Settings:['Settings'],'2D Drawing':['Draw','Annotation','2D Constraints','Selection'],'3D Modeling':['3D'],Layers:['Layers']};
+const moreTopicGroups=[['Blocks & References',['Blocks']],['Files & Output',['Files','Output']],['View & Navigation',['View']],['Inquiry Tools',['Inquiry']],['Selection Tools',['Selection']],['Layouts & Plotting',['Layouts']],['Customization',['Customization']],['2D Constraints',['2D Constraints']],['Utilities',['Utilities']],['Interface & Workspace',['Interface']],['AutoCAD Release Updates',['2024 feature','2025.1 system variable','2025.1 command','2026 feature','2027 feature','Version updates']]];
+function filtered(){return data.filter(x=>(version==='All'||(x.versions||[]).includes(version))&&(!activeCategoryKeys||activeCategoryKeys.includes(x.category)))}
 function updateStats(){$('count').textContent=filtered().length||data.length;$('progress').textContent=completed.length+' DONE';$('saved').textContent=favorites.length+' saved'}
-function openCategory(c){category=c;$('catalogueTitle').textContent=c;showPage('catalogue');renderList()}
-function searchItems(q){category='Commands';$('catalogueTitle').textContent='Search results';$('listSearch').value=q;showPage('catalogue');renderList()}
+function openCategory(c){category=c;activeCategoryKeys=categoryGroups[c]||[c];$('catalogueTitle').textContent=c;$('listSearch').value='';showPage('catalogue');renderList()}
+function openMoreTopics(){category='More Topics';activeCategoryKeys=null;$('catalogueTitle').textContent='More Topics';showPage('catalogue');$('lessonList').innerHTML=moreTopicGroups.map(([name,keys])=>'<button class="item" onclick="openTopicGroup(\''+name+'\')"><span><strong>'+name+'</strong><small>Explore '+keys.join(', ')+'</small></span><span class="pill">Open →</span></button>').join('')}
+function openTopicGroup(name){const group=moreTopicGroups.find(x=>x[0]===name);if(!group)return;category=name;activeCategoryKeys=group[1];$('catalogueTitle').textContent=name;$('listSearch').value='';renderList()}
+function searchItems(q){category='All';activeCategoryKeys=null;$('catalogueTitle').textContent='Search results';$('listSearch').value=q;showPage('catalogue');renderList()}
 function renderList(){if(!$('lessonList'))return;let q=($('listSearch').value||'').toLowerCase();let items=filtered().filter(x=>[x.name,x.alias,x.purpose,x.category,x.steps,x.whenToUse,x.whenNotToUse,x.practice].flat().join(' ').toLowerCase().includes(q));$('lessonList').innerHTML=items.slice(0,400).map(x=>'<button class="item" onclick="openLessonByName(\''+x.name+'\')"><span><strong>'+x.name+'</strong><small>'+simplePurpose(x)+'</small></span><span class="pill">'+(x.alias||'')+' →</span></button>').join('')||'<p>No matching lesson found.</p>'}
 function simplePurpose(x){let n=x.name;const map={LINE:'Draw a straight line from one point to another.',PLINE:'Draw many connected line parts. They stay as one object.',CIRCLE:'Draw a round shape.',RECTANG:'Draw a rectangle with four sides.',ARC:'Draw part of a circle.',MOVE:'Move an object to a new place.',COPY:'Make a copy and keep the first object.',ROTATE:'Turn an object around a point.',MIRROR:'Make a flipped copy of an object.',OFFSET:'Make a parallel copy at a set distance.',TRIM:'Cut off the part you do not need.',EXTEND:'Make a line longer until it meets another line.',ERASE:'Remove an object from your drawing.',HATCH:'Fill a closed area with a pattern.',ZOOM:'Make the drawing look bigger or smaller on screen.',PAN:'Move the view without moving the drawing.',LAYER:'Put drawing objects into groups you can show or hide.',BLOCK:'Join objects so you can use them together.'};return map[n]||x.purpose||'Use '+n+' to work with your drawing.'}
-function openLessonByName(name){current=data.find(x=>x.name===name)||{name,alias:'',category:'Tool',purpose:'Learn this AutoCAD tool.',steps:'',whenNotToUse:''};recent=[name,...recent.filter(x=>x!==name)].slice(0,30);localStorage.recent=JSON.stringify(recent);renderDetail();showPage('detail')}
+function openLessonByName(name){current=data.find(x=>x.name===name)||{name,alias:'',category:'Tool',purpose:'Learn this AutoCAD tool.',steps:'',whenNotToUse:''};recent=[name,...recent.filter(x=>x!==name)].slice(0,30);history=[name,...history.filter(x=>x!==name)].slice(0,1000);localStorage.recent=JSON.stringify(recent);localStorage.history=JSON.stringify(history);renderDetail();showPage('detail')}
 
 function renderDetail(){
  const x=current;
@@ -8005,13 +8009,11 @@ function renderDetail(){
  $('detailContent').innerHTML='<div style="color:var(--red);font-weight:bold">'+(x.category||'AUTOCAD')+'</div><h1>'+x.name+'</h1><p class="meaning">'+meaning+'</p>'+
   (isShortcut?'':('<h3>Command alias</h3><p><span class="kbd">'+shortcut+'</span> '+(x.alias?'Type this alias at the Command Line, then press Enter.':'No default alias is listed here. Type the full command name, then press Enter.')+'</p>'))+
   '<h3>What does it do?</h3><p>'+meaning+'</p>'+detail+
-  '<button id="favoriteToggle" class="primary" style="background:#303944">'+(favorites.includes(x.name)?'★ Saved to Favorites':'☆ Add to Favorites')+'</button>'+
-  '<button id="markLearned" class="primary" style="background:#303944">✓ Mark as learned</button>';
+  '<button id="favoriteToggle" class="primary" style="background:#303944">'+(favorites.includes(x.name)?'★ Saved to Favorites':'☆ Add to Favorites')+'</button>';
  $('favoriteToggle').addEventListener('click',()=>toggleFavorite(x.name));
- $('markLearned').addEventListener('click',()=>markDone(x.name));
+
 }
 function toggleFavorite(n){favorites=favorites.includes(n)?favorites.filter(x=>x!==n):[n,...favorites];localStorage.favorites=JSON.stringify(favorites);updateStats();renderDetail()}
-function markDone(n){if(!completed.includes(n))completed.push(n);localStorage.completed=JSON.stringify(completed);updateStats();alert('Lesson marked as learned.')}
 function renderSaved(id,arr){$(id).innerHTML=arr.map(n=>'<button class="item" onclick="openLessonByName(\''+n+'\')"><strong>'+n+'</strong><span>Open →</span></button>').join('')||'<p style="color:var(--muted)">Nothing here yet.</p>'}
-function clearProgress(){completed=[];favorites=[];recent=[];localStorage.completed='[]';localStorage.favorites='[]';localStorage.recent='[]';updateStats();alert('Learning progress cleared.')}
+function clearProgress(){completed=[];favorites=[];recent=[];history=[];localStorage.completed='[]';localStorage.favorites='[]';localStorage.recent='[]';localStorage.history='[]';updateStats();alert('Learning progress cleared.')}
 </script></body></html>
