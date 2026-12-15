@@ -15048,7 +15048,6 @@
       "kind": "command",
       "category": "Blocks",
       "purpose": "Creates a block definition from selected objects at the command prompt. The Mode option controls the effect of block creation on the source objects.",
-      "introducedVersion": "2021",
       "versions": [
         "2021",
         "2022",
@@ -15080,14 +15079,14 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release.",
+      "updatedVersion": "2021"
     },
     {
       "name": "-WBLOCK",
       "kind": "command",
       "category": "Files",
       "purpose": "Saves selected objects or writes a block to a separate drawing file at the command prompt. The Mode option controls the effect on source objects.",
-      "introducedVersion": "2021",
       "versions": [
         "2021",
         "2022",
@@ -15119,14 +15118,14 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release.",
+      "updatedVersion": "2021"
     },
     {
       "name": "-INSERT",
       "kind": "command",
       "category": "Files",
       "purpose": "Inserts a block or drawing at the command prompt; the Explode and Repeat options are available.",
-      "introducedVersion": "2021",
       "versions": [
         "2021",
         "2022",
@@ -15158,14 +15157,14 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release.",
+      "updatedVersion": "2021"
     },
     {
       "name": "COMPAREEXPORT",
       "kind": "command",
       "category": "Files",
       "purpose": "Exports drawing-comparison results to a snapshot drawing. In AutoCAD 2021, a notification indicates when it is ready and it no longer opens automatically.",
-      "introducedVersion": "2021",
       "versions": [
         "2021",
         "2022",
@@ -15197,14 +15196,14 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release.",
+      "updatedVersion": "2021"
     },
     {
       "name": "VLISP",
       "kind": "command",
       "category": "Customization",
       "purpose": "Opens the Visual LISP interactive development environment or VS Code, depending on the selected preference.",
-      "introducedVersion": "2021",
       "versions": [
         "2021",
         "2022",
@@ -15236,14 +15235,14 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release.",
+      "updatedVersion": "2021"
     },
     {
       "name": "BLOCKSPALETTE",
       "kind": "command",
       "category": "Blocks",
       "purpose": "Displays the Blocks palette for inserting blocks and drawings. The Libraries tab shows previews or lists from a drawing or folder, and recent blocks can sync across devices.",
-      "introducedVersion": "2021",
       "versions": [
         "2021",
         "2022",
@@ -15275,14 +15274,14 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release."
+      "changeNote": "Updated behavior documented in AutoCAD 2021; verify exact prompts in the installed release.",
+      "updatedVersion": "2021"
     },
     {
       "name": "BLOCKNAVIGATE",
       "kind": "system-variable",
       "category": "Settings",
       "purpose": "Controls the folder, file, and blocks displayed in the Libraries tab of the Blocks palette. In AutoCAD 2021.1, a restart is no longer required for changes to take effect.",
-      "introducedVersion": "2021.1",
       "versions": [
         "2021",
         "2022",
@@ -15314,7 +15313,8 @@
         "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verifiedOn": "2026-12-15",
-      "changeNote": "Updated in AutoCAD 2021.1; changes take effect without restarting AutoCAD."
+      "changeNote": "Updated in AutoCAD 2021.1; changes take effect without restarting AutoCAD.",
+      "updatedVersion": "2021.1"
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
