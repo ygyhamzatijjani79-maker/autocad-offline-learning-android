@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "kind": "api-release-delta",
+  "product": "AutoCAD",
+  "platform": "Windows desktop",
+  "release": "2026",
+  "checkedDate": "2026-12-15",
+  "countingNotice": "These are release-delta documentation topics and class-version changes, not total API reference member counts. Two isRasterImageAsyncEnabled topics are retained separately pending signature-level inspection.",
+  "managedDotNet": {
+    "newTopicRows": 10,
+    "items": [
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.Cell.BlockTableRecordId",
+        "kind": "property",
+        "description": "Returns/sets block table record ID of first content in cell.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.CellContent.BlockTableRecordId",
+        "kind": "property",
+        "description": "Gets/sets block table record ID when content is a block.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.CellRange.GetStyleOverrides",
+        "kind": "method",
+        "description": "Gets table style overrides assigned to cell range.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.CellReference.Row",
+        "kind": "property",
+        "description": "Gets/sets row property value.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.Database.BeginDeepCloning",
+        "kind": "event",
+        "description": "Signals start of deep clone operation from a drawing database.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.DatabaseServices.WblockNoticeEventArgs.From",
+        "kind": "property",
+        "description": "Gets source database.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableCenterLayerProperty",
+        "kind": "class",
+        "description": "Controls availability of Center Layer ribbon control.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableCenterLayerProperty.IsEnabled",
+        "kind": "property",
+        "description": "Indicates whether Center Layer ribbon item is enabled.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.EnableCenterLayerProperty.PropertyChanged",
+        "kind": "event",
+        "description": "Property change notification.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      },
+      {
+        "name": "Autodesk.AutoCAD.Ribbon.RibbonUtilContent.EnableCenterLayer",
+        "kind": "property",
+        "description": "Indicates availability of Center Layer ribbon control.",
+        "release": "2026",
+        "status": "new",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+      }
+    ],
+    "baseRuntime": ".NET 8.0",
+    "updateRuntimeNote": {
+      "update": "2026.1.2",
+      "framework": ".NET 10.0 compatibility considerations",
+      "qualification": "Autodesk warns of potential compatibility issues introduced by .NET 10.0 in AutoCAD 2026.1.2; corresponding updates must be applied to installed specialized toolsets and object enablers may need updates. This update note does not change the base 2026 compatibility-table row of .NET 8.0."
+    },
+    "updateSource": "https://help.autodesk.com/view/ACD/2026/ENU/?guid=AUTOCAD_2026_UPDATES",
+    "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-ManagedRefGuide-What_s_New"
+  },
+  "objectarx": {
+    "newTopicRows": 15,
+    "items": [
+      {
+        "id": "OARX2026-01",
+        "name": "AcDbPointCloudDefEx::getClassificationRamp",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Gets point-cloud classification ramp.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-02",
+        "name": "AcDbPointCloudEx::getReadClassificationInTerrestrialScans",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Gets whether terrestrial scan classification data is included.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-03",
+        "name": "AcDbPointCloudEx::setReadClassificationInTerrestrialScans",
+        "kind": "method",
+        "group": "AcDb",
+        "description": "Sets whether terrestrial scan classification data is included.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-04",
+        "name": "acdbRasterImageAsyncTaskOnIdle",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Internal: indicates whether raster image loading queue is non-empty.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-05",
+        "name": "acdbRasterImageIsLoadingAsync",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Tests whether raster image is loading asynchronously.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-06",
+        "name": "acdbRasterImageQueueForRegen",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Internal: registers raster image for regeneration queue.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-07",
+        "name": "acedCommandActive",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Gets CMDACTIVE value.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-08",
+        "name": "acedIsLispActive",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Tests whether AutoLISP is active.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-09",
+        "name": "acedIsLispOrScriptActive",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Tests whether AutoLISP or script is active.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-10",
+        "name": "acedIsScriptActive",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Tests whether a script is active.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-11",
+        "name": "acedRasterImageAsyncTaskWait",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Waits for background raster image loading and canvas update.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-12",
+        "name": "acgiGetCompoundObjStack",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Gets compound-object stack involved in regeneration.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-13",
+        "name": "isRasterImageAsyncEnabled (definition)",
+        "kind": "global-function",
+        "group": "Global",
+        "description": "Internal: indicates whether async loading is enabled for raster image definition.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-14",
+        "name": "isRasterImageAsyncEnabled (image)",
+        "kind": "global-function-overload",
+        "group": "Global",
+        "description": "Internal: indicates whether async loading is enabled for raster image.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      },
+      {
+        "id": "OARX2026-15",
+        "name": "CAdUiToolBarCtrl::AddHDBitmap",
+        "kind": "method",
+        "group": "MFC Extension",
+        "description": "Adds HD button images to toolbar image list.",
+        "release": "2026",
+        "status": "new-topic",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+      }
+    ],
+    "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=OARX-RefGuide-What_s_New"
+  },
+  "activex": {
+    "changedClassCount": 1,
+    "items": [
+      {
+        "name": "AcadApplication",
+        "kind": "class-version-change",
+        "fromVersion": "25.0",
+        "toVersion": "25.1",
+        "progids": [
+          "AutoCAD.Application.25.1 (AutoCAD 2026)",
+          "AutoCAD.Application.25.0 (AutoCAD 2025)"
+        ],
+        "note": "ProgID AutoCAD.Application.25 remains usable for AutoCAD 2026 but may cause execution inconsistencies when AutoCAD 2025 and 2026 are installed side-by-side.",
+        "release": "2026",
+        "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-08A11B6E-7618-4E17-9E65-5405321D38E3"
+      }
+    ],
+    "source": "https://help.autodesk.com/view/OARX/2026/ENU/?guid=GUID-08A11B6E-7618-4E17-9E65-5405321D38E3"
+  },
+  "sourcePolicy": "Autodesk release-delta pages are not total reference inventories. Total API counts require enumerating all reference index pages per release, canonicalizing overloads/signatures, and de-duplicating inherited members."
+}
