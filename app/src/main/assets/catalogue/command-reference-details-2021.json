@@ -6,9 +6,37 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 22 individually verified command records"
+    "coverageStatus": "partial; 23 individually verified command records"
   },
   "records": [
+    {
+      "id": "command:autocad-lt:windows:-array",
+      "kind": "command",
+      "canonicalName": "-ARRAY",
+      "summary": "Creates nonassociative two-dimensional rectangular or polar arrays from the command line, preserving legacy command-line behavior.",
+      "usage": "Select one or more source objects, then choose Rectangular or Polar. Rectangular arrays specify nonzero row and column counts and spacing; negative spacing adds rows downward or columns to the left. The array baseline follows the current snap rotation (SNAPANG). Polar arrays specify a center point, base point, item count or fill angle, angle between items, and whether arrayed objects rotate. This legacy command does not create path arrays or 3D levels; use ARRAY for those capabilities. The default maximum is 100,000 elements; the limit is controlled through MaxArray.",
+      "scope": {
+        "product": [
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-8336B4CD-5375-4290-BD08-7D9E022741F6.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD LT 2021 official command reference",
+        "status": "verified",
+        "notes": "The page explicitly identifies -ARRAY as a command-line legacy 2D rectangular/polar array command, documents row/column spacing and polar prompts, and distinguishes its limitations from ARRAY."
+      }
+    },
     {
       "id": "command:autocad:windows:-insertcontent",
       "kind": "command",
