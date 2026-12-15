@@ -67,9 +67,9 @@
     "UI buttons are controls linked to macros, not additional commands.",
     "Repeated display names are retained when their macro behavior or CLI command differs.",
     "This audit is not proof of app integration; the app currently embeds its catalogue in index.html.",
-    "Additional AutoCAD 2021 sources inspected: default.svf (847 unique variable names), acad.pgp (409 unique alias mappings across 408 alias names, with DDUCS conflict), and acad.mln (one STANDARD multiline style).",
     "A stricter structural re-audit reduced Toolbar button definitions from 402 occurrences to 374 unique name+macro bindings, and Pop-up menus from 186 source UIDs to 166 unique normalized menu definitions.",
-    "The earlier 4,299 total was an overcount because it treated all 402 non-separator Toolbar occurrences and all 186 Pop-up menu UIDs as unique. Corrected source-level unique count is 4,251 under the stated identity rules."
+    "The earlier 4,299 total was an overcount because it treated all 402 non-separator Toolbar occurrences and all 186 Pop-up menu UIDs as unique. Corrected source-level unique count is 4,251 under the stated identity rules.",
+    "PGP audit correction: external command definitions are a separate section. Alias-only count is 401 raw mappings, 400 unique mappings, and 399 unique alias names; there are also 9 external command definitions."
   ],
   "additionalSources": {
     "systemVariables": {
@@ -82,9 +82,9 @@
     "commandAliases": {
       "sourceFile": "acad.pgp",
       "version": "2021",
-      "rawMappings": 410,
-      "uniqueAliasMappings": 409,
-      "uniqueAliasNames": 408,
+      "rawAliasMappings": 401,
+      "uniqueAliasMappings": 400,
+      "uniqueAliasNames": 399,
       "exactDuplicateMapping": {
         "alias": "CP",
         "target": "*COPY"
@@ -95,9 +95,10 @@
           "*UCS",
           "*UCSMAN"
         ],
-        "status": "preserve both and flag conflict; do not select one automatically"
+        "status": "preserve both and flag conflict"
       },
-      "note": "External Commands section in this supplied file contains no definitions."
+      "externalCommandDefinitions": 9,
+      "note": "The earlier 410/409/408 counts included 9 external command definitions in the alias section. Corrected alias-only counts are 401 raw, 400 unique mappings, 399 unique alias names."
     },
     "multilineStyle": {
       "sourceFile": "acad.mln",
