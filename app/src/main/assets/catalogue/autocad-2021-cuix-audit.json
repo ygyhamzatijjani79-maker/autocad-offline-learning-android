@@ -66,6 +66,43 @@
     "Macro-body strings are retained on macro records and are not counted again as standalone entries.",
     "UI buttons are controls linked to macros, not additional commands.",
     "Repeated display names are retained when their macro behavior or CLI command differs.",
-    "This audit is not proof of app integration; the app currently embeds its catalogue in index.html."
-  ]
+    "This audit is not proof of app integration; the app currently embeds its catalogue in index.html.",
+    "Additional AutoCAD 2021 sources inspected: default.svf (847 unique variable names), acad.pgp (409 unique alias mappings across 408 alias names, with DDUCS conflict), and acad.mln (one STANDARD multiline style)."
+  ],
+  "additionalSources": {
+    "systemVariables": {
+      "sourceFile": "default.svf",
+      "version": "2021",
+      "rawLines": 847,
+      "uniqueVariableNames": 847,
+      "note": "Captured SVF settings snapshot from one AutoCAD 2021 profile. Variable names are suitable for indexing. Captured values are not automatically universal defaults; user-specific paths and machine-specific values must be sanitized/classified before importing."
+    },
+    "commandAliases": {
+      "sourceFile": "acad.pgp",
+      "version": "2021",
+      "rawMappings": 410,
+      "uniqueAliasMappings": 409,
+      "uniqueAliasNames": 408,
+      "exactDuplicateMapping": {
+        "alias": "CP",
+        "target": "*COPY"
+      },
+      "conflictingAlias": {
+        "alias": "DDUCS",
+        "targets": [
+          "*UCS",
+          "*UCSMAN"
+        ],
+        "status": "preserve both and flag conflict; do not select one automatically"
+      },
+      "note": "External Commands section in this supplied file contains no definitions."
+    },
+    "multilineStyle": {
+      "sourceFile": "acad.mln",
+      "version": "2021",
+      "records": 1,
+      "styleName": "STANDARD",
+      "note": "One MLSTYLE definition; classify as style/settings, not a command."
+    }
+  }
 }
