@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 27 individually verified Autodesk 2021 command pages; not a full inventory"
+    "coverageStatus": "partial; 30 individually verified Autodesk 2021 command pages; not a full inventory"
   },
   "records": [
     {
@@ -783,6 +783,101 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "2021 command page confirms offset distance, direction reversal, Both Sides, Solid, Connect, and Expression options."
+      }
+    },
+    {
+      "id": "command:autocad:windows:planesurf",
+      "kind": "command",
+      "canonicalName": "PLANESURF",
+      "summary": "Creates a planar surface from a closed profile or from two opposite corners of a rectangular surface.",
+      "usage": "Specify the first and other corner to create a rectangular planar surface parallel to the current work plane, or choose Object to create a planar or trimmed surface from one closed object or multiple objects that enclose a closed area. Supported profile objects include lines, circles, arcs, ellipses, elliptical arcs, 2D polylines, planar 3D polylines, and 2D splines. The SURFU and SURFV system variables control the number of isolines displayed on the surface.",
+      "relatedSystemVariables": [
+        "SURFU",
+        "SURFV",
+        "DELOBJ"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-5E36FD08-A8AC-4ADC-B5BF-6162AE64E3BD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page confirms rectangular-corner and Object workflows, supported closed profiles, work-plane orientation, and SURFU/SURFV display controls."
+      }
+    },
+    {
+      "id": "command:autocad:windows:convtosurface",
+      "kind": "command",
+      "canonicalName": "CONVTOSURFACE",
+      "summary": "Converts eligible objects to 3D surfaces, with options for smooth or faceted output.",
+      "usage": "Select one or more eligible objects to convert. Supported source types include 2D solids, 3D solids, regions, open zero-width polylines with thickness, lines or arcs with thickness, mesh objects, and planar 3D faces. For mesh conversion, SMOOTHMESHCONVERT controls the smoothness and face optimization of the resulting surface. If invalid objects are included, AutoCAD prompts for another selection. DELOBJ controls retention or deletion of source geometry, subject to its documented command-specific behavior.",
+      "relatedSystemVariables": [
+        "SMOOTHMESHCONVERT",
+        "DELOBJ"
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-7AF911DF-986F-4897-8651-921BE8710B14.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 page enumerates convertible object types and explains smooth/faceted mesh conversion and DELOBJ."
+      }
+    },
+    {
+      "id": "command:autocad:windows:convtonurbs",
+      "kind": "command",
+      "canonicalName": "CONVTONURBS",
+      "summary": "Converts 3D solids and procedural surfaces into NURBS surfaces.",
+      "usage": "Select supported 3D solids or procedural surfaces to convert to NURBS surfaces. Meshes must first be converted to a solid or surface using CONVTOSOLID or CONVTOSURFACE, then converted to NURBS surfaces. This command is part of the 2021 3D modeling command set.",
+      "relatedSystemVariables": [],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-0900AE84-39CD-4DC0-8B14-913BC350178B.htm",
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-6548456A-28BD-40CB-89BA-F19F5800C0ED.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference and 3D command index",
+        "status": "verified",
+        "notes": "The individual 2021 command page confirms conversion of solids and procedural surfaces; the 2021 3D command index confirms release inclusion."
       }
     }
   ],
