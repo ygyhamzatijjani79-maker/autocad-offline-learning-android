@@ -6,7 +6,7 @@
     "product": "AutoCAD",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 20 variables verified from official 2021 Help pages"
+    "coverageStatus": "partial; 21 variables verified from official 2021 Help pages"
   },
   "records": [
     {
@@ -648,6 +648,62 @@
         "status": "official-page-checked",
         "release": "2021",
         "notes": "Autodesk identifies executable file types affected and links behavior to TRUSTEDPATHS, LEGACYCODESEARCH, and ACADLSPASDOC."
+      }
+    },
+    {
+      "id": "system-variable:autocad:windows:subobjselectionmode",
+      "kind": "system-variable",
+      "canonicalName": "SUBOBJSELECTIONMODE",
+      "description": "Filters whether faces, edges, vertices, or solid-history subobjects are highlighted and available for selection when hovering over 3D geometry.",
+      "type": "Integer",
+      "initialValue": "0",
+      "savedIn": "Not-saved",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "No filter; use Ctrl+click to select a face, edge, vertex, or history subobject."
+        },
+        {
+          "value": "1",
+          "description": "Vertices only."
+        },
+        {
+          "value": "2",
+          "description": "Edges only."
+        },
+        {
+          "value": "3",
+          "description": "Faces only."
+        },
+        {
+          "value": "4",
+          "description": "History subobjects of compound objects only."
+        },
+        {
+          "value": "5",
+          "description": "Components in a drawing view only."
+        }
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-7C4F6525-41DD-48A2-AE7C-45663EDD6122.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "The 2021 page lists values 0–5, cursor filter behavior, and corresponding Shift+F1 through Shift+F5 shortcuts."
       }
     }
   ],
