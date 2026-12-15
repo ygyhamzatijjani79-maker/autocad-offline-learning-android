@@ -14896,6 +14896,157 @@
       ],
       "verifiedOn": "2026-12-15",
       "changeNote": "Introduced in 2025; replaced by -BSEARCH in 2026."
+    },
+    {
+      "name": "BLOCKSYNCFOLDER",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Sets the path where recent and favorite blocks are stored.",
+      "introducedVersion": "2021.1",
+      "versions": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name BLOCKSYNCFOLDER. Review the current value and check the official Help entry before changing it.",
+      "whenToUse": "Use BLOCKSYNCFOLDER when you need to inspect or control the setting described above in a compatible release.",
+      "whenNotToUse": "Do not change the variable if it is deprecated, unsupported in the installed update, or its accepted values and saved behavior are unknown.",
+      "practice": "In a test drawing, inspect BLOCKSYNCFOLDER with SETVAR, record its current value, and check the Autodesk Help entry. Do not change it if the variable is marked deprecated or no longer used.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — BLOCKSYNCFOLDER",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BLOCKSYNCFOLDER",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=BLOCKSYNCFOLDER",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2021.1; check edition and point-update differences."
+    },
+    {
+      "name": "DISPSILHBLOCKS",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls the display of 3D solid silhouettes in blocks in the 2D Wireframe visual style.",
+      "introducedVersion": "2022.1",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027"
+      ],
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name DISPSILHBLOCKS. Review the current value and check the official Help entry before changing it.",
+      "whenToUse": "Use DISPSILHBLOCKS when you need to inspect or control the setting described above in a compatible release.",
+      "whenNotToUse": "Do not change the variable if it is deprecated, unsupported in the installed update, or its accepted values and saved behavior are unknown.",
+      "practice": "In a test drawing, inspect DISPSILHBLOCKS with SETVAR, record its current value, and check the Autodesk Help entry. Do not change it if the variable is marked deprecated or no longer used.",
+      "availability": "AutoCAD and AutoCAD LT.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — DISPSILHBLOCKS",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=DISPSILHBLOCKS",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=DISPSILHBLOCKS",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022.1; check edition and point-update differences."
+    },
+    {
+      "name": "CLOUDCOLLABMODIFIEDOPTION",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Controls when DWG and DWT documents are unlocked in BIM 360 after they are closed in AutoCAD.",
+      "introducedVersion": "2022",
+      "versions": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "obsoleteVersion": "2026",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name CLOUDCOLLABMODIFIEDOPTION. Review the current value and check the official Help entry before changing it.",
+      "whenToUse": "Use CLOUDCOLLABMODIFIEDOPTION when you need to inspect or control the setting described above in a compatible release.",
+      "whenNotToUse": "Do not change the variable if it is deprecated, unsupported in the installed update, or its accepted values and saved behavior are unknown.",
+      "practice": "In a test drawing, inspect CLOUDCOLLABMODIFIEDOPTION with SETVAR, record its current value, and check the Autodesk Help entry. Do not change it if the variable is marked deprecated or no longer used.",
+      "availability": "AutoCAD and AutoCAD LT; deprecated when Desktop Connector 16.0 no longer uses this variable.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — CLOUDCOLLABMODIFIEDOPTION",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=CLOUDCOLLABMODIFIEDOPTION",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=CLOUDCOLLABMODIFIEDOPTION",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2022; deprecated/obsolete in 2026."
+    },
+    {
+      "name": "SSMDETECTMODE",
+      "kind": "system-variable",
+      "category": "Settings",
+      "purpose": "Determines which Sheet Set Manager is displayed when opening cloud-based DST files.",
+      "introducedVersion": "2023",
+      "versions": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "obsoleteVersion": "2026.1.1",
+      "product": "AutoCAD",
+      "platform": "Windows desktop",
+      "products": [
+        "AutoCAD"
+      ],
+      "platforms": [
+        "Windows desktop"
+      ],
+      "steps": "Enter SETVAR and the variable name SSMDETECTMODE. Review the current value and check the official Help entry before changing it.",
+      "whenToUse": "Use SSMDETECTMODE when you need to inspect or control the setting described above in a compatible release.",
+      "whenNotToUse": "Do not change the variable if it is deprecated, unsupported in the installed update, or its accepted values and saved behavior are unknown.",
+      "practice": "In a test drawing, inspect SSMDETECTMODE with SETVAR, record its current value, and check the Autodesk Help entry. Do not change it if the variable is marked deprecated or no longer used.",
+      "availability": "AutoCAD and AutoCAD LT; deprecated and no longer used starting with AutoCAD 2026.1.1.",
+      "sourceTitle": "Autodesk AutoCAD System Variable Reference — SSMDETECTMODE",
+      "sourceUrl": "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=SSMDETECTMODE",
+      "sourceUrls": [
+        "https://help.autodesk.com/view/ACD/2027/ENU/?page=sysvars&q=SSMDETECTMODE",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
+        "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+      ],
+      "verifiedOn": "2026-12-15",
+      "changeNote": "Introduced in AutoCAD 2023; deprecated/obsolete in 2026.1.1."
     }
   ],
   "commandIndexNote": "Search covers the bundled reference entries. Official AutoCAD command lists are extensive and change by release. Aliases are customizable and are not the same as keyboard shortcuts. System variables are settings, not commands. Verify exact behaviour in Autodesk Help."
