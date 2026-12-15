@@ -46,7 +46,7 @@ The 1,542 unique macro-body strings are data attached to macro definitions, not 
 | File | Raw entries | Unique result | Handling |
 |---|---:|---:|---|
 | default.svf | 847 lines | 847 variable names | Treat as a captured profile/settings snapshot, not as a universal factory-default values list. Sanitize personal paths and classify values before import. |
-| acad.pgp | 410 alias mappings | 409 unique mappings across 408 alias names | One exact duplicate mapping: CP → *COPY. DDUCS has conflicting targets (*UCS and *UCSMAN); preserve and flag both. The External Commands section in this supplied file is empty. |
+| acad.pgp | 401 alias mappings | 400 unique mappings across 399 alias names | One exact duplicate mapping: CP → *COPY. DDUCS has conflicting targets (*UCS and *UCSMAN); preserve and flag both. There are also 9 separate external command definitions. |
 | acad.mln | 1 MLSTYLE definition | 1 style | Style name STANDARD. Store under Styles/Settings, not Commands. |
 
 ## Important boundaries
