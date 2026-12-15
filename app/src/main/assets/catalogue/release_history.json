@@ -55,20 +55,48 @@
       ],
       "updated": [
         {
-          "name": "TRIM",
-          "change": "Quick mode became the default behavior; TRIMEXTENDMODE controls the streamlined input behavior."
+          "name": "-BLOCK",
+          "change": "Added the Mode option at the command prompt to choose the effect of block creation on source objects."
+        },
+        {
+          "name": "BLOCKSPALETTE",
+          "change": "Updated the Libraries tab and synchronized recent blocks across devices."
+        },
+        {
+          "name": "COMPAREEXPORT",
+          "change": "Added a balloon notification when the snapshot drawing is ready; the snapshot no longer opens automatically."
         },
         {
           "name": "EXTEND",
-          "change": "Quick mode became the default behavior; TRIMEXTENDMODE controls the streamlined input behavior."
+          "change": "Changed the default behavior to Quick mode, controlled by TRIMEXTENDMODE."
         },
         {
-          "name": "-BLOCK",
-          "change": "The Mode option was added to the command-line prompts."
+          "name": "-INSERT",
+          "change": "Added Explode and Repeat command-line options."
+        },
+        {
+          "name": "MEASUREGEOM",
+          "change": "The Quick option gained area and perimeter measurement in enclosed plan-view spaces."
+        },
+        {
+          "name": "REVCLOUD",
+          "change": "Added a single approximate chord-length control and revised-cloud identification in Properties."
+        },
+        {
+          "name": "TRIM",
+          "change": "Changed the default behavior to Quick mode, controlled by TRIMEXTENDMODE."
+        },
+        {
+          "name": "VLISP",
+          "change": "Can display either the Visual LISP IDE or VS Code based on preference."
         },
         {
           "name": "-WBLOCK",
-          "change": "The Mode option was added to the command-line prompts."
+          "change": "Added the Mode option at the command prompt to choose the effect of block creation on source objects."
+        },
+        {
+          "name": "BLOCKNAVIGATE",
+          "change": "In 2021.1, folder paths are supported in the Blocks palette Libraries tab and restart is no longer required after changing the variable."
         }
       ],
       "pointUpdates": [
@@ -131,7 +159,15 @@
       "updated": [
         {
           "name": "BLOCKREDEFINEMODE",
-          "change": "Value 2 was added to display the redefinition prompt on the command line."
+          "change": "Added value 2 to show the redefinition prompt at the command line when inserting a same-named block from the Blocks palette."
+        },
+        {
+          "name": "MTEXTED",
+          "change": "External-editor output encoding can be specified with MTEXTEDENCODING."
+        },
+        {
+          "name": "STUDENTDRAWING",
+          "change": "Student-version drawings no longer print the legacy student-version plot stamp."
         }
       ],
       "pointUpdates": [
@@ -182,15 +218,31 @@
       "updated": [
         {
           "name": "COUNT",
-          "change": "Options were added to define a count area."
-        },
-        {
-          "name": "TRACE",
-          "change": "Options were added to create traces and remove contributions."
+          "change": "Added options to specify a count area."
         },
         {
           "name": "GRAPHICSCONFIG",
-          "change": "Fast Shaded mode option was added for the cross-platform 3D graphics system."
+          "change": "Added Fast Shaded mode options for the cross-platform 3D graphics system."
+        },
+        {
+          "name": "MLEADER",
+          "change": "Added an option to use an existing MText object for a new multileader."
+        },
+        {
+          "name": "TRACE",
+          "change": "Added options to create traces and remove contributions from a trace."
+        },
+        {
+          "name": "TRACEBACK",
+          "change": "Updated behavior for switching the active trace to view mode."
+        },
+        {
+          "name": "TRACEFRONT",
+          "change": "Updated behavior for switching the active trace to edit mode."
+        },
+        {
+          "name": "SHEETSET",
+          "change": "In 2023.1, Sheet Set Manager for Web gained Autodesk Docs creation, layout import, support-file management, custom properties, and sheet numbering options."
         }
       ],
       "pointUpdates": [
@@ -237,7 +289,32 @@
         "TRACEMARKUPFADECTL",
         "TRACEVPSUPPORT"
       ],
-      "updated": [],
+      "updated": [
+        {
+          "name": "CAL",
+          "change": "Added support for AutoLISP variables in AutoCAD LT."
+        },
+        {
+          "name": "INSERT",
+          "change": "Block placement suggestions were added as blocks are inserted."
+        },
+        {
+          "name": "MARKUPASSIST",
+          "change": "Added text-markup options and the ability to copy objects from markups back into the drawing."
+        },
+        {
+          "name": "OPTIONS",
+          "change": "Updated to support settings related to AutoLISP in AutoCAD LT."
+        },
+        {
+          "name": "PDFSHX",
+          "change": "Added an option to create hidden text from SHX text when exporting PDF."
+        },
+        {
+          "name": "PERIMETER",
+          "change": "In AutoCAD LT, the variable now stores the last perimeter value computed by DBLIST."
+        }
+      ],
       "pointUpdates": [
         {
           "version": "2024.1",
@@ -289,7 +366,68 @@
         "HPPATHALIGNMENT",
         "HPPATHWIDTH"
       ],
-      "updated": [],
+      "updated": [
+        {
+          "name": "ACTIVITYINSIGHTSOPEN",
+          "change": "Added support for additional events, view toolset events, and comparing drawing versions."
+        },
+        {
+          "name": "ACTMANAGER",
+          "change": "Action macro files from AutoCAD 2024 and earlier must be migrated from ACTM to ACTMX before playback."
+        },
+        {
+          "name": "ACTRECORD",
+          "change": "New action macros are stored in ACTMX and are not compatible with AutoCAD 2024 and earlier."
+        },
+        {
+          "name": "BLOCKSDATAOPTION",
+          "change": "Consent behavior was updated for Smart Blocks workflows such as replacement and conversion."
+        },
+        {
+          "name": "DATAEXTRACTION",
+          "change": "New data extraction templates use DXEX and are not compatible with AutoCAD 2024 and earlier."
+        },
+        {
+          "name": "HATCH",
+          "change": "Added the Draw Boundary option."
+        },
+        {
+          "name": "GEOGRAPHICLOCATION",
+          "change": "Added support for Esri maps."
+        },
+        {
+          "name": "GEOMAP",
+          "change": "Added support for Esri maps."
+        },
+        {
+          "name": "MARKUPASSIST",
+          "change": "Expanded external-reference support, revision-cloud shapes, multiple text markups, and style assignment."
+        },
+        {
+          "name": "REFEDIT",
+          "change": "Xrefs can now be changed while a Trace is open."
+        },
+        {
+          "name": "TRACEPALETTEOPEN",
+          "change": "Trace toolbar behavior was improved."
+        },
+        {
+          "name": "BLOCKSDATACOLLECTION",
+          "change": "Smart Blocks geometry and related metadata can be shared with AutoCAD when data collection is accepted."
+        },
+        {
+          "name": "FASTSHADEDMODE",
+          "change": "Added 3D Wireframe visual-style support."
+        },
+        {
+          "name": "HPPICKMODE",
+          "change": "Added values 2 and 3 for HATCH draw-mode area specification."
+        },
+        {
+          "name": "XREFREGAPPCTL",
+          "change": "Added a value that limits copying RegApp records from loaded xrefs."
+        }
+      ],
       "pointUpdates": [
         {
           "version": "2025.1",
@@ -352,7 +490,60 @@
         "PROJECTAWARE",
         "TEXTTOATTRIBUTE"
       ],
-      "updated": [],
+      "updated": [
+        {
+          "name": "CENTERLINE",
+          "change": "Added a Layer option for new centerlines."
+        },
+        {
+          "name": "CENTERMARK",
+          "change": "Added a Layer option for new center marks."
+        },
+        {
+          "name": "NEW",
+          "change": "Template-file location behavior now accounts for Autodesk Docs projects using Connected Support Files."
+        },
+        {
+          "name": "OPTIONS",
+          "change": "Files-tab path settings became project-aware for Autodesk Docs projects."
+        },
+        {
+          "name": "QNEW",
+          "change": "Default template selection now accounts for Connected Support Files in Autodesk Docs projects."
+        },
+        {
+          "name": "UPDATEFIELD",
+          "change": "Checks that the field evaluation flag is enabled and re-enables it if needed."
+        },
+        {
+          "name": "ACADPREFIX",
+          "change": "Added support for Connected Support Files."
+        },
+        {
+          "name": "LEGACYCODESEARCH",
+          "change": "Added support for Connected Support Files."
+        },
+        {
+          "name": "SECURELOAD",
+          "change": "Added support for Connected Support Files."
+        },
+        {
+          "name": "TRUSTEDPATHS",
+          "change": "Added support for Connected Support Files."
+        },
+        {
+          "name": "*_TOOLPALETTEPATH",
+          "change": "Added support for Connected Support Files."
+        },
+        {
+          "name": "BDETECT",
+          "change": "In 2026.1.1, Smart Blocks Detect and Convert was fully implemented and is no longer in Tech Preview."
+        },
+        {
+          "name": "SHEETSET",
+          "change": "In 2026.1.1, Sheet Set Manager for Web was consolidated into Sheet Set Manager."
+        }
+      ],
       "pointUpdates": [
         {
           "version": "2026.1",
@@ -421,7 +612,72 @@
         "LAYOUTSPATIALFILTERS",
         "PUSHTOFORMASTATE"
       ],
-      "updated": [],
+      "updated": [
+        {
+          "name": "ARRAYEDIT",
+          "change": "Visual style no longer switches from 2D Wireframe to Wireframe (Fast) during in-place associative-array editing."
+        },
+        {
+          "name": "ASSISTANTOPEN",
+          "change": "Functionality was enhanced and personalized recommendations were added."
+        },
+        {
+          "name": "ATTDEF",
+          "change": "Ctrl+A in the Default text box now selects all text."
+        },
+        {
+          "name": "ATTEDIT",
+          "change": "Ctrl+A in a Value text box now selects all text."
+        },
+        {
+          "name": "CHECKOUT",
+          "change": "General usability enhancements were made in 2027.1."
+        },
+        {
+          "name": "EATTEDIT",
+          "change": "Ctrl+A in the Value text box now selects all text."
+        },
+        {
+          "name": "EXTERNALREFERENCES",
+          "change": "Connected external references were added, including improved missing-reference path updates."
+        },
+        {
+          "name": "OPTIONS",
+          "change": "Connected Support Files now search trusted paths recursively and selected Files-tab paths are project-aware."
+        },
+        {
+          "name": "SAVEAS",
+          "change": "A full save is now performed rather than an incremental save."
+        },
+        {
+          "name": "SHEETSET",
+          "change": "Multiple sheets can be selected and common properties edited."
+        },
+        {
+          "name": "BAUTHORPALETTE",
+          "change": "Authoring palettes can be loaded from an Autodesk project when a project-aware drawing is open."
+        },
+        {
+          "name": "CUI",
+          "change": "Partial CUIX files can be loaded from an Autodesk project when a project-aware drawing is open."
+        },
+        {
+          "name": "CUSTOMIZE",
+          "change": "A Current Project placeholder tool palette represents project tool palettes loaded through Connected Support Files."
+        },
+        {
+          "name": "EXPORT",
+          "change": "EPS/PS export is no longer supported; use a PC3 plotter configuration with PLOT if PostScript output is required."
+        },
+        {
+          "name": "TOOLPALETTES",
+          "change": "Tool palettes can be loaded from an Autodesk project when a project-aware drawing is open."
+        },
+        {
+          "name": "FASTSHADEDMODE",
+          "change": "Realistic visual style is now supported as part of Fast Shaded mode."
+        }
+      ],
       "pointUpdates": [
         {
           "version": "2027.1.1",
