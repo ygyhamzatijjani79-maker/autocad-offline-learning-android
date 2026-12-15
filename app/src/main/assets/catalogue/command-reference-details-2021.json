@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 detailed command reference records",
+  "checkedDate": "2026-12-15",
+  "scope": {
+    "product": "AutoCAD / AutoCAD LT",
+    "platform": "Windows desktop",
+    "version": "2021",
+    "coverageStatus": "partial; verified subset"
+  },
+  "records": [
+    {
+      "id": "command:autocad:windows:line",
+      "kind": "command",
+      "canonicalName": "LINE",
+      "summary": "Creates a series of contiguous line segments. Each segment is a separate line object that can be edited independently.",
+      "usage": "Specify a first point and successive endpoints. Enter can continue from the last line, polyline, or arc endpoint. Close joins first and last segments; Undo removes the last segment.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8C1190C-A26C-484C-ADDD-DDF81666F69F.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:circle",
+      "kind": "command",
+      "canonicalName": "CIRCLE",
+      "summary": "Creates a circle.",
+      "usage": "Center with radius or diameter; 3P; 2P; TTR; or Tangent-Tangent-Tangent.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-C60B6D5D-AAEB-420F-917F-6E6B47E92F48.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:dim",
+      "kind": "command",
+      "canonicalName": "DIM",
+      "summary": "Creates multiple dimension types within one command session and previews a suitable dimension type when hovering over geometry.",
+      "usage": "Supports linear, aligned, ordinate, angular, radius, jogged-radius, diameter, and arc-length dimensions. Includes baseline/continue dimensioning and dimension-line alignment/offset options.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:plot",
+      "kind": "command",
+      "canonicalName": "PLOT",
+      "summary": "Plots a drawing to a plotter, printer, or file.",
+      "usage": "Displays the Plot dialog box; click OK to begin plotting with current settings.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-89A23BE8-5844-49F1-A7AB-1DBCF2D75A4F.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:trim",
+      "kind": "command",
+      "canonicalName": "TRIM",
+      "summary": "Trims objects to meet the edges of other objects.",
+      "usage": "AutoCAD 2021 documents Quick and Standard modes. Quick mode treats all objects as potential cutting edges; Standard mode prompts for cutting edges first. TRIMEXTENDMODE controls the default mode.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B1A185EF-07C6-4C53-A76F-05ADE11F5C32.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:offset",
+      "kind": "command",
+      "canonicalName": "OFFSET",
+      "summary": "Creates concentric circles, parallel lines, and parallel curves by a specified distance or through a point.",
+      "usage": "Options include Offset Distance, Through, Multiple, Undo, Erase source, and Layer assignment.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-C0E4246D-C420-42BD-A6FC-8B1852EFD005.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:erase",
+      "kind": "command",
+      "canonicalName": "ERASE",
+      "summary": "Removes objects from a drawing.",
+      "usage": "Selection options include Last, Previous, and All. 3D subobjects can also be erased in AutoCAD (not AutoCAD LT).",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-040C580C-63A2-4C98-9964-4573EF8C9514.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:hatch",
+      "kind": "command",
+      "canonicalName": "HATCH",
+      "summary": "Fills an enclosed area or selected objects with a hatch pattern, solid fill, or gradient fill.",
+      "usage": "With the ribbon active, the Hatch Creation contextual tab is displayed. With the ribbon off, HPDLGMODE controls whether the Hatch and Gradient dialog or command options are used; -HATCH exposes command-line options.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-27C104F2-B687-4025-B50B-A58E37329832.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:saveas",
+      "kind": "command",
+      "canonicalName": "SAVEAS",
+      "summary": "Saves a copy of the current drawing under a new file name.",
+      "usage": "When FILEDIA is 0, command prompts replace the dialog. File format options include DWG release, DWS, DXF, and DWT; DXF prompts include precision, binary/ASCII, object selection, preview, and version.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E2CEA3F2-43CA-41D0-A2C6-BACF2229715A.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:breakatpoint",
+      "kind": "command",
+      "canonicalName": "BREAKATPOINT",
+      "summary": "Breaks an open 2D object into two objects at a specified point.",
+      "usage": "An off-object point is projected onto the object. Supported objects include lines, arcs, and open polylines; closed objects such as circles cannot be broken at a single point.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E0439DE0-B2C3-4233-BB4D-5A574A00694B.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:dwghistory",
+      "kind": "command",
+      "canonicalName": "DWGHISTORY",
+      "summary": "Opens Drawing History and lists previously saved versions maintained by a supported cloud storage provider.",
+      "usage": "The AutoCAD 2021 Help page lists Dropbox, Box, and Microsoft OneDrive as supported providers.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-71D767DF-68B7-4923-92B0-069C0ADE6A5D.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:-insertcontent",
+      "kind": "command",
+      "canonicalName": "-INSERTCONTENT",
+      "summary": "Inserts a drawing or block into the current drawing.",
+      "usage": "Prompts include external file path, block name, insertion point, scale, basepoint, rotation, Explode, and Repeat.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B5D64510-561E-4FA9-8AD6-625445CCD81F.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:-pagesetup",
+      "kind": "command",
+      "canonicalName": "-PAGESETUP",
+      "summary": "Modifies current page-layout settings from the command line.",
+      "usage": "Prompts cover output device, paper size and units, orientation, plot area, scale, offset, plot styles, lineweights, and shade plot.",
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-8BCC8A24-E396-4FFB-BA91-10D8DCB3359E.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021"
+      }
+    }
+  ],
+  "sourcePolicy": "Only individually verified Autodesk 2021 command pages are included. This is not the complete 722-command inventory."
+}
