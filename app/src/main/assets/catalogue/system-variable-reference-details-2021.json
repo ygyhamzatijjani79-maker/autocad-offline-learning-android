@@ -6,7 +6,7 @@
     "product": "AutoCAD",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 15 variables verified from official 2021 Help pages"
+    "coverageStatus": "partial; 17 variables verified from official 2021 Help pages"
   },
   "records": [
     {
@@ -427,6 +427,99 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "system-variable:autocad:windows:surfaceassociativity",
+      "kind": "system-variable",
+      "canonicalName": "SURFACEASSOCIATIVITY",
+      "description": "Controls whether surfaces maintain a relationship with the objects from which they were created.",
+      "type": "Integer",
+      "initialValue": "1",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "Surfaces are created with no associativity to other surfaces."
+        },
+        {
+          "value": "1",
+          "description": "Surfaces are created with associativity to other surfaces."
+        }
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-85627C06-46E2-4F94-B26D-37690199F350.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "When set to 1, DELOBJ is ignored and defining geometry is retained when an associative surface is created."
+      }
+    },
+    {
+      "id": "system-variable:autocad:windows:delobj",
+      "kind": "system-variable",
+      "canonicalName": "DELOBJ",
+      "description": "Controls whether geometry used to create other objects is retained or deleted.",
+      "type": "Integer",
+      "initialValue": "3",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "Retains all defining geometry."
+        },
+        {
+          "value": "1",
+          "description": "Deletes profile curves and certain defining geometry for conversion commands."
+        },
+        {
+          "value": "2",
+          "description": "Deletes all defining geometry, including sweep/loft paths and guide curves."
+        },
+        {
+          "value": "3",
+          "description": "Deletes defining geometry under the documented solid/surface and conversion conditions."
+        },
+        {
+          "value": "-1 to -3",
+          "description": "Displays prompts for deleting defining geometry; exact behavior differs by value and command."
+        }
+      ],
+      "scope": {
+        "product": [
+          "AutoCAD",
+          "AutoCAD LT"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENG/AutoCAD-Core/files/GUID-CB64587F-611E-441E-AB07-14B415BF535F.htm"
+      ],
+      "verification": {
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "Autodesk documents different capabilities for AutoCAD-based products and AutoCAD LT. For AutoCAD, SURFACEASSOCIATIVITY=1 overrides DELOBJ. LT has a narrower description focused on spline-fit polyline/spline conversion."
       }
     }
   ],
