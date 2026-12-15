@@ -143,3 +143,10 @@ The AutoCAD 2021 Developer Help landing page confirms separate reference section
 ## Source availability limitation
 
 The current branch contains the structural CUIX audit and normalized alias/system-variable/CLI name indexes, but the original `acad.CUIX`, `acad.pgp`, and `default.svf` source binaries/text are not present as independently readable files in the current repository working set. Detailed CUIX macro/control records must be generated from the original CUIX package, not reconstructed from aggregate counts. Profile-specific SVF values must not be presented as universal defaults.
+
+
+### Additional 2021 command and shortcut enrichment
+
+- `command-reference-details-2021.json` now contains 14 individually verified command records, including LAYER. It remains a partial detail set against the 722-name command index.
+- `shortcut-reference-2021.json` contains 5 common shortcut examples checked against Autodesk's 2021 Help. The CUIX audit counts 42 unique accelerator bindings; the 5 examples are not represented as the full accelerator inventory.
+- No shortcut binding has been inferred from command aliases. PGP aliases and CUIx keyboard shortcuts remain distinct categories.
