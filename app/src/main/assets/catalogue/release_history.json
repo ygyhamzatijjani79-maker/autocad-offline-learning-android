@@ -610,7 +610,8 @@
         "GEOMETRYCLEANUPSTATE",
         "GEOMETRYCLEANUPZOOMPAN",
         "LAYOUTSPATIALFILTERS",
-        "PUSHTOFORMASTATE"
+        "PUSHTOFORMASTATE",
+        "CHECKOUTSUPPORT"
       ],
       "updated": [
         {
@@ -680,10 +681,18 @@
       ],
       "pointUpdates": [
         {
-          "version": "2027.1.1",
-          "commands": [],
+          "version": "2027.1",
           "systemVariables": [
             "CHECKOUTSUPPORT"
+          ]
+        },
+        {
+          "version": "2027.1.1",
+          "commands": [
+            "CHECKOUT (AutoCAD LT availability)"
+          ],
+          "systemVariables": [
+            "CHECKOUTSUPPORT (AutoCAD LT availability)"
           ]
         }
       ],
@@ -742,6 +751,10 @@
         {
           "name": "CHECKOUT",
           "availability": "Introduced for AutoCAD in 2027; now also available in AutoCAD LT 2027.1.1."
+        },
+        {
+          "name": "CHECKOUTSUPPORT",
+          "availability": "Introduced for AutoCAD in 2027.1; now also available in AutoCAD LT 2027.1.1."
         }
       ]
     }
