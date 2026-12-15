@@ -84,3 +84,58 @@ Checked 2026-12-15. This is a verified starter extraction, **not yet the full it
 - Updated commands/system variables: https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58
 - Obsolete commands/system variables: https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm
 - About changes from AutoCAD 2013 through 2027: https://help.autodesk.com/view/OARX/2027/ENU/?guid=GUID-1B228E5E-AD48-4CE9-B844-9D2406C60AC6
+
+
+## Expanded AutoCAD 2027 new/updated reference extraction
+
+The following rows were transcribed from Autodesk's consolidated 2027 reference pages on 2026-12-15. Release/update headings and AutoCAD vs AutoCAD LT applicability are retained. This section expands the starter list; it does not make the 2021–2027 index exhaustive.
+
+### New commands and system variables — 2027
+
+| Release heading | Item | Type | AutoCAD | AutoCAD LT | Autodesk-documented purpose |
+|---|---|---|---:|---:|---|
+| 2027 | CHECKOUT | Command | Yes | No | Checks out and modifies selected geometry in the Trace workspace. |
+| 2027 | GEOMETRYCLEANUPCLOSE | Command | Yes | Yes | Closes the Geometry Cleanup palette. |
+| 2027 | GEOMETRYCLEANUPOPEN | Command | Yes | Yes | Opens Geometry Cleanup to review potential gap, overshoot, undershoot, and angular errors. |
+| 2027 | GEOMETRYERRORREVIEWCLOSE | Command | Yes | Yes | Closes the Geometry Cleanup review window. |
+| 2027 | PUSHTOFORMACLOSE | Command | Yes | Yes | Closes the Push to Forma Data Management palette. |
+| 2027 | PUSHTOFORMAOPEN | Command | Yes | Yes | Opens Push to Forma Data Management to upload selected layouts as PDFs. |
+| 2027 | CHECKOUTDISPLAYMODE | System variable | Yes | Yes | Controls visibility of checked-out objects in Trace and the drawing. |
+| 2027 | CHECKOUTFADECTL | System variable | Yes | Yes | Controls fading when TRACEMODE is inactive. |
+| 2027 | GEOMETRYCLEANUPSTATE | System variable | Yes | Yes | Reports whether Geometry Cleanup is open or closed. |
+| 2027 | GEOMETRYCLEANUPZOOMPAN | System variable | Yes | Yes | Controls automatic zooming to highlighted instances from the Geometry Cleanup tree. |
+| 2027 | LAYOUTSPATIALFILTERS | System variable | Yes | Yes | Controls skipping regeneration of entities outside all viewports when switching layout tabs. |
+| 2027 | PUSHTOFORMASTATE | System variable | Yes | Yes | Reports whether the Push to Forma Data Management palette is open or closed. |
+| 2027.1 | CHECKOUTSUPPORT | System variable | Yes | No | Reports whether CHECKOUT and the Check Out feature are available. |
+| 2027.1.1 | CHECKOUT | Command availability update | Yes | Yes | CHECKOUT becomes available in AutoCAD LT. |
+| 2027.1.1 | CHECKOUTSUPPORT | System variable availability update | Yes | Yes | CHECKOUTSUPPORT becomes available in AutoCAD LT. |
+
+### Updated commands and system variables — 2027
+
+| Release heading | Item | Type | AutoCAD | AutoCAD LT | How Autodesk says it changed |
+|---|---|---|---:|---:|---|
+| 2027.1 | ARRAYEDIT | Command | Yes | Yes | In-place associative-array editing no longer switches visual style from 2D Wireframe to Wireframe (Fast). |
+| 2027.1 | ASSISTANTOPEN | Command | Yes | Yes | Assistant functionality enhanced; personalized recommendations added. |
+| 2027.1 | ATTDEF | Command | Yes | Yes | Ctrl+A in the Default text box selects all text. |
+| 2027.1 | ATTEDIT | Command | Yes | Yes | Ctrl+A in a Value text box selects all text. |
+| 2027.1 | CHECKOUT | Command | Yes | No | General usability enhancements. |
+| 2027.1 | EATTEDIT | Command | Yes | Yes | Ctrl+A in a Value text box selects all text. |
+| 2027.1 | EXTERNALREFERENCES | Command | Yes | Yes | Paths of missing DREF references can be updated; DREF support is Civil 3D only. |
+| 2027.1 | OPTIONS | Command | Yes | Yes | Trusted paths are searched recursively for Connected Support files. |
+| 2027.1 | SAVEAS | Command | Yes | Yes | Performs a full save rather than an incremental save. |
+| 2027.1 | SHEETSET | Command | Yes | Yes | Multiple sheets can be selected and common properties edited. |
+| 2027 | BAUTHORPALETTE | Command | Yes | Yes | Authoring palettes can load from an Autodesk project for a project-aware drawing. |
+| 2027 | CUI | Command | Yes | Yes | Partial customization (CUIX) files can load from an Autodesk project. |
+| 2027 | CUSTOMIZE | Command | Yes | Yes | Adds a Current Project placeholder palette for palettes loaded through Connected Support Files. |
+| 2027 | EXPORT | Command | Yes | Yes | No longer exports EPS/PS; Autodesk recommends configuring a PC3 and using PLOT. |
+| 2027 | EXTERNALREFERENCES | Command | Yes | Yes | Adds support for connected external reference drawings and updating missing reference paths. |
+| 2027 | OPTIONS | Command | Yes | Yes | Tool Palette, Authoring Palette, and Customization Files paths become project-aware. |
+| 2027 | TOOLPALETTES | Command | Yes | Yes | Tool palettes can load from an Autodesk project for a project-aware drawing. |
+| 2027 | FASTSHADEDMODE | System variable | Yes | No | Realistic visual style is supported in Fast Shaded mode. |
+
+The two tables intentionally preserve repeated command names when Autodesk documents a separate release/update event. They are change records, not additional unique command definitions.
+
+### Source pages for this extraction
+
+- New commands/system variables: https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm
+- Updated commands/system variables: https://help.autodesk.com/view/ACD/2027/ENU/?guid=GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58
