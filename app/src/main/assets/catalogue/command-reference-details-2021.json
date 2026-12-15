@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 31 individually verified Autodesk 2021 command pages; not a full inventory"
+    "coverageStatus": "partial; 32 individually verified Autodesk 2021 command pages; not a full inventory"
   },
   "records": [
     {
@@ -906,6 +906,34 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "The 2021 command page explicitly documents the Select point cloud prompt and Save, Restore, Delete, and ? options, including comma-separated deletion names and * to delete all saved states."
+      }
+    },
+    {
+      "id": "command:autocad:windows:stretch",
+      "kind": "command",
+      "canonicalName": "STRETCH",
+      "summary": "Stretches portions of objects selected with a crossing window or crossing polygon.",
+      "usage": "Use a crossing selection so that only the vertices and endpoints inside the selection are displaced. Fully enclosed objects and individually selected objects are moved instead of stretched. Specify a base point and second point, or enter a displacement. Circles, ellipses, blocks, and certain other object types cannot be stretched; the command does not modify 3D solids or polyline width, tangent, or curve-fitting information.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-F000A502-D39E-4D31-A8E2-4A626473FB72.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 official command reference",
+        "status": "verified",
+        "notes": "2021 Core page documents crossing selection behavior, vertices/endpoints, move-vs-stretch behavior, unsupported objects, and displacement prompts."
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
       }
     }
   ],
