@@ -243,9 +243,9 @@
     },
     {
       "path": "app/src/main/assets/catalogue/command-reference-details-2021.json",
-      "records": 20,
+      "records": 22,
       "kind": "individually verified command reference subset",
-      "coverage": "partial; not a full inventory"
+      "coverage": "partial; 22 individually verified Autodesk 2021 command pages, not a full inventory"
     },
     {
       "path": "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
@@ -269,7 +269,7 @@
   "baselineCompletionStatus": {
     "commands": {
       "indexedNames": 722,
-      "detailedOfficialPages": 20,
+      "detailedOfficialPages": 22,
       "status": "partial"
     },
     "systemVariables": {
