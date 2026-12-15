@@ -13,19 +13,21 @@
     "New-in-2021 and New-in-2021.1 entries are recorded as baseline introductions.",
     "Repeated names across 2021 and 2021.1 headings are retained as separate change events.",
     "Autodesk lists no commands or system variables as obsolete in AutoCAD 2021.",
-    "Descriptions and change notes are concise paraphrases of Autodesk's official tables."
+    "Descriptions and change notes are concise paraphrases of Autodesk's official tables.",
+    "Descriptions for BREAKATPOINT, DWGHISTORY, -INSERTCONTENT, and -PAGESETUP were checked against individual Autodesk 2021 command pages; other new-item descriptions retain the official release summary text."
   ],
   "sources": {
     "new": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm",
     "updated": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-4FEBA606-95E0-4DC4-A116-257ED86DCD58.htm",
-    "obsolete": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm"
+    "obsolete": "https://help.autodesk.com/cloudhelp/2024/ENU/AutoCAD-Core/files/GUID-5647ACE3-412E-48A6-8C1B-6B0EE09F5E3F.htm",
+    "commandDetails2021": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
   },
   "newOrAvailabilityChanges": [
     {
       "releaseHeading": "2021",
       "name": "BREAKATPOINT",
       "kind": "command",
-      "description": "Breaks a selected object into two objects at a specified point.",
+      "description": "Breaks an open 2D object into two objects at a specified point. Valid objects include lines, arcs, and open polylines; closed objects such as circles cannot be broken at a single point.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -37,7 +39,7 @@
       "releaseHeading": "2021",
       "name": "DWGHISTORY",
       "kind": "command",
-      "description": "Opens Drawing History for supported cloud-stored drawings.",
+      "description": "Opens Drawing History and lists previously saved versions maintained by a supported cloud storage provider. Autodesk's 2021 page lists Dropbox, Box, and Microsoft OneDrive.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -61,7 +63,7 @@
       "releaseHeading": "2021",
       "name": "-INSERTCONTENT",
       "kind": "command",
-      "description": "Command-line command for inserting a drawing or block.",
+      "description": "Inserts an external drawing or block into the current drawing using command-line prompts for external file path, block name, insertion point, scale, basepoint, rotation, Explode, and Repeat.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -85,7 +87,7 @@
       "releaseHeading": "2021",
       "name": "-PAGESETUP",
       "kind": "command",
-      "description": "Command-line PAGESETUP variant for scripts and customization.",
+      "description": "Modifies current page-layout settings from the command line, including output device, paper size and units, orientation, plot area, scale, offset, plot styles, lineweights, and shade plot settings.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -109,7 +111,7 @@
       "releaseHeading": "2021",
       "name": "XCOMPARE",
       "kind": "command",
-      "description": "Compares an attached external reference with its latest referenced drawing state.",
+      "description": "Compares an attached xref with the latest state of its referenced drawing file and highlights differences with color within revision clouds.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -121,7 +123,7 @@
       "releaseHeading": "2021",
       "name": "XCOMPARECLOSE",
       "kind": "command",
-      "description": "Closes the Xref Compare toolbar and ends comparison.",
+      "description": "Closes the Xref Compare toolbar and ends the comparison.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -133,7 +135,7 @@
       "releaseHeading": "2021",
       "name": "XCOMPARERCNEXT",
       "kind": "command",
-      "description": "Moves to the next change set in Xref Compare results.",
+      "description": "Zooms to the next change set of the xref comparison result.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
@@ -145,7 +147,7 @@
       "releaseHeading": "2021",
       "name": "XCOMPARERCPREV",
       "kind": "command",
-      "description": "Moves to the previous change set in Xref Compare results.",
+      "description": "Zooms to the previous change set of the xref comparison result.",
       "applicability": {
         "autoCAD": true,
         "autoCADLT": true
