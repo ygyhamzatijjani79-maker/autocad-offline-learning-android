@@ -84,5 +84,21 @@
     "Attach official Autodesk source references to verified explanations.",
     "Mark unavailable or uncertain details as not verified rather than inventing them."
   ],
-  "lastUpdated": "2026-12-16"
+  "lastUpdated": "2026-12-16",
+  "consolidatedWorkingJson": {
+    "path": "docs/master-data-workspace/autocad-2021-master-library-working.json",
+    "status": "created-intermediate-not-final",
+    "contents": {
+      "uniqueCommandNames": 722,
+      "commandReferenceRecords": 726,
+      "individuallyLearnerVerifiedCommandRecords": 3,
+      "uniqueSystemVariableNames": 847,
+      "systemVariableReferenceRecords": 847,
+      "pgpAliasRecords": 400,
+      "externalCommandDefinitions": 9,
+      "multilineStyleRecords": 1,
+      "cuixElementTypeFamilies": 112
+    },
+    "note": "This is a consolidated working JSON for inspection and integration planning. It is not the final researched library. Existing source-indexed and summary-only entries remain explicitly unverified; continue official Autodesk research before final delivery."
+  }
 }
