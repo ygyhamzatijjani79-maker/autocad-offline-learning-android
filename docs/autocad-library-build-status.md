@@ -291,3 +291,15 @@ Expanded `system-variable-reference-details-2021.json` from the previously docum
 ### Complete AutoCAD 2021 command-name index import (2026-12-16)
 
 Expanded `command-reference-details-2021.json` to cover all **722 names** in the supplied `acad.CUIX` Windows CLI command index, retaining the existing 145 reference entries and adding 581 source-indexed records, for 726 total reference records including 4 legacy entries outside the current index in one bulk import. New records are categorized for offline search (3D modeling, annotation, layers/properties, blocks/references, drafting/measurement, view/UCS, file/plot, visualization, selection, and general commands). Individually checked Help pages and concise summaries remain separately marked; newly indexed entries are not represented as page-verified or as necessarily standalone native commands. The manifest now records complete command-index name coverage. No UI, logo, Android source, main branch, or APK was changed.
+
+
+## Source files reopened and re-imported (2026-12-16)
+
+The user re-uploaded `default.svf` and `autocard learning app_024233.zip`. The ZIP contains `acad.CUIX`, `acad.mln`, and `acad.pgp`. All four source files were opened and parsed again in this turn.
+
+- `default.svf`: all 847 captured name/value records are now stored in five TSV catalogue assets. Nine user-profile filesystem paths were redacted. The values are from one captured profile and must not be presented as universal defaults.
+- `acad.pgp`: all 401 raw alias mappings and all 9 external command definitions are stored in two TSV source-extraction assets. This preserves the repeated CP mapping and both DDUCS targets; the normalized alias catalogue contains 400 unique mappings across 399 alias names.
+- `acad.mln`: one STANDARD MLSTYLE record with 13 group-code/value pairs; existing catalogue record now includes MLSTYLE usage guidance.
+- `acad.CUIX`: all 17 XML parts were scanned; the package contains 49,348 XML element occurrences across 112 distinct element types. Exact tag counts and all 17 part names are in `cuix-element-type-census-2021.json`. The previously selected 34-family inventory remains 7,397 normalized unique typed records. The full 49,348 individual node payloads have not yet been imported as searchable app catalogue records; do not call the CUIX import complete until that is done.
+
+Detailed ledger: `docs/autocad-2021-source-import-ledger.md`.
