@@ -66,5 +66,16 @@
       "flags": 1,
       "prompt": ""
     }
-  ]
+  ],
+  "usage": {
+    "purpose": "External PGP commands launch Windows shell commands or applications while AutoCAD is running. They are distinct from AutoCAD command aliases.",
+    "flagBits": {
+      "1": "Do not wait for the launched application to finish",
+      "2": "Run minimized",
+      "4": "Run hidden",
+      "8": "Quote the argument string"
+    },
+    "flagNotes": "Bits 2 and 4 are mutually exclusive; if both are specified, bit 2 takes precedence. The supplied PGP explains these flag definitions.",
+    "officialHelp": "https://help.autodesk.com/cloudhelp/2020/ENU/AutoCAD-Customization/files/GUID-4CE44766-E856-47D4-93E6-D45A3EC6749B.htm"
+  }
 }
