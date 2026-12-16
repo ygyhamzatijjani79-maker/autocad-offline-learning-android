@@ -389,7 +389,11 @@
         "name": "CP",
         "target": "COPY"
       },
-      "qualification": "Aliases are command-prompt abbreviations. External commands are separate Windows shell-launch definitions."
+      "qualification": "Aliases are command-prompt abbreviations. External commands are separate Windows shell-launch definitions.",
+      "extractionParts": [
+        "pgp-source-extraction-2021-part-01.tsv",
+        "pgp-source-extraction-2021-part-02.tsv"
+      ]
     },
     "mlnSourceAudit": {
       "records": 1,
