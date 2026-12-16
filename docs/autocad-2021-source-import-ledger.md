@@ -76,3 +76,13 @@ https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-F6B59910-41
 3. Wire the completed catalogue into the app's category/search interface only after the data library is complete and verified.
 
 No UI, logo, Android source, APK or `main` branch was changed by this import.
+
+
+## 5. CUIX record-index import progress (updated 2026-12-16)
+
+Two complete XML-part record indexes have now been committed under `app/src/main/assets/catalogue/cuix-record-index/`:
+
+- `Header.json` — 16 source XML nodes across 11 element types. Preserves the CUIx file version/header, tooltip content-source references and five referenced partial CUIx filenames.
+- `QuickAccessToolbarRoot.json` — 22 source XML nodes across five element types. Preserves the Quick Access Toolbar definition and its nine standard items (New, Open, Save, Save As, Open from Web/Mobile, Save to Web/Mobile, Plot, Undo and Redo) with their source IDs and revision metadata.
+
+Both files were read back from the target branch after commit. The complete local extraction contains 17 XML-part indexes and 49,348 nodes; the remaining 15 part indexes are **not yet committed**. The two committed indexes are catalogue assets only: the current `index.html` does not yet load the new JSON assets, so this step does not claim that the Android search UI exposes them. No UI or Android source was changed.
