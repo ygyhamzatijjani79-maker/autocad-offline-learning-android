@@ -16,7 +16,7 @@
   "summary": {
     "uniqueCommandNames": 722,
     "commandReferenceRecords": 726,
-    "commandsWithIndividualLearnerVerifiedRecords": 16,
+    "commandsWithIndividualLearnerVerifiedRecords": 18,
     "uniqueSystemVariableNames": 847,
     "systemVariableReferenceRecords": 847,
     "pgpAliasMappings": 400,
@@ -9662,7 +9662,79 @@
             "release": "2021"
           }
         }
-      ]
+      ],
+      "learnerVerifiedRecord": {
+        "id": "command:autocad:windows:hatch",
+        "canonicalName": "HATCH",
+        "kind": "command",
+        "summary": "Fills an enclosed area or selected objects with a hatch pattern, solid fill or gradient.",
+        "purpose": "Use HATCH to show material or surface conventions in architectural drawings, such as concrete, earth, masonry or floor finishes.",
+        "howToUse": [
+          "Type HATCH and press Enter.",
+          "Choose Pick Internal Point and click inside a closed boundary, or choose Select Objects to select boundary geometry.",
+          "Choose the required pattern, solid fill or gradient and adjust its settings in the Hatch Creation tab or dialog.",
+          "Confirm the hatch and inspect the result for gaps or unintended islands."
+        ],
+        "promptsAndOptions": [
+          {
+            "name": "Pick Internal Point",
+            "behavior": "Finds a boundary from existing objects enclosing the selected point."
+          },
+          {
+            "name": "Select Objects",
+            "behavior": "Uses selected objects that form an enclosed boundary."
+          },
+          {
+            "name": "-HATCH",
+            "behavior": "Runs a command-line version that exposes prompt options."
+          },
+          {
+            "name": "Remove Boundaries",
+            "behavior": "In the Hatch and Gradient dialog, removes hatch patterns added during the active command."
+          },
+          {
+            "name": "Add Boundaries",
+            "behavior": "Returns from Remove Boundaries mode so hatch patterns can be added again."
+          },
+          {
+            "name": "Undo",
+            "behavior": "Removes the last hatch pattern inserted during the current HATCH command."
+          },
+          {
+            "name": "Settings",
+            "behavior": "Opens the Hatch and Gradient dialog box for changing settings."
+          }
+        ],
+        "practicalExample": "Select a closed floor area and apply a suitable predefined hatch pattern to distinguish the floor finish from surrounding spaces.",
+        "importantNotes": [
+          "A closed boundary is important; small gaps can prevent a hatch boundary from being detected.",
+          "HPMAXLINES limits hatch-line creation to protect performance; HPLINETYPE and OSOPTIONS also affect hatch behavior.",
+          "With the ribbon active, the Hatch Creation contextual tab is shown; when the ribbon is off, the dialog behavior is affected by HPDLGMODE."
+        ],
+        "aliases": [
+          "BH",
+          "H"
+        ],
+        "relatedCommands": [
+          "BOUNDARY",
+          "GRADIENT",
+          "HATCHEDIT"
+        ],
+        "scope": {
+          "product": "AutoCAD",
+          "platform": "Windows desktop",
+          "release": "2021"
+        },
+        "sourceRefs": [
+          "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-27C104F2-B687-4025-B50B-A58E37329832.htm",
+          "source:autocad-2021-pgp"
+        ],
+        "verification": {
+          "status": "verified",
+          "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+          "notes": "Individual Autodesk AutoCAD 2021 command reference page opened and checked; PGP alias cross-checked against supplied 2021 Windows alias reference."
+        }
+      }
     },
     {
       "canonicalName": "HATCHEDIT",
@@ -15479,7 +15551,74 @@
             "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
           }
         }
-      ]
+      ],
+      "learnerVerifiedRecord": {
+        "id": "command:autocad:windows:pedit",
+        "canonicalName": "PEDIT",
+        "kind": "command",
+        "summary": "Edits polylines and converts or joins other objects into polylines.",
+        "purpose": "Use PEDIT to join connected segments, convert lines and arcs into a polyline, or edit polyline geometry.",
+        "howToUse": [
+          "Type PEDIT and press Enter.",
+          "Select a polyline; if you select a line, arc or spline, confirm whether it should be converted to a polyline.",
+          "Choose the required editing option, such as Join or Width, as offered by the selected object and current prompt.",
+          "Select additional objects when using Multiple, then finish the command."
+        ],
+        "promptsAndOptions": [
+          {
+            "name": "Select polyline",
+            "behavior": "Selects a single polyline to edit."
+          },
+          {
+            "name": "Convert non-polyline object",
+            "behavior": "When a line, arc or spline is selected, prompts whether to convert it to a polyline; PEDITACCEPT can suppress this prompt."
+          },
+          {
+            "name": "Precision",
+            "behavior": "For spline-to-polyline conversion, sets fit precision from 0 to 99; higher values may reduce performance."
+          },
+          {
+            "name": "Multiple",
+            "behavior": "Allows multiple objects to be selected and converted or edited together."
+          },
+          {
+            "name": "Join",
+            "behavior": "Joins eligible connected linework into a polyline."
+          },
+          {
+            "name": "Width",
+            "behavior": "Changes the width of the polyline."
+          }
+        ],
+        "practicalExample": "If a room boundary consists of separate connected line segments, use PEDIT, choose one segment, convert it to a polyline if prompted, then use Join to combine the connected segments.",
+        "importantNotes": [
+          "PLINECONVERTMODE controls whether converted polylines use linear or arc segments.",
+          "PEDITACCEPT=1 suppresses the conversion confirmation prompt.",
+          "DELOBJ controls whether original geometry is retained or removed during relevant conversions."
+        ],
+        "aliases": [
+          "PE"
+        ],
+        "relatedCommands": [
+          "PLINE",
+          "EXPLODE",
+          "JOIN"
+        ],
+        "scope": {
+          "product": "AutoCAD",
+          "platform": "Windows desktop",
+          "release": "2021"
+        },
+        "sourceRefs": [
+          "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-0C422AA9-23DD-4650-AD66-68E9D7989E3F.htm",
+          "source:autocad-2021-pgp"
+        ],
+        "verification": {
+          "status": "verified",
+          "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+          "notes": "Individual Autodesk AutoCAD 2021 command reference page opened and checked; PGP alias cross-checked against supplied 2021 Windows alias reference."
+        }
+      }
     },
     {
       "canonicalName": "PER",
