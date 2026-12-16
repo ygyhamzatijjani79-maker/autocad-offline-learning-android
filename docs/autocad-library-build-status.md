@@ -258,3 +258,12 @@ Added the `STRETCH` command as an individually verified Windows desktop AutoCAD 
 Imported 13 additional command records together in one batch, each linked to its individual Autodesk AutoCAD 2021 command page: ATTEDIT, DIMDIAMETER, DIMLINEAR, SUBTRACT, INSERT, SLICE, AREA, OVERKILL, AUDIT, INTERSECT, CYLINDER, EXPORT, and UNION. Each record includes a concise purpose, supported workflow/options where documented, Windows desktop scope, release verification, and source URL.
 
 The detailed command-reference dataset now contains **45 / 722** individually verified command records. Manifest counters and imported-file metadata were synchronized. This is still a verified subset, not the requested 300-command target or a complete command reference. No app UI, logo, Android source, main branch, or APK was changed.
+
+
+### Bulk AutoCAD 2021 command-reference batch (2026-12-16)
+
+Imported **50 new command entries in one batch**: ALIGN, 3DALIGN, BEDIT, ARRAYPATH, ARRAYPOLAR, ARRAYRECT, ATTDEF, ATTSYNC, BLOCK, BLOCKSPALETTE, BCLOSE, BSAVE, BATTMAN, BACTION, BACTIONBAR, BACTIONTOOL, BCPARAMETER, BPARAMETER, BVSTATE, BVHIDE, BVSHOW, COPY, COPYBASE, COPYCLIP, PASTECLIP, PASTEBLOCK, PASTEORIG, DIMANGULAR, DIMARC, DIMBASELINE, DIMCONTINUE, DIMRADIUS, DIMALIGNED, DIMORDINATE, DIMCENTER, DIST, ID, LIST, MATCHPROP, MIRROR, MOVE, ROTATE, SCALE, FILLET, BOUNDARY, MTEXT, TEXT, TABLE, ZOOM, PROPERTIES. All 50 names were checked against the supplied AutoCAD 2021 Windows CUIX CLI command-name index and were not duplicates of the previous reference records.
+
+Verification is deliberately tiered: 3 records (ALIGN, 3DALIGN, BEDIT) have individually checked Autodesk AutoCAD 2021 command pages; the other 47 are clearly marked as index-backed catalogue summaries linked to relevant official 2021 Help topic pages. They are useful concise reference entries, but are **not** counted as individually verified full command pages. The dataset now has 95 entries total: 34 individually verified pages and 47 index-backed summaries.
+
+Manifest metadata was updated separately so the 47 summary records are not misrepresented as individually verified official command pages. The app UI, logo, Android source, main branch, and APK remain unchanged.
