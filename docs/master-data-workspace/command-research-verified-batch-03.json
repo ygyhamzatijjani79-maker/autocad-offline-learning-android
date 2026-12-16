@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 command research — verified batch 03",
+  "baseline": {
+    "product": "AutoCAD",
+    "release": "2021",
+    "platform": "Windows desktop"
+  },
+  "verifiedOn": "2026-12-16",
+  "method": "Individual Autodesk AutoCAD 2021 Help command reference pages opened and checked. Alias mappings cross-checked against the supplied PGP-derived AutoCAD 2021 alias reference.",
+  "records": [
+    {
+      "id": "command:autocad:windows:pline",
+      "canonicalName": "PLINE",
+      "kind": "command",
+      "summary": "Creates a single 2D polyline made from connected line and arc segments.",
+      "purpose": "Use PLINE when a series of connected segments should remain one editable object, such as a room outline, site boundary or wall centreline.",
+      "howToUse": [
+        "Type PLINE (or its verified alias if present) and press Enter.",
+        "Specify the start point.",
+        "Specify successive points for straight segments. Enter A to switch to arc segments when needed.",
+        "Use Close to connect the last point to the first, or press Enter to finish the open polyline."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Close",
+          "behavior": "Connects the first and last segments to create a closed polyline."
+        },
+        {
+          "name": "Halfwidth",
+          "behavior": "Sets half the width measured from the centre of a wide segment to one edge."
+        },
+        {
+          "name": "Width",
+          "behavior": "Sets the width of the next segment; starting and ending widths affect subsequent segments as documented."
+        },
+        {
+          "name": "Undo",
+          "behavior": "Removes the most recently added segment."
+        },
+        {
+          "name": "Arc",
+          "behavior": "Switches to arc-segment creation."
+        },
+        {
+          "name": "Length",
+          "behavior": "Creates a segment of a specified length at the previous segment's angle; after an arc it is tangent to that arc."
+        },
+        {
+          "name": "Endpoint of arc",
+          "behavior": "Completes an arc segment tangent to the previous segment."
+        },
+        {
+          "name": "Angle / Center / Direction / Radius / Second pt",
+          "behavior": "Define arc geometry using the included angle, centre, tangent direction, radius or second point."
+        }
+      ],
+      "practicalExample": "Draw the perimeter of a simple room using successive corner points, then choose Close so the perimeter becomes one closed polyline.",
+      "importantNotes": [
+        "PLINE differs from LINE: a polyline's connected segments are one object, whereas LINE creates separate line objects.",
+        "PLINEGEN controls whether linetype patterns continue through polyline vertices; changing it does not retroactively change existing polylines."
+      ],
+      "aliases": [
+        "PL"
+      ],
+      "relatedCommands": [
+        "LINE",
+        "ARC",
+        "PEDIT"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-11883C70-6435-4F80-8FB4-F6E933B8FD94.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:rectang",
+      "canonicalName": "RECTANG",
+      "kind": "command",
+      "summary": "Creates a closed rectangular polyline.",
+      "purpose": "Use RECTANG to create a rectangular outline by opposite corners, area, dimensions or a rotated orientation.",
+      "howToUse": [
+        "Type RECTANG and press Enter.",
+        "Specify the first corner point.",
+        "Specify the opposite corner point, or choose Dimensions, Area or Rotation to define the rectangle numerically.",
+        "Use Chamfer, Elevation, Fillet, Thickness or Width when the rectangle needs those properties."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Other Corner Point",
+          "behavior": "Defines the rectangle from two diagonally opposite corners."
+        },
+        {
+          "name": "Area",
+          "behavior": "Creates the rectangle from its area and either length or width; chamfers/fillets affect the resulting area."
+        },
+        {
+          "name": "Dimensions",
+          "behavior": "Creates the rectangle from length and width."
+        },
+        {
+          "name": "Rotation",
+          "behavior": "Sets the rectangle's rotation angle."
+        },
+        {
+          "name": "Chamfer",
+          "behavior": "Sets the chamfer distances at the corners."
+        },
+        {
+          "name": "Elevation",
+          "behavior": "Sets the Z value; the value remains the active drawing default until changed."
+        },
+        {
+          "name": "Fillet",
+          "behavior": "Sets the corner fillet radius."
+        },
+        {
+          "name": "Thickness",
+          "behavior": "Sets the apparent extrusion distance of the rectangle sides; the value remains the active drawing default until changed."
+        },
+        {
+          "name": "Width",
+          "behavior": "Sets the polyline width."
+        }
+      ],
+      "practicalExample": "Create a 6000 × 4000 mm room outline by choosing Dimensions, entering the length and width, then placing the rectangle in the drawing.",
+      "importantNotes": [
+        "RECTANG creates a closed polyline, not four independent LINE objects.",
+        "Check the active drawing units before entering dimensions."
+      ],
+      "aliases": [
+        "REC",
+        "RECTANGLE"
+      ],
+      "relatedCommands": [
+        "PLINE",
+        "LINE",
+        "CHAMFER",
+        "FILLET"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-188B2DDA-6CD8-4D37-BF26-E6CF27C34C75.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:arc",
+      "canonicalName": "ARC",
+      "kind": "command",
+      "summary": "Creates an arc using combinations of start point, endpoint, centre, radius, angle, chord length and direction.",
+      "purpose": "Use ARC to draw curved portions of plans and details, such as door swings, curved walls or landscape features.",
+      "howToUse": [
+        "Type ARC and press Enter.",
+        "Choose a construction method, such as Start–Second–End or Center–Start–End.",
+        "Supply the requested points or values for that method.",
+        "Press Enter to finish if the chosen construction path permits further arcs."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Start point / Second point / End point",
+          "behavior": "Creates an arc through three points on its circumference."
+        },
+        {
+          "name": "Center",
+          "behavior": "Starts by specifying the centre of the circle of which the arc is a part."
+        },
+        {
+          "name": "Angle",
+          "behavior": "Sets the included angle; a negative angle creates a clockwise arc."
+        },
+        {
+          "name": "Chord length",
+          "behavior": "Chooses a minor or major arc based on the straight-line chord; positive creates a minor arc and negative a major arc."
+        },
+        {
+          "name": "Direction",
+          "behavior": "Sets the tangent direction at the start point."
+        },
+        {
+          "name": "Radius",
+          "behavior": "Sets the radius; a negative radius creates the major arc in the documented method."
+        },
+        {
+          "name": "Tangent to last object",
+          "behavior": "Pressing Enter at the initial prompt uses the endpoint of the last line, arc or polyline and creates a tangent continuation."
+        }
+      ],
+      "practicalExample": "For a door swing, choose a centre-based arc method, use the hinge point as the centre, set the start point at the closed-door edge and define the required endpoint.",
+      "importantNotes": [
+        "Arcs are drawn counterclockwise by default; negative angles or radii change the resulting arc as described by the selected method.",
+        "Choose the construction method carefully: the same point sequence can produce a different arc depending on the selected method."
+      ],
+      "aliases": [
+        "A"
+      ],
+      "relatedCommands": [
+        "CIRCLE",
+        "PLINE",
+        "LINE"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-30ECFD30-A1D6-4D60-9DD1-B487603F6772.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:move",
+      "canonicalName": "MOVE",
+      "kind": "command",
+      "summary": "Moves selected objects by a specified distance and direction.",
+      "purpose": "Use MOVE to reposition drawing geometry while preserving its shape and properties.",
+      "howToUse": [
+        "Type MOVE and press Enter.",
+        "Select the objects and press Enter to finish selection.",
+        "Specify a base point on the objects or enter a displacement value.",
+        "Specify the second point or enter a relative displacement."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Select objects",
+          "behavior": "Defines the selection set to move."
+        },
+        {
+          "name": "Base point",
+          "behavior": "Specifies the start point for the move vector."
+        },
+        {
+          "name": "Second point",
+          "behavior": "Defines the vector's direction and distance."
+        },
+        {
+          "name": "Displacement",
+          "behavior": "Uses a relative distance and direction instead of a picked destination point."
+        }
+      ],
+      "practicalExample": "Select a door symbol, use its hinge as the base point, then snap the second point to the new hinge location.",
+      "importantNotes": [
+        "With Dynamic Input on, relative coordinates are the default; with it off, absolute coordinates are the default in the documented coordinate entry behavior.",
+        "Press F12 to toggle Dynamic Input."
+      ],
+      "aliases": [
+        "M"
+      ],
+      "relatedCommands": [
+        "COPY",
+        "ROTATE",
+        "STRETCH"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-47CE7325-84C0-4414-80A3-29DC98392709.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:copy",
+      "canonicalName": "COPY",
+      "kind": "command",
+      "summary": "Creates one or more copies of selected objects at a specified displacement.",
+      "purpose": "Use COPY to duplicate drawing elements such as doors, windows, furniture or repeated structural components without removing the original.",
+      "howToUse": [
+        "Type COPY and press Enter.",
+        "Select the objects and press Enter.",
+        "Specify a base point or choose Displacement, Mode or Multiple.",
+        "Specify the destination point; use Array when a linear series of copies is required.",
+        "Continue placing copies in Multiple mode, then press Enter to finish."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Displacement",
+          "behavior": "Defines relative distance and direction using coordinates."
+        },
+        {
+          "name": "Mode",
+          "behavior": "Controls whether COPY repeats automatically; Single creates one copy and Multiple repeats."
+        },
+        {
+          "name": "Multiple",
+          "behavior": "Overrides Single and repeats the copy operation for the duration of the command."
+        },
+        {
+          "name": "Array",
+          "behavior": "Creates a specified number of copies in a linear array."
+        },
+        {
+          "name": "Number of Items to Array",
+          "behavior": "Sets the number of items, including the original selection set."
+        },
+        {
+          "name": "Second Point / Fit",
+          "behavior": "Sets the array displacement or fits the final copy at the specified endpoint."
+        }
+      ],
+      "practicalExample": "Select a window symbol, choose a base point at one corner, then place copies at the other window openings; use Multiple for repeated placements.",
+      "importantNotes": [
+        "COPYMODE controls whether multiple copies are created automatically.",
+        "COPY is different from COPYCLIP: COPY duplicates within the drawing; COPYCLIP sends selected objects to the Clipboard."
+      ],
+      "aliases": [
+        "CO",
+        "CP"
+      ],
+      "relatedCommands": [
+        "MOVE",
+        "ARRAY",
+        "COPYCLIP"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-1CF9287F-06E8-4D03-8377-2E130862FE02.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:offset",
+      "canonicalName": "OFFSET",
+      "kind": "command",
+      "summary": "Creates parallel or concentric objects at a specified distance or through a point.",
+      "purpose": "Use OFFSET to create parallel wall lines, concentric circles or curves at a controlled spacing.",
+      "howToUse": [
+        "Type OFFSET and press Enter.",
+        "Enter the offset distance, or choose Through to define a point the new object must pass through.",
+        "Select the source object.",
+        "Specify the side or point for the new offset object.",
+        "Continue offsetting or press Enter to exit."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Offset Distance",
+          "behavior": "Creates the new object at a specified distance."
+        },
+        {
+          "name": "Through",
+          "behavior": "Creates an offset object that passes through a specified point."
+        },
+        {
+          "name": "Multiple",
+          "behavior": "Repeats the offset operation using the current distance."
+        },
+        {
+          "name": "Undo",
+          "behavior": "Reverses the previous offset."
+        },
+        {
+          "name": "Erase",
+          "behavior": "Erases the source object after offsetting."
+        },
+        {
+          "name": "Layer",
+          "behavior": "Chooses whether the offset object is placed on the current layer or the source object's layer."
+        }
+      ],
+      "practicalExample": "For a 230 mm wall, draw one wall face, run OFFSET with 230, select the line and click the side where the parallel face should appear.",
+      "importantNotes": [
+        "OFFSET repeats for convenience; press Enter to exit.",
+        "When offsetting a polyline with corners using Through, Autodesk recommends placing the through point near the midpoint of a segment rather than near a corner.",
+        "Complex spline/polyline offsets can be trimmed or adjusted where the requested offset cannot be accommodated."
+      ],
+      "aliases": [
+        "O"
+      ],
+      "relatedCommands": [
+        "TRIM",
+        "EXTEND",
+        "FILLET"
+      ],
+      "scope": {
+        "product": "AutoCAD / AutoCAD LT",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-C0E4246D-C420-42BD-A6FC-8B1852EFD005.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:erase",
+      "canonicalName": "ERASE",
+      "kind": "command",
+      "summary": "Removes selected objects from the drawing.",
+      "purpose": "Use ERASE to delete unwanted geometry from the current drawing.",
+      "howToUse": [
+        "Type ERASE and press Enter.",
+        "Select the objects to remove and press Enter to confirm.",
+        "Alternatively, use a supported selection option such as Last, Previous or All when appropriate."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Select objects",
+          "behavior": "Selects objects to erase."
+        },
+        {
+          "name": "Last (L)",
+          "behavior": "Selects the last object drawn."
+        },
+        {
+          "name": "Previous (P)",
+          "behavior": "Selects the previous selection set."
+        },
+        {
+          "name": "All",
+          "behavior": "Selects all objects in the drawing."
+        },
+        {
+          "name": "?",
+          "behavior": "Displays the available selection options."
+        }
+      ],
+      "practicalExample": "Select an incorrect construction line, start ERASE, select that line and press Enter.",
+      "importantNotes": [
+        "ERASE removes objects from the drawing; it does not move them to the Clipboard.",
+        "Use selection carefully with All, especially in drawings containing reference geometry or annotations."
+      ],
+      "aliases": [
+        "DELETE",
+        "E"
+      ],
+      "relatedCommands": [
+        "UNDO",
+        "OOPS",
+        "SELECT"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-040C580C-63A2-4C98-9964-4573EF8C9514.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "The linked Autodesk 2021 command-reference page was opened and checked for the documented purpose, prompts and options. PGP aliases are taken from the supplied AutoCAD 2021 Windows PGP-derived reference."
+      }
+    }
+  ],
+  "batchSummary": {
+    "records": 7,
+    "verified": 7,
+    "commandNames": [
+      "PLINE",
+      "RECTANG",
+      "ARC",
+      "MOVE",
+      "COPY",
+      "OFFSET",
+      "ERASE"
+    ]
+  }
+}
