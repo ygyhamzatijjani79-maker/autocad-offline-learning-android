@@ -118,3 +118,12 @@ The source names actions for Ortho, Object Snap, Object Snap Tracking, Polar, Sn
 The `WorkspaceRoot.cui` source has been distilled into `app/src/main/assets/catalogue/cuix-record-index/workspace-profiles-2021.tsv`. It records three named workspaces—Drafting & Annotation, 3D Modeling and 3D Basics—and preserves their top-level UI settings, including which one is marked as the default. The guide is `docs/autocad-2021-cuix-workspace-profiles.md`.
 
 This is a concise profile table, not a complete representation of each workspace's nested palette/ribbon placement data. Autodesk 2021 Help explains workspace display control and the WSSAVE/CUI editing workflow.
+
+
+## 10. CUIX all-part structural census (updated 2026-12-16)
+
+Committed `app/src/main/assets/catalogue/cuix-record-index/cuix-part-record-census-2021.json`. This is a per-part census for all 17 XML parts, preserving the source element-occurrence count and tag counts for each part. It confirms **49,348 total XML element occurrences** across the package. The census is a structural accounting file, not the full per-element record import.
+
+The remaining 15 full per-element JSON indexes are still pending repository upload. The local extraction has those 15 indexes, but they must not be described as committed until each file is uploaded and read back from GitHub. The current two complete part indexes remain `Header.json` and `QuickAccessToolbarRoot.json`; the four focused TSV extractions and their guides remain committed separately.
+
+The census includes all parts: AcceleratorRoot, DigitizerButtonRoot, DoubleClickRoot, Header, ImageMenuRoot, MenuGroup, MouseButtonRoot, OverrideRoot, PopMenuRoot, QuickAccessToolbarRoot, QuickPropertiesRoot, RibbonRoot, RolloverTooltipRoot, ScreenMenuRoot, TabletMenuRoot, ToolbarRoot and WorkspaceRoot.
