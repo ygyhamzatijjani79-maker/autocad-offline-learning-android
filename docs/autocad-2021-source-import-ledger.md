@@ -108,7 +108,7 @@ The TSV and guide are repository assets. The Android search UI has not yet been 
 
 ## 8. Temporary override actions
 
-The `OverrideRoot.cui` part has now been extracted into `app/src/main/assets/catalogue/cuix-record-index/temporary-override-actions-2021.tsv`. It contains **38 Override records**, preserving UIDs, names, descriptions and paired internal macro references. The guide is `docs/autocad-2021-cuix-temporary-overrides.md`.
+The `OverrideRoot.cui` part has now been extracted into `app/src/main/assets/catalogue/cuix-record-index/temporary-override-actions-2021.tsv`. It contains **37 Override records**, preserving UIDs, names, descriptions and paired internal macro references. The guide is `docs/autocad-2021-cuix-temporary-overrides.md`.
 
 The source names actions for Ortho, Object Snap, Object Snap Tracking, Polar, Snap, Object Snap Enforcement and specific object-snap overrides, plus Dynamic Input and Dynamic UCS behaviors. The actual key combinations are not yet fully reconciled for every record; the TSV is not presented as a complete keyboard chart. Autodesk 2021 Help confirms that `TEMPOVERRIDES` enables/disables temporary override keys (0=Off, 1=On). The guide distinguishes the AutoCAD 2021 system-variable reference from additional later documentation used to explain key-down/key-up behavior.
 
