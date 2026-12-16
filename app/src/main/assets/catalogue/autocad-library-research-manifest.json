@@ -25,8 +25,8 @@
     "autoCAD2021CuixExpandedTypedEntryCount": 7397,
     "autoCAD2021CombinedTypedInventoryCount": 8654,
     "commandDetails2021": 48,
-    "commandReferenceRecords2021": 95,
-    "commandIndexBackedSummaries2021": 47
+    "commandReferenceRecords2021": 145,
+    "commandIndexBackedSummaries2021": 97
   },
   "localSources": [
     {
@@ -246,9 +246,9 @@
     },
     {
       "path": "app/src/main/assets/catalogue/command-reference-details-2021.json",
-      "records": 95,
-      "kind": "individually verified command reference subset",
-      "coverage": "partial; 95 command reference records, comprising 48 entries with individually checked Autodesk 2021 command pages and 47 index-backed catalogue summaries; not a full inventory"
+      "records": 145,
+      "kind": "command reference subset: 48 individually checked pages + 97 index-backed summaries",
+      "coverage": "partial; 145 command reference records: 48 with individually checked Autodesk 2021 command pages and 97 index-backed catalogue summaries; not a full inventory"
     },
     {
       "path": "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
@@ -274,8 +274,8 @@
       "indexedNames": 722,
       "detailedOfficialPages": 48,
       "status": "partial",
-      "referenceRecords": 95,
-      "indexBackedSummaries": 47
+      "referenceRecords": 145,
+      "indexBackedSummaries": 97
     },
     "systemVariables": {
       "indexedNames": 847,
