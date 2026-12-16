@@ -95,3 +95,12 @@ The `AcceleratorRoot.cui` part has now been extracted into `app/src/main/assets/
 The source includes familiar combinations such as CTRL+A/C/N/O/P/S/V/X/Y/Z, CTRL+0, CTRL+9, ALT+F8 and ALT+F11, plus several release-specific or internal macro references. The internal IDs are deliberately preserved rather than guessed into command names. Autodesk's 2021 Help distinguishes CUIx keyboard shortcuts from PGP command aliases and documents the CUI editor as the place to manage them.
 
 The TSV is an extracted reference asset; the current app interface has not yet been wired to load it.
+
+
+## 7. Double-click action mappings
+
+The `DoubleClickRoot.cui` part has now been extracted into `app/src/main/assets/catalogue/cuix-record-index/double-click-actions-2021.tsv`. It contains **52 entity-to-action mappings**, preserving each entity's DXF name, display label, CUIx UID and linked internal macro reference. The accompanying guide is `docs/autocad-2021-cuix-double-click-actions.md`.
+
+The extracted data shows that many entities route to Quick Properties, while TEXT, MTEXT, polylines, MLINE, blocks, Xrefs, images and dimensions have specialized references. The source IDs are preserved as-is; internal macro references are not all independently decoded yet. Autodesk's 2021 CUI Editor FAQ also notes that both `PICKFIRST` and `DBLCLKEDIT` must be 1 for double-click editing to work.
+
+The TSV and guide are repository assets. The Android search UI has not yet been wired to load them.
