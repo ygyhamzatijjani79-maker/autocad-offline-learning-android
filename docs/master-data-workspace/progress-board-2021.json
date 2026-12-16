@@ -91,7 +91,7 @@
     "contents": {
       "uniqueCommandNames": 722,
       "commandReferenceRecords": 726,
-      "individuallyLearnerVerifiedCommandRecords": 16,
+      "individuallyLearnerVerifiedCommandRecords": 18,
       "uniqueSystemVariableNames": 847,
       "systemVariableReferenceRecords": 847,
       "pgpAliasRecords": 400,
@@ -99,6 +99,6 @@
       "multilineStyleRecords": 1,
       "cuixElementTypeFamilies": 112
     },
-    "note": "Working JSON updated with verified command batches 01–04. Still intermediate: remaining command workflows and all system-variable behaviors require further Autodesk reference research."
+    "note": "Working JSON updated with verified command batches 01–05. It remains intermediate: command workflows and system-variable behavior entries still require further Autodesk reference research."
   }
 }
