@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 95 command reference records: 34 individually verified Autodesk 2021 command pages and 47 index-backed catalogue summaries; not a full inventory"
+    "coverageStatus": "partial; 95 command reference records: 48 with individually checked Autodesk 2021 command pages and 47 index-backed catalogue summaries; not a full inventory"
   },
   "records": [
     {
