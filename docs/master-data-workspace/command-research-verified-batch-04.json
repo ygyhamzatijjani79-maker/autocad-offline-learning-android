@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 command research — verified batch 04",
+  "baseline": {
+    "product": "AutoCAD",
+    "release": "2021",
+    "platform": "Windows desktop"
+  },
+  "verifiedOn": "2026-12-16",
+  "method": "Individual Autodesk AutoCAD 2021 command-reference pages opened and checked; PGP aliases checked against supplied 2021 PGP-derived alias reference.",
+  "records": [
+    {
+      "id": "command:autocad:windows:chamfer",
+      "canonicalName": "CHAMFER",
+      "kind": "command",
+      "summary": "Creates an angled bevel between two 2D objects or adjacent faces of a 3D solid.",
+      "purpose": "Use CHAMFER to replace a sharp corner with an angled edge, such as a bevel on a plan detail or 3D solid.",
+      "howToUse": [
+        "Type CHAMFER and press Enter.",
+        "Choose Distance or Angle as the method and enter the required values.",
+        "Select the first object, then the second object.",
+        "Use Polyline to chamfer all eligible vertices of a 2D polyline, or Multiple for several object pairs."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Distance",
+          "behavior": "Defines the chamfer using distances measured from the intersection along the first and second selected objects."
+        },
+        {
+          "name": "Angle",
+          "behavior": "Defines the chamfer using a distance and an angle measured from the first selected object."
+        },
+        {
+          "name": "Trim / No Trim",
+          "behavior": "Controls whether source objects are trimmed or extended to meet the chamfer line; stored in TRIMMODE."
+        },
+        {
+          "name": "Method",
+          "behavior": "Switches between Distance and Angle methods; stored in CHAMMODE."
+        },
+        {
+          "name": "Polyline",
+          "behavior": "Adds chamfers at eligible vertices of a 2D polyline."
+        },
+        {
+          "name": "Multiple",
+          "behavior": "Allows more than one pair of objects to be chamfered."
+        },
+        {
+          "name": "Undo",
+          "behavior": "Reverses the previous command action."
+        },
+        {
+          "name": "Shift-select second object",
+          "behavior": "Temporarily uses zero chamfer distance/angle to extend or trim objects into a sharp corner."
+        }
+      ],
+      "practicalExample": "For a plan detail with two wall lines meeting at a corner, set the two chamfer distances, then select the first and second lines to create the bevel.",
+      "importantNotes": [
+        "The two distances are applied in the order in which the objects are selected.",
+        "If both chamfer distances are zero, the objects are extended or trimmed until they intersect.",
+        "3D chamfer support is not available in AutoCAD LT."
+      ],
+      "aliases": [
+        "CHA"
+      ],
+      "relatedCommands": [
+        "FILLET",
+        "TRIM",
+        "EXTEND"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B1DCF991-90A7-4DB0-96FC-BDA3FB76337C.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "Individual Autodesk 2021 command page opened and checked; PGP alias was cross-checked against the supplied 2021 Windows PGP-derived dataset."
+      }
+    },
+    {
+      "id": "command:autocad:windows:stretch",
+      "canonicalName": "STRETCH",
+      "kind": "command",
+      "summary": "Stretches portions of objects selected by a crossing window or crossing polygon.",
+      "purpose": "Use STRETCH to change part of a plan without moving the entire object, for example widening a room by moving one wall edge.",
+      "howToUse": [
+        "Type STRETCH and press Enter.",
+        "Use a crossing window or CPolygon to select the geometry that must move; the selection must cross the geometry.",
+        "Press Enter to finish selection.",
+        "Specify a base point and a second point, or enter a displacement."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Crossing selection",
+          "behavior": "Partially enclosed geometry is stretched; fully enclosed objects and individually selected objects are moved instead."
+        },
+        {
+          "name": "CPolygon",
+          "behavior": "Uses a crossing polygon to select the portion to stretch."
+        },
+        {
+          "name": "Base Point",
+          "behavior": "Sets the reference point for calculating the stretch displacement."
+        },
+        {
+          "name": "Second Point",
+          "behavior": "Defines the distance and direction of the stretch."
+        },
+        {
+          "name": "Use first point as displacement",
+          "behavior": "Uses the first point's position relative to 0,0,0 as the displacement."
+        },
+        {
+          "name": "Displacement",
+          "behavior": "Accepts a relative X,Y,Z distance and direction."
+        }
+      ],
+      "practicalExample": "To widen a rectangular room, make a crossing selection that crosses only the wall endpoints on one side, then move those endpoints by the required distance.",
+      "importantNotes": [
+        "A crossing selection is essential: a window that fully encloses an object selects it for moving, not stretching.",
+        "Circles, ellipses and blocks cannot be stretched by this command.",
+        "STRETCH does not modify 3D solids, polyline width, tangent or curve-fitting information."
+      ],
+      "aliases": [
+        "S"
+      ],
+      "relatedCommands": [
+        "MOVE",
+        "LENGTHEN",
+        "SCALE"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-F000A502-D39E-4D31-A8E2-4A626473FB72.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "Individual Autodesk 2021 command page opened and checked; PGP alias was cross-checked against the supplied 2021 Windows PGP-derived dataset."
+      }
+    },
+    {
+      "id": "command:autocad:windows:rotate",
+      "canonicalName": "ROTATE",
+      "kind": "command",
+      "summary": "Rotates selected objects around a specified base point.",
+      "purpose": "Use ROTATE to turn objects through an angle while keeping the chosen base point fixed.",
+      "howToUse": [
+        "Type ROTATE and press Enter.",
+        "Select the objects and press Enter.",
+        "Specify the base point that will remain fixed.",
+        "Enter the rotation angle or choose Copy or Reference."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Rotation Angle",
+          "behavior": "Sets how far the objects rotate around the base point; the axis is parallel to the Z axis of the current UCS."
+        },
+        {
+          "name": "Copy",
+          "behavior": "Creates a rotated copy while retaining the original objects."
+        },
+        {
+          "name": "Reference",
+          "behavior": "Rotates from a specified existing angle to a new absolute angle."
+        }
+      ],
+      "practicalExample": "Select a door symbol, choose its hinge as the base point, then enter 90 to rotate it through a quarter turn.",
+      "importantNotes": [
+        "The base point remains stationary during rotation.",
+        "The rotation axis is parallel to the Z axis of the current UCS; 3D rotation about another axis may require a different UCS or a 3D-specific command."
+      ],
+      "aliases": [
+        "RO"
+      ],
+      "relatedCommands": [
+        "MIRROR",
+        "MOVE",
+        "ALIGN"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-1C265537-FBAC-48D5-B448-B72E777071E5.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "Individual Autodesk 2021 command page opened and checked; PGP alias was cross-checked against the supplied 2021 Windows PGP-derived dataset."
+      }
+    },
+    {
+      "id": "command:autocad:windows:scale",
+      "canonicalName": "SCALE",
+      "kind": "command",
+      "summary": "Enlarges or reduces selected objects while preserving their proportions.",
+      "purpose": "Use SCALE to resize selected geometry uniformly, such as adjusting a block or imported drawing element.",
+      "howToUse": [
+        "Type SCALE and press Enter.",
+        "Select the objects and press Enter.",
+        "Specify the base point that must remain stationary.",
+        "Enter a scale factor, choose Copy, or use Reference to scale from a known length."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Base Point",
+          "behavior": "The selected point remains fixed while the objects change size."
+        },
+        {
+          "name": "Scale Factor",
+          "behavior": "A factor greater than 1 enlarges; a factor between 0 and 1 reduces."
+        },
+        {
+          "name": "Copy",
+          "behavior": "Creates a scaled copy and leaves the original in place."
+        },
+        {
+          "name": "Reference",
+          "behavior": "Scales from a known reference length to a specified new length."
+        }
+      ],
+      "practicalExample": "If an imported detail measures 500 units but should measure 1000, select it, choose a suitable base point and enter a scale factor of 2.",
+      "importantNotes": [
+        "Annotative objects are a special case: their position is scaled relative to the base point, but their annotation size is not changed by SCALE.",
+        "Check drawing units and a known dimension before scaling an entire imported drawing."
+      ],
+      "aliases": [
+        "SC"
+      ],
+      "relatedCommands": [
+        "STRETCH",
+        "MOVE",
+        "ALIGN"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-D4E17E51-5000-4AB6-8D6A-6D2AB4863C75.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "Individual Autodesk 2021 command page opened and checked; PGP alias was cross-checked against the supplied 2021 Windows PGP-derived dataset."
+      }
+    },
+    {
+      "id": "command:autocad:windows:mirror",
+      "canonicalName": "MIRROR",
+      "kind": "command",
+      "summary": "Creates a mirrored copy of selected objects across a specified mirror line.",
+      "purpose": "Use MIRROR for symmetrical plans, elevations and details by drawing one half and reflecting it across an axis.",
+      "howToUse": [
+        "Type MIRROR and press Enter.",
+        "Select the objects to mirror and press Enter.",
+        "Specify the first and second points of the mirror line.",
+        "Choose whether to erase or retain the source objects."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Select objects",
+          "behavior": "Selects the objects to be mirrored."
+        },
+        {
+          "name": "First and second points",
+          "behavior": "Define the endpoints of the mirror line; in 3D this line defines the mirror plane perpendicular to the UCS XY plane."
+        },
+        {
+          "name": "Erase source objects",
+          "behavior": "Determines whether the original objects are erased or retained after mirroring."
+        }
+      ],
+      "practicalExample": "Draw one half of a symmetrical building front elevation, select the half, define the centreline as the mirror line and retain the original half to complete the elevation.",
+      "importantNotes": [
+        "By default, mirrored text keeps its reading direction; set MIRRTEXT to 1 if reversed text is required.",
+        "Choose the mirror line carefully: its position and direction determine the symmetry axis."
+      ],
+      "aliases": [
+        "MI"
+      ],
+      "relatedCommands": [
+        "COPY",
+        "ROTATE",
+        "MIRROR3D"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-595277C8-9B87-4CFB-A3AF-769537A22F3D.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias reference",
+        "notes": "Individual Autodesk 2021 command page opened and checked; PGP alias was cross-checked against the supplied 2021 Windows PGP-derived dataset."
+      }
+    }
+  ],
+  "batchSummary": {
+    "records": 5,
+    "verified": 5,
+    "commandNames": [
+      "CHAMFER",
+      "STRETCH",
+      "ROTATE",
+      "SCALE",
+      "MIRROR"
+    ]
+  }
+}
