@@ -16,7 +16,7 @@
   "summary": {
     "uniqueCommandNames": 722,
     "commandReferenceRecords": 726,
-    "commandsWithIndividualLearnerVerifiedRecords": 3,
+    "commandsWithIndividualLearnerVerifiedRecords": 4,
     "uniqueSystemVariableNames": 847,
     "systemVariableReferenceRecords": 847,
     "pgpAliasMappings": 400,
@@ -8352,7 +8352,83 @@
             "notes": "2021 page describes Quick and Standard modes, boundary-edge selection, shift-select-to-trim, and TRIMEXTENDMODE."
           }
         }
-      ]
+      ],
+      "learnerVerifiedRecord": {
+        "id": "command:autocad:windows:extend",
+        "canonicalName": "EXTEND",
+        "kind": "command",
+        "summary": "Lengthens selected objects until they meet the boundary edges of other objects.",
+        "purpose": "Use EXTEND to continue lines, arcs, polylines or other supported objects until they reach a chosen boundary; it is commonly used after OFFSET or alongside TRIM when cleaning drawing intersections.",
+        "howToUse": [
+          "Type EXTEND and press Enter. Use the PGP alias EX if it is present in the supplied AutoCAD 2021 alias mapping.",
+          "In Standard mode, select one or more boundary edges and press Enter. Then select the objects to extend.",
+          "In Quick mode, select the objects to extend directly; all objects automatically act as potential boundary edges.",
+          "Press Enter to finish. Shift-select an object to trim it instead of extending it."
+        ],
+        "promptsAndOptions": [
+          {
+            "name": "Quick mode",
+            "behavior": "Select objects individually, use a freehand selection path, or define a crossing Fence. All objects automatically act as boundary edges."
+          },
+          {
+            "name": "Standard mode",
+            "behavior": "Select boundary edges and press Enter, then select the objects to extend. Press Enter at the first selection prompt to use all objects as boundaries."
+          },
+          {
+            "name": "Fence",
+            "behavior": "Selects objects crossing a temporary series of line segments; the fence does not need to form a closed loop."
+          },
+          {
+            "name": "Crossing",
+            "behavior": "Selects objects within or crossing a rectangular area defined by two points."
+          },
+          {
+            "name": "Mode",
+            "behavior": "Sets Quick or Standard as the default extend mode."
+          },
+          {
+            "name": "Project",
+            "behavior": "None extends only objects intersecting the boundary in 3D; UCS projects onto the current UCS XY plane; View projects along the current view direction."
+          },
+          {
+            "name": "Edge",
+            "behavior": "Controls whether an object can extend to the implied extension of a boundary edge. Extend sets EDGEMODE to 1; No Extend sets EDGEMODE to 0."
+          },
+          {
+            "name": "Undo",
+            "behavior": "Reverses the most recent EXTEND changes."
+          }
+        ],
+        "practicalExample": "Draw a short wall line that stops before another wall edge. Start EXTEND, select the wall edge that should act as the boundary, press Enter, then select the short line near the end that needs lengthening. Press Enter to finish.",
+        "importantNotes": [
+          "The end of the object nearest the point you select is the end that extends.",
+          "TRIMEXTENDMODE controls whether EXTEND defaults to Quick or Standard behavior.",
+          "Shift-select temporarily switches the operation to trimming."
+        ],
+        "aliases": [
+          "EX"
+        ],
+        "relatedCommands": [
+          "TRIM",
+          "OFFSET",
+          "LENGTHEN",
+          "FILLET"
+        ],
+        "scope": {
+          "product": "AutoCAD LT / AutoCAD",
+          "platform": "Windows desktop",
+          "release": "2021"
+        },
+        "sourceRefs": [
+          "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-89DD7B0F-F4F1-410D-9A3A-5847CA5F8744.htm",
+          "source:autocad-2021-pgp"
+        ],
+        "verification": {
+          "status": "verified",
+          "sourceType": "Individual Autodesk AutoCAD LT 2021 command reference plus supplied PGP alias source",
+          "notes": "The official 2021 reference was opened and checked for Quick/Standard modes, boundary selection, Shift-select to trim, Fence, Crossing, Mode, Project, Edge, EDGEMODE behavior and Undo. Product page is AutoCAD LT 2021; the command documentation is not being represented as a distinct AutoCAD-only feature."
+        }
+      }
     },
     {
       "canonicalName": "EXTERNALREFERENCES",
