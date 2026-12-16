@@ -104,3 +104,10 @@ The `DoubleClickRoot.cui` part has now been extracted into `app/src/main/assets/
 The extracted data shows that many entities route to Quick Properties, while TEXT, MTEXT, polylines, MLINE, blocks, Xrefs, images and dimensions have specialized references. The source IDs are preserved as-is; internal macro references are not all independently decoded yet. Autodesk's 2021 CUI Editor FAQ also notes that both `PICKFIRST` and `DBLCLKEDIT` must be 1 for double-click editing to work.
 
 The TSV and guide are repository assets. The Android search UI has not yet been wired to load them.
+
+
+## 8. Temporary override actions
+
+The `OverrideRoot.cui` part has now been extracted into `app/src/main/assets/catalogue/cuix-record-index/temporary-override-actions-2021.tsv`. It contains **38 Override records**, preserving UIDs, names, descriptions and paired internal macro references. The guide is `docs/autocad-2021-cuix-temporary-overrides.md`.
+
+The source names actions for Ortho, Object Snap, Object Snap Tracking, Polar, Snap, Object Snap Enforcement and specific object-snap overrides, plus Dynamic Input and Dynamic UCS behaviors. The actual key combinations are not yet fully reconciled for every record; the TSV is not presented as a complete keyboard chart. Autodesk 2021 Help confirms that `TEMPOVERRIDES` enables/disables temporary override keys (0=Off, 1=On). The guide distinguishes the AutoCAD 2021 system-variable reference from additional later documentation used to explain key-down/key-up behavior.
