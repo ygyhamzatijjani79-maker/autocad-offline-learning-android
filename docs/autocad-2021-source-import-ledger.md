@@ -86,3 +86,12 @@ Two complete XML-part record indexes have now been committed under `app/src/main
 - `QuickAccessToolbarRoot.json` — 22 source XML nodes across five element types. Preserves the Quick Access Toolbar definition and its nine standard items (New, Open, Save, Save As, Open from Web/Mobile, Save to Web/Mobile, Plot, Undo and Redo) with their source IDs and revision metadata.
 
 Both files were read back from the target branch after commit. The complete local extraction contains 17 XML-part indexes and 49,348 nodes; the remaining 15 part indexes are **not yet committed**. The two committed indexes are catalogue assets only: the current `index.html` does not yet load the new JSON assets, so this step does not claim that the Android search UI exposes them. No UI or Android source was changed.
+
+
+## 6. Keyboard accelerator extraction
+
+The `AcceleratorRoot.cui` part has now been extracted into `app/src/main/assets/catalogue/cuix-record-index/accelerator-bindings-2021.tsv`. It preserves all **42 shortcut bindings**, including modifier keys, literal/virtual key values and internal macro references. The committed TSV was read back and checked for 42 data rows. A separate explanation is in `docs/autocad-2021-cuix-keyboard-accelerators.md`.
+
+The source includes familiar combinations such as CTRL+A/C/N/O/P/S/V/X/Y/Z, CTRL+0, CTRL+9, ALT+F8 and ALT+F11, plus several release-specific or internal macro references. The internal IDs are deliberately preserved rather than guessed into command names. Autodesk's 2021 Help distinguishes CUIx keyboard shortcuts from PGP command aliases and documents the CUI editor as the place to manage them.
+
+The TSV is an extracted reference asset; the current app interface has not yet been wired to load it.
