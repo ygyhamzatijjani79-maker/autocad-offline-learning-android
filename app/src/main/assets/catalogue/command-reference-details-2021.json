@@ -1618,8 +1618,8 @@
       "id": "command:autocad:windows:fillet",
       "kind": "command",
       "canonicalName": "FILLET",
-      "summary": "Creates a rounded corner by joining two objects with a tangent arc.",
-      "usage": "Set the fillet radius, then select the two objects. Depending on their geometry and the trim setting, AutoCAD trims or extends the objects to meet the fillet arc.",
+      "summary": "Creates a tangent arc to form a rounded corner between two 2D objects or polyline segments.",
+      "usage": "Set the fillet radius with the Radius option, then select the first and second objects near the ends where the rounded corner should connect. The pick locations influence the resulting arc. If the objects intersect, AutoCAD trims them to the arc; if they do not intersect, it extends them until they meet. A radius of 0 creates a sharp corner by trimming or extending the objects without adding an arc. The radius remains current for later fillets until changed. Objects too short to accommodate the radius are not modified.",
       "scope": {
         "product": [
           "AutoCAD"
@@ -1634,12 +1634,13 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-696681C1-4B8B-4995-8903-CCE6686179EA.htm"
       ],
       "verification": {
-        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
-        "status": "index-backed-summary",
-        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+        "sourceType": "Autodesk AutoCAD 2021 official procedure topic",
+        "status": "official-page-checked",
+        "release": "2021",
+        "notes": "The 2021 Help topic documents setting the fillet radius, selecting objects, the zero-radius sharp-corner behavior, and the Shift override."
       }
     },
     {
