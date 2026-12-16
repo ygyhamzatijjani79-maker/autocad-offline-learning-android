@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "dataset": "AutoCAD 2021 detailed command reference records",
-  "checkedDate": "2026-12-15",
+  "checkedDate": "2026-12-16",
   "scope": {
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 45 individually verified Autodesk 2021 command pages; not a full inventory"
+    "coverageStatus": "partial; 95 command reference records: 34 individually verified Autodesk 2021 command pages and 47 index-backed catalogue summaries; not a full inventory"
   },
   "records": [
     {
@@ -91,6 +91,34 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:3dalign",
+      "kind": "command",
+      "canonicalName": "3DALIGN",
+      "summary": "Moves and rotates selected objects in 3D to align their base point and axes with a destination.",
+      "usage": "Select the source objects, define the base point and X/Y orientation points, then specify corresponding destination points. The Copy option aligns a duplicate instead of moving the original.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-26823DD2-BAA5-4494-81A0-713B746DD94B.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 individual command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior was checked against the linked Autodesk AutoCAD 2021 page."
       }
     },
     {
@@ -179,6 +207,34 @@
       }
     },
     {
+      "id": "command:autocad:windows:align",
+      "kind": "command",
+      "canonicalName": "ALIGN",
+      "summary": "Aligns selected objects to other objects using one, two, or three source and destination point pairs.",
+      "usage": "Select the objects, then specify corresponding source and destination points. One pair moves; two pairs can move, rotate, and optionally scale; three pairs establish a 3D alignment.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-D0FA10D5-76EE-4B80-A285-43C7F39916DB.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 individual command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior was checked against the linked Autodesk AutoCAD 2021 page."
+      }
+    },
+    {
       "id": "command:autocad:windows:area",
       "kind": "command",
       "canonicalName": "AREA",
@@ -204,6 +260,118 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:arraypath",
+      "kind": "command",
+      "canonicalName": "ARRAYPATH",
+      "summary": "Distributes copies of selected objects along a selected path.",
+      "usage": "Select source objects and a path curve, then set item distribution and spacing. The 2021 command index confirms this command name; this is a concise catalogue summary, not a transcription of all command prompts.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:arraypolar",
+      "kind": "command",
+      "canonicalName": "ARRAYPOLAR",
+      "summary": "Distributes copies of selected objects around a center point or axis in a circular pattern.",
+      "usage": "Select source objects, define the center of the array, and specify item count and angular distribution. The 2021 command index confirms the command name; consult the command options in AutoCAD Help for exact prompts.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:arrayrect",
+      "kind": "command",
+      "canonicalName": "ARRAYRECT",
+      "summary": "Distributes object copies in rows, columns, and levels.",
+      "usage": "Select source objects and define row, column, and (for 3D arrays) level counts and spacing. This is a concise catalogue summary based on the 2021 command index.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:attdef",
+      "kind": "command",
+      "canonicalName": "ATTDEF",
+      "summary": "Creates an attribute definition to store text data in a block.",
+      "usage": "Specify the attribute tag, prompt, default value, insertion point, and text properties. Attribute definitions become editable attribute values when a block containing them is inserted.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -235,6 +403,34 @@
       }
     },
     {
+      "id": "command:autocad:windows:attsync",
+      "kind": "command",
+      "canonicalName": "ATTSYNC",
+      "summary": "Applies changes to attribute definitions to existing block references.",
+      "usage": "Enter a block name or select a block reference to synchronize its attribute references with the current block definition. Review existing attribute values after synchronization.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:audit",
       "kind": "command",
       "canonicalName": "AUDIT",
@@ -263,6 +459,314 @@
       }
     },
     {
+      "id": "command:autocad:windows:baction",
+      "kind": "command",
+      "canonicalName": "BACTION",
+      "summary": "Adds an action to a dynamic block parameter in the Block Editor.",
+      "usage": "Select a compatible parameter and associate an action such as move, stretch, rotate, scale, or visibility behavior as supported by the block authoring workflow.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bactionbar",
+      "kind": "command",
+      "canonicalName": "BACTIONBAR",
+      "summary": "Controls the action-bar display for actions in a dynamic block.",
+      "usage": "Use the command in the Block Editor to display or manage action bars associated with dynamic-block authoring actions.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bactiontool",
+      "kind": "command",
+      "canonicalName": "BACTIONTOOL",
+      "summary": "Creates or manages an action tool for a dynamic block.",
+      "usage": "Use in the Block Editor while authoring a dynamic block to associate an action with its parameter and define the intended editable behavior.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:battman",
+      "kind": "command",
+      "canonicalName": "BATTMAN",
+      "summary": "Manages block attribute definitions and their properties.",
+      "usage": "Choose a block definition, then review and modify its attribute definitions, order, visibility, prompts, and default values using the Attribute Manager.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bclose",
+      "kind": "command",
+      "canonicalName": "BCLOSE",
+      "summary": "Closes the Block Editor and returns to the drawing editor.",
+      "usage": "Close the current block-editing session and choose whether to save changes to the block definition when prompted.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bcparameter",
+      "kind": "command",
+      "canonicalName": "BCPARAMETER",
+      "summary": "Adds a constraint parameter in the Block Editor.",
+      "usage": "Select geometry and define the required constraint parameter to control geometric relationships in a block definition. Availability differs from some AutoCAD LT configurations; verify product edition before use.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bedit",
+      "kind": "command",
+      "canonicalName": "BEDIT",
+      "summary": "Opens a block definition in the Block Editor for editing its geometry and behavior.",
+      "usage": "Choose an existing block definition or enter a name for a new definition. The Block Editor provides an authoring environment for geometry, parameters, actions, and dynamic-block behavior.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-D57D4195-72FC-4FA5-B9F4-E021291D808C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 individual command reference",
+        "status": "verified",
+        "notes": "Command-specific behavior was checked against the linked Autodesk AutoCAD 2021 page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:block",
+      "kind": "command",
+      "canonicalName": "BLOCK",
+      "summary": "Creates a block definition from selected objects in the current drawing.",
+      "usage": "Select objects, provide a block name and base point, then confirm how the source objects are handled. The resulting block can be inserted and reused in the drawing.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:blockspalette",
+      "kind": "command",
+      "canonicalName": "BLOCKSPALETTE",
+      "summary": "Displays the Blocks palette for inserting blocks and drawings.",
+      "usage": "Use the palette to browse blocks available in the current drawing, recent blocks, and drawing/library sources, then insert a selected item into the current drawing.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:boundary",
+      "kind": "command",
+      "canonicalName": "BOUNDARY",
+      "summary": "Creates a region or polyline from an enclosed area.",
+      "usage": "Specify an internal point in a closed boundary. Use advanced options to control the boundary set, island detection, and whether a region or polyline is created.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bparameter",
+      "kind": "command",
+      "canonicalName": "BPARAMETER",
+      "summary": "Adds a parameter to a dynamic block definition.",
+      "usage": "Choose a parameter type and place or define it in the Block Editor; the parameter exposes properties that can be used to control the block reference.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:breakatpoint",
       "kind": "command",
       "canonicalName": "BREAKATPOINT",
@@ -288,6 +792,118 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:bsave",
+      "kind": "command",
+      "canonicalName": "BSAVE",
+      "summary": "Saves changes to the current block definition while in the Block Editor.",
+      "usage": "Run the command from the Block Editor to save the current block definition without closing the editor.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bvhide",
+      "kind": "command",
+      "canonicalName": "BVHIDE",
+      "summary": "Hides selected objects in the current visibility state of a dynamic block.",
+      "usage": "In the Block Editor, select the objects to hide for the active visibility state. Other visibility states can retain different object visibility.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bvshow",
+      "kind": "command",
+      "canonicalName": "BVSHOW",
+      "summary": "Shows selected objects in the current visibility state of a dynamic block.",
+      "usage": "In the Block Editor, select objects to make visible in the active visibility state. Use visibility states to present alternate block configurations.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:bvstate",
+      "kind": "command",
+      "canonicalName": "BVSTATE",
+      "summary": "Creates, edits, or deletes visibility states in a dynamic block.",
+      "usage": "Open the Block Editor and use the command to manage named visibility states that control which block objects are shown for a selected state.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B69D58AD-7920-4198-AB2A-0E24B944F6CD.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -410,6 +1026,90 @@
       }
     },
     {
+      "id": "command:autocad:windows:copy",
+      "kind": "command",
+      "canonicalName": "COPY",
+      "summary": "Creates copies of selected objects at a specified displacement or location.",
+      "usage": "Select objects, specify a base point and second point or displacement, and repeat as needed. Multiple mode can create a series of copies; Array can distribute a specified number of copies linearly.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:copybase",
+      "kind": "command",
+      "canonicalName": "COPYBASE",
+      "summary": "Copies selected objects to the Clipboard together with a specified base point.",
+      "usage": "Specify a base point, select objects, and press Enter. When pasting into another drawing, the chosen base point controls placement.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:copyclip",
+      "kind": "command",
+      "canonicalName": "COPYCLIP",
+      "summary": "Copies selected objects to the Clipboard.",
+      "usage": "Select objects and press Enter to copy them. Use PASTECLIP, PASTEBLOCK, or another paste command to insert the clipboard contents into a drawing.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:cylinder",
       "kind": "command",
       "canonicalName": "CYLINDER",
@@ -466,6 +1166,174 @@
       }
     },
     {
+      "id": "command:autocad:windows:dimaligned",
+      "kind": "command",
+      "canonicalName": "DIMALIGNED",
+      "summary": "Creates a linear dimension aligned with the direction of the measured points.",
+      "usage": "Specify the two extension-line origins, then position the dimension line parallel to the measured distance. The current dimension style controls text and arrow appearance.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimangular",
+      "kind": "command",
+      "canonicalName": "DIMANGULAR",
+      "summary": "Creates an angular dimension to measure the angle between selected objects or points.",
+      "usage": "Select two lines, an arc, a circle, or specify three points as supported by the command; then position the dimension arc and text. The current dimension style controls appearance.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimarc",
+      "kind": "command",
+      "canonicalName": "DIMARC",
+      "summary": "Creates an arc-length dimension for an arc or polyline arc segment.",
+      "usage": "Select an arc or an arc segment in a polyline, then place the arc-length dimension. The dimension style controls text and symbol presentation.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimbaseline",
+      "kind": "command",
+      "canonicalName": "DIMBASELINE",
+      "summary": "Creates dimensions from a common baseline using a previous or selected dimension as the base.",
+      "usage": "Select a linear, angular, or ordinate base dimension when required, then specify successive extension-line origins or feature locations. Baseline spacing is controlled by the dimension style or DIMDLI.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimcenter",
+      "kind": "command",
+      "canonicalName": "DIMCENTER",
+      "summary": "Creates a center mark or centerline associated with a selected circle, arc, or arc segment.",
+      "usage": "Select the supported circular object or arc segment. The center mark or centerline is created according to the current center-mark settings and remains associative where supported.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimcontinue",
+      "kind": "command",
+      "canonicalName": "DIMCONTINUE",
+      "summary": "Creates a chain of dimensions that continues from an extension line of a previous or selected dimension.",
+      "usage": "Select a base dimension when prompted, then specify successive extension-line origins or feature locations. The command aligns the continued dimension line with the base dimension.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:dimdiameter",
       "kind": "command",
       "canonicalName": "DIMDIAMETER",
@@ -519,6 +1387,90 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimordinate",
+      "kind": "command",
+      "canonicalName": "DIMORDINATE",
+      "summary": "Creates an ordinate dimension that measures the X or Y coordinate of a feature from the current UCS origin.",
+      "usage": "Select the feature point and specify the leader endpoint. The command reports an X or Y ordinate according to the selected feature and leader direction.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimradius",
+      "kind": "command",
+      "canonicalName": "DIMRADIUS",
+      "summary": "Creates a radius dimension for a circle or arc.",
+      "usage": "Select a circle or arc and specify the dimension-line location. The displayed radius value and formatting are controlled by the current dimension style.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-45C1A271-9650-4927-858F-B3BDB19B3E6C.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dist",
+      "kind": "command",
+      "canonicalName": "DIST",
+      "summary": "Measures the distance and angle between two points.",
+      "usage": "Specify the first and second points. The command reports distance and coordinate differences; in model space it can report 3D distance relative to the current UCS.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -663,6 +1615,34 @@
       }
     },
     {
+      "id": "command:autocad:windows:fillet",
+      "kind": "command",
+      "canonicalName": "FILLET",
+      "summary": "Creates a rounded corner by joining two objects with a tangent arc.",
+      "usage": "Set the fillet radius, then select the two objects. Depending on their geometry and the trim setting, AutoCAD trims or extends the objects to meet the fillet arc.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:hatch",
       "kind": "command",
       "canonicalName": "HATCH",
@@ -688,6 +1668,34 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:id",
+      "kind": "command",
+      "canonicalName": "ID",
+      "summary": "Reports the coordinate values of a specified point.",
+      "usage": "Specify a point in the drawing to display its coordinate values relative to the current UCS.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -832,6 +1840,34 @@
       }
     },
     {
+      "id": "command:autocad:windows:list",
+      "kind": "command",
+      "canonicalName": "LIST",
+      "summary": "Displays detailed property information for selected objects.",
+      "usage": "Select one or more objects and press Enter. The command reports object type, layer, space, geometry, and other properties available for each selected object.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:loft",
       "kind": "command",
       "canonicalName": "LOFT",
@@ -857,6 +1893,118 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "The 2021 page specifies cross-section types, open/closed behavior, Mode, Guides, Path, and LOFTNORMALS-dependent options."
+      }
+    },
+    {
+      "id": "command:autocad:windows:matchprop",
+      "kind": "command",
+      "canonicalName": "MATCHPROP",
+      "summary": "Applies selected properties from a source object to destination objects.",
+      "usage": "Select the source object, then select destination objects. Settings control which properties are copied, such as layer, color, linetype, linetype scale, lineweight, transparency, and plot style.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:mirror",
+      "kind": "command",
+      "canonicalName": "MIRROR",
+      "summary": "Creates a reflected copy of selected objects across a specified mirror line.",
+      "usage": "Select objects, specify two points defining the mirror line, and choose whether to erase the source objects. The MIRRTEXT system variable controls whether text is reversed.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:move",
+      "kind": "command",
+      "canonicalName": "MOVE",
+      "summary": "Moves selected objects by a specified displacement or from a base point to a second point.",
+      "usage": "Select objects, specify a base point, then specify the second point or enter a displacement vector. Coordinates and object snaps can be used for precise placement.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:mtext",
+      "kind": "command",
+      "canonicalName": "MTEXT",
+      "summary": "Creates a multiline text object with paragraph and formatting controls.",
+      "usage": "Specify the text boundary or opposite corner, then enter and format text in the in-place editor. The object can contain multiple paragraphs and formatted text.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -913,6 +2061,90 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pasteblock",
+      "kind": "command",
+      "canonicalName": "PASTEBLOCK",
+      "summary": "Pastes Clipboard objects into the current drawing as a block.",
+      "usage": "Start the command and specify the insertion point. The pasted objects are grouped into a block reference that can be edited as a block definition.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pasteclip",
+      "kind": "command",
+      "canonicalName": "PASTECLIP",
+      "summary": "Pastes Clipboard objects into the current drawing.",
+      "usage": "Start the command, then specify an insertion point for the clipboard contents. The resulting objects are inserted as drawing geometry rather than automatically being converted to a block.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pasteorig",
+      "kind": "command",
+      "canonicalName": "PASTEORIG",
+      "summary": "Pastes Clipboard objects using their original drawing coordinates.",
+      "usage": "Use when transferring objects between drawings where preserving the original coordinate placement is important; the source and destination drawings should use compatible coordinate assumptions.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -1005,6 +2237,34 @@
       }
     },
     {
+      "id": "command:autocad:windows:properties",
+      "kind": "command",
+      "canonicalName": "PROPERTIES",
+      "summary": "Displays or controls the properties of selected drawing objects.",
+      "usage": "Select an object to inspect or edit its available properties, such as layer, color, linetype, geometry, and other object-specific settings.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:revolve",
       "kind": "command",
       "canonicalName": "REVOLVE",
@@ -1039,6 +2299,34 @@
       }
     },
     {
+      "id": "command:autocad:windows:rotate",
+      "kind": "command",
+      "canonicalName": "ROTATE",
+      "summary": "Rotates selected objects around a specified base point.",
+      "usage": "Select objects, specify a base point, then enter a rotation angle or use a reference angle. The command can also create a rotated copy.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:saveas",
       "kind": "command",
       "canonicalName": "SAVEAS",
@@ -1064,6 +2352,34 @@
       "verification": {
         "status": "official-page-checked",
         "release": "2021"
+      }
+    },
+    {
+      "id": "command:autocad:windows:scale",
+      "kind": "command",
+      "canonicalName": "SCALE",
+      "summary": "Enlarges or reduces selected objects proportionally around a base point.",
+      "usage": "Select objects, specify a base point, and enter a scale factor. A factor greater than 1 enlarges; a factor between 0 and 1 reduces. Reference can scale from a known length to a new length.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     },
     {
@@ -1245,6 +2561,62 @@
       }
     },
     {
+      "id": "command:autocad:windows:table",
+      "kind": "command",
+      "canonicalName": "TABLE",
+      "summary": "Creates a table object containing rows and columns.",
+      "usage": "Specify a table style, insertion point, and table dimensions or use the table insertion dialog. Table cells can contain text and linked data depending on the chosen workflow.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:text",
+      "kind": "command",
+      "canonicalName": "TEXT",
+      "summary": "Creates single-line text objects.",
+      "usage": "Specify an insertion point, text height and rotation when prompted, then enter the text string. Each line is an independent text object.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
+      }
+    },
+    {
       "id": "command:autocad:windows:trim",
       "kind": "command",
       "canonicalName": "TRIM",
@@ -1298,6 +2670,34 @@
         "sourceType": "Autodesk AutoCAD 2021 official command reference",
         "status": "verified",
         "notes": "Command-specific behavior and prompts were checked against the linked Autodesk 2021 Help page."
+      }
+    },
+    {
+      "id": "command:autocad:windows:zoom",
+      "kind": "command",
+      "canonicalName": "ZOOM",
+      "summary": "Changes the magnification of the view in the current viewport without changing object size.",
+      "usage": "Use options such as Window, All, Extents, Previous, or a scale factor to control the displayed area. Zoom changes only the view magnification.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-9DACE807-BC9D-4357-B47E-C6199F6AF1A2.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 command index and relevant Help topic",
+        "status": "index-backed-summary",
+        "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
     }
   ],
