@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "workspace": "AutoCAD Learning Master Data Workspace",
+  "baseline": "2021",
+  "branch": "library/import-autocad-2021-system-variables",
+  "status": "workspace-structure-created; research-not-complete",
+  "tasks": [
+    {
+      "id": "commands",
+      "name": "CLI command documentation",
+      "sourceCount": 722,
+      "existingDetailRecords": 726,
+      "existingStatusCounts": {
+        "verified": 34,
+        "official-page-checked": 15,
+        "index-backed-summary": 96,
+        "source-indexed": 581
+      },
+      "status": "queued-for-record-level-review"
+    },
+    {
+      "id": "system-variables",
+      "name": "System variable documentation",
+      "sourceCount": 847,
+      "existingDetailRecords": 847,
+      "existingStatusCounts": {
+        "source-indexed": 811,
+        "official-page-checked": 23,
+        "official-release-reference-summary": 13
+      },
+      "status": "queued-for-record-level-review"
+    },
+    {
+      "id": "cuix",
+      "name": "CUIX classification and learner explanations",
+      "sourceCount": 49348,
+      "unit": "XML element occurrences",
+      "status": "classification-plan-created; semantic review pending"
+    },
+    {
+      "id": "aliases",
+      "name": "PGP aliases",
+      "sourceCount": 399,
+      "unit": "unique alias names",
+      "status": "mapping-data-imported; explanation/linking pending"
+    },
+    {
+      "id": "external-commands",
+      "name": "PGP external command definitions",
+      "sourceCount": 9,
+      "status": "source-extracted; safety and behavior documentation pending"
+    },
+    {
+      "id": "multiline-style",
+      "name": "MLSTYLE",
+      "sourceCount": 1,
+      "status": "source-extracted; lesson enrichment pending"
+    },
+    {
+      "id": "integration",
+      "name": "Android catalogue/search integration",
+      "status": "not-started; wait until dataset review and validation complete"
+    }
+  ],
+  "qualityRules": [
+    "Never treat source-indexed names as individually Help-verified.",
+    "Preserve AutoCAD release, platform and product-edition scope.",
+    "Never treat captured default.svf profile values as universal defaults.",
+    "Do not classify every CUIX XML node as a command or tool.",
+    "Preserve duplicate/conflicting PGP alias mappings with provenance.",
+    "Attach official Autodesk source references to verified explanations.",
+    "Mark unavailable or uncertain details as not verified rather than inventing them."
+  ]
+}
