@@ -8,7 +8,8 @@
   ],
   "source": {
     "file": "acad.mln",
-    "recordCount": 1
+    "recordCount": 1,
+    "sha256": "2b35ce2ced06e0d242e55ce1ae4c7f0bb58b514056075aac738f2921ce0e25f3"
   },
   "items": [
     {
@@ -69,5 +70,10 @@
         ]
       ]
     }
-  ]
+  ],
+  "usage": {
+    "command": "MLSTYLE",
+    "purpose": "Creates, modifies, saves and loads multiline styles. A style controls the number of parallel elements, their offsets and properties, background fill and end caps. Set the intended style current before drawing multilines with MLINE.",
+    "officialHelp": "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-F6B59910-4160-4B3F-A91F-C0E9783BA03B.htm"
+  }
 }
