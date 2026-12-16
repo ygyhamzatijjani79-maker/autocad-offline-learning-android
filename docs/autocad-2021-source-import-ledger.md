@@ -80,12 +80,13 @@ No UI, logo, Android source, APK or `main` branch was changed by this import.
 
 ## 5. CUIX record-index import progress (updated 2026-12-16)
 
-Two complete XML-part record indexes have now been committed under `app/src/main/assets/catalogue/cuix-record-index/`:
+Three complete XML-part record indexes have now been committed under `app/src/main/assets/catalogue/cuix-record-index/`:
 
 - `Header.json` — 16 source XML nodes across 11 element types. Preserves the CUIx file version/header, tooltip content-source references and five referenced partial CUIx filenames.
 - `QuickAccessToolbarRoot.json` — 22 source XML nodes across five element types. Preserves the Quick Access Toolbar definition and its nine standard items (New, Open, Save, Save As, Open from Web/Mobile, Save to Web/Mobile, Plot, Undo and Redo) with their source IDs and revision metadata.
+- `DigitizerButtonRoot.json` — 47 source XML nodes across its element types. Preserves both digitizer button groups and their ten button-item definitions with source IDs and macro references.
 
-Both files were read back from the target branch after commit. The complete local extraction contains 17 XML-part indexes and 49,348 nodes; the remaining 15 part indexes are **not yet committed**. The two committed indexes are catalogue assets only: the current `index.html` does not yet load the new JSON assets, so this step does not claim that the Android search UI exposes them. No UI or Android source was changed.
+All three files were read back from the target branch after commit. The complete local extraction contains 17 XML-part indexes and 49,348 nodes; the remaining 14 part indexes are **not yet committed**. The three committed indexes are catalogue assets only: the current `index.html` does not yet load the new JSON assets, so this step does not claim that the Android search UI exposes them. No UI or Android source was changed.
 
 
 ## 6. Keyboard accelerator extraction
@@ -124,6 +125,6 @@ This is a concise profile table, not a complete representation of each workspace
 
 Committed `app/src/main/assets/catalogue/cuix-record-index/cuix-part-record-census-2021.json`. This is a per-part census for all 17 XML parts, preserving the source element-occurrence count and tag counts for each part. It confirms **49,348 total XML element occurrences** across the package. The census is a structural accounting file, not the full per-element record import.
 
-The remaining 15 full per-element JSON indexes are still pending repository upload. The local extraction has those 15 indexes, but they must not be described as committed until each file is uploaded and read back from GitHub. The current two complete part indexes remain `Header.json` and `QuickAccessToolbarRoot.json`; the four focused TSV extractions and their guides remain committed separately.
+The remaining 14 full per-element JSON indexes are still pending repository upload. The local extraction has those 14 indexes, but they must not be described as committed until each file is uploaded and read back from GitHub. The three complete part indexes currently committed are `Header.json`, `QuickAccessToolbarRoot.json` and `DigitizerButtonRoot.json`; the four focused TSV extractions and their guides remain committed separately.
 
 The census includes all parts: AcceleratorRoot, DigitizerButtonRoot, DoubleClickRoot, Header, ImageMenuRoot, MenuGroup, MouseButtonRoot, OverrideRoot, PopMenuRoot, QuickAccessToolbarRoot, QuickPropertiesRoot, RibbonRoot, RolloverTooltipRoot, ScreenMenuRoot, TabletMenuRoot, ToolbarRoot and WorkspaceRoot.
