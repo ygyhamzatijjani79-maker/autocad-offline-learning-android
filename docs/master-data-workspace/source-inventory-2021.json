@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "dataset": "Master Data Workspace source inventory",
+  "baseline": "AutoCAD 2021",
+  "branch": "library/import-autocad-2021-system-variables",
+  "sources": [
+    {
+      "file": "acad.CUIX",
+      "kind": "customization package",
+      "records": 49348,
+      "unit": "XML element occurrences",
+      "status": "extracted-and-indexed",
+      "caveat": "Not 49,348 commands; includes nested metadata, references and UI placements."
+    },
+    {
+      "file": "default.svf",
+      "kind": "system-variable profile snapshot",
+      "records": 847,
+      "unit": "unique variable names",
+      "status": "extracted; individual explanations pending",
+      "caveat": "Captured profile values, not universal factory defaults."
+    },
+    {
+      "file": "acad.pgp",
+      "kind": "command aliases and external command definitions",
+      "records": 400,
+      "unit": "unique alias mappings",
+      "status": "extracted; individual explanations pending",
+      "caveat": "399 alias names; duplicate CP mapping retained; DDUCS conflicting targets preserved; 9 external command definitions separate."
+    },
+    {
+      "file": "acad.mln",
+      "kind": "multiline style definition",
+      "records": 1,
+      "unit": "MLSTYLE record",
+      "status": "extracted; lesson enrichment pending",
+      "caveat": "STANDARD style with 13 group-code/value pairs; a style record, not a command."
+    },
+    {
+      "file": "acad.CUIX CLICommand",
+      "kind": "CLI command-name index",
+      "records": 722,
+      "unit": "unique command names",
+      "status": "extracted; individual documentation in progress",
+      "caveat": "Existing detail file has 726 scoped records, not 722 unique names."
+    }
+  ],
+  "relatedExistingFiles": [
+    "app/src/main/assets/catalogue/cli-commands-2021.json",
+    "app/src/main/assets/catalogue/command-reference-details-2021.json",
+    "app/src/main/assets/catalogue/system-variables-2021.json",
+    "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
+    "app/src/main/assets/catalogue/command-alias-reference-details-2021.json",
+    "app/src/main/assets/catalogue/cuix-element-type-census-2021.json",
+    "app/src/main/assets/catalogue/autocad-library-research-manifest.json"
+  ],
+  "existingCoverage": {
+    "commandDetailRecords": 726,
+    "commandStatuses": {
+      "verified": 34,
+      "official-page-checked": 15,
+      "index-backed-summary": 96,
+      "source-indexed": 581
+    },
+    "systemVariableDetailRecords": 847,
+    "systemVariableStatuses": {
+      "source-indexed": 811,
+      "official-page-checked": 23,
+      "official-release-reference-summary": 13
+    },
+    "aliasDetailRecords": 400
+  }
+}
