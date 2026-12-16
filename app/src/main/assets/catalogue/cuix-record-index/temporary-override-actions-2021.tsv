@@ -1,0 +1,38 @@
+uid	name	description	macro_references
+OVR_0001	Toggles Orthogonal Mode	Toggles Orthogonal Mode	MM_1615,MM_1650
+OVR_0011	Toggles Orthogonal Mode	Toggles Orthogonal Mode	MM_1615,MM_1650
+OVR_0002	Toggles Object Snap Mode	Toggles Object Snap Mode	MM_1616,MM_1651
+OVR_0003	Toggles Polar Mode	Toggles Polar Mode	MM_1617,MM_1652
+OVR_0004	Enables Object Snap Enforcement	Enables Object Snap Enforcement	MM_1618,MM_1653
+OVR_0005	Toggles Object Snap Tracking Mode	Toggles Object Snap Tracking Mode	MM_1619,MM_1654
+OVR_0006	Object Snap Override : Endpoint	Object Snap Override : Endpoint	MM_1620,MM_1655
+OVR_0007	Object Snap Override : Midpoint	Object Snap Override : Midpoint	MM_1621,MM_1656
+OVR_0008	Object Snap Override : Center	Object Snap Override : Center	MM_1622,MM_1657
+OVR_0010	Disable All Snapping and Tracking	Disable All Snapping and Tracking	MM_1623,MM_1658
+OVR_0012	Toggles Object Snap Mode	Toggles Object Snap Mode	MM_1625,MM_1660
+OVR_0013	Toggles Polar Mode	Toggles Polar Mode	MM_1626,MM_1661
+OVR_0014	Enables Object Snap Enforcement	Enables Object Snap Enforcement	MM_1627,MM_1662
+OVR_0015	Toggles Object Snap Tracking Mode	Toggles Object Snap Tracking Mode	MM_1628,MM_1663
+OVR_0016	Object Snap Override : Endpoint	Object Snap Override : Endpoint	MM_1629,MM_1664
+OVR_0017	Object Snap Override : Midpoint	Object Snap Override : Midpoint	MM_1630,MM_1665
+OVR_0018	Object Snap Override : Center	Object Snap Override : Center	MM_1631,MM_1666
+OVR_0020	Disable All Snapping and Tracking	Disable All Snapping and Tracking	MM_1632,MM_1667
+OVR_0021	Toggles Object Snap Mode	Toggles Object Snap Mode	MM_1633,MM_1668
+OVR_0022	Toggles Orthogonal Mode	Toggles Orthogonal Mode	MM_1634,MM_1669
+OVR_0023	Toggles Snap Mode	Toggles Snap Mode	MM_1635,MM_1670
+OVR_0024	Toggles Polar Mode	Toggles Polar Mode	MM_1636,MM_1671
+OVR_0025	Toggles Object Snap Tracking Mode	Toggles Object Snap Tracking Mode	MM_1637,MM_1672
+OVR_0026	Suppress Dynamic Input	Suppress Dynamic Input	MM_1638,MM_1673
+OVR_0027	Object Snap Override : Apparent Intersection	Object Snap Override : Apparent Intersection	MM_1639,MM_1674
+OVR_0028	Object Snap Override : Nearest	Object Snap Override : Nearest	MM_1640,MM_1675
+OVR_0029	Object Snap Override : Quadrant	Object Snap Override : Quadrant	MM_1641,MM_1676
+OVR_0030	Object Snap Override : Parallel	Object Snap Override : Parallel	MM_1642,MM_1677
+OVR_0032	Object Snap Override : Insertion	Object Snap Override : Insertion	MM_1644,MM_1679
+OVR_0033	Object Snap Override : Intersection	Object Snap Override : Intersection	MM_1645,MM_1680
+OVR_0034	Object Snap Override : Node	Object Snap Override : Node	MM_1646,MM_1681
+OVR_0035	Object Snap Override : Perpendicular	Object Snap Override : Perpendicular	MM_1647,MM_1682
+OVR_0036	Object Snap Override : Tangent	Object Snap Override : Tangent	MM_1648,MM_1683
+OVR_0037	Object Snap Override : Extension	Object Snap Override : Extension	MM_1649,MM_1684
+OVR_0038	Toggles Dynamic UCS Mode	Toggles Dynamic UCS Mode	MM_1688,MM_1689
+OVR_0039	Toggles Dynamic UCS Mode	Toggles Dynamic UCS Mode	MM_1690,MM_1691
+OVR_0040	Toggles Dynamic UCS Mode	Toggles Dynamic UCS Mode	MM_1694,MM_1695
