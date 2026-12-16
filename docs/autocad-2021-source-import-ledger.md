@@ -111,3 +111,10 @@ The TSV and guide are repository assets. The Android search UI has not yet been 
 The `OverrideRoot.cui` part has now been extracted into `app/src/main/assets/catalogue/cuix-record-index/temporary-override-actions-2021.tsv`. It contains **38 Override records**, preserving UIDs, names, descriptions and paired internal macro references. The guide is `docs/autocad-2021-cuix-temporary-overrides.md`.
 
 The source names actions for Ortho, Object Snap, Object Snap Tracking, Polar, Snap, Object Snap Enforcement and specific object-snap overrides, plus Dynamic Input and Dynamic UCS behaviors. The actual key combinations are not yet fully reconciled for every record; the TSV is not presented as a complete keyboard chart. Autodesk 2021 Help confirms that `TEMPOVERRIDES` enables/disables temporary override keys (0=Off, 1=On). The guide distinguishes the AutoCAD 2021 system-variable reference from additional later documentation used to explain key-down/key-up behavior.
+
+
+## 9. Workspace profiles
+
+The `WorkspaceRoot.cui` source has been distilled into `app/src/main/assets/catalogue/cuix-record-index/workspace-profiles-2021.tsv`. It records three named workspaces—Drafting & Annotation, 3D Modeling and 3D Basics—and preserves their top-level UI settings, including which one is marked as the default. The guide is `docs/autocad-2021-cuix-workspace-profiles.md`.
+
+This is a concise profile table, not a complete representation of each workspace's nested palette/ribbon placement data. Autodesk 2021 Help explains workspace display control and the WSSAVE/CUI editing workflow.
