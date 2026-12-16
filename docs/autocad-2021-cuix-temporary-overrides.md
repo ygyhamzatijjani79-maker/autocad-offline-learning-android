@@ -2,7 +2,7 @@
 
 ## Extracted source data
 
-The supplied `OverrideRoot.cui` contains **38 Override records**. The extracted records are stored in:
+The supplied `OverrideRoot.cui` contains **37 Override records**. The extracted records are stored in:
 
 `app/src/main/assets/catalogue/cuix-record-index/temporary-override-actions-2021.tsv`
 
@@ -44,4 +44,4 @@ The explanatory details about key-down/key-up behavior above are based on Autode
 
 ## Verification boundary
 
-The 38 source records were extracted and committed as a TSV. The source identifiers and descriptions are source-derived. The exact key assignment and runtime macro behavior have not yet been individually reconciled for every record, so do not present the TSV as a complete key-combination chart.
+The 37 source records were extracted and committed as a TSV. The source identifiers and descriptions are source-derived. The exact key assignment and runtime macro behavior have not yet been individually reconciled for every record, so do not present the TSV as a complete key-combination chart.
