@@ -267,3 +267,10 @@ Imported **50 new command entries in one batch**: ALIGN, 3DALIGN, BEDIT, ARRAYPA
 Verification is deliberately tiered: 3 records (ALIGN, 3DALIGN, BEDIT) have individually checked Autodesk AutoCAD 2021 command pages; the other 47 are clearly marked as index-backed catalogue summaries linked to relevant official 2021 Help topic pages. They are useful concise reference entries, but are **not** counted as individually verified full command pages. The dataset now has 95 entries total: 34 individually verified pages and 47 index-backed summaries.
 
 Manifest metadata was updated separately so the 47 summary records are not misrepresented as individually verified official command pages. The app UI, logo, Android source, main branch, and APK remain unchanged.
+
+
+### Second bulk AutoCAD 2021 command-reference batch (2026-12-16)
+
+Imported **50 additional command entries in one batch**: ARC, RECTANG, PLINE, POLYGON, ELLIPSE, SPLINE, DONUT, POINT, DIVIDE, MEASUREGEOM, BREAK, LENGTHEN, EXPLODE, PEDIT, SPLINEDIT, GROUP, UNGROUP, PURGE, RECOVER, WBLOCK, XREF, XATTACH, XCLIP, PDFATTACH, PDFCLIP, IMAGEATTACH, IMAGECLIP, DRAWORDER, HATCHEDIT, GRADIENT, LAYERSTATE, LAYISO, LAYOFF, LAYON, LAYFRZ, LAYTHW, LAYLCK, LAYULK, MLEADER, QLEADER, DIMSTYLE, DIMEDIT, DIMSPACE, DIMBREAK, DIMTEDIT, UNITS, LIMITS, OSNAP, DSETTINGS, SETVAR. All 50 names were checked against the supplied AutoCAD 2021 Windows CUIX CLI command-name index and confirmed absent from the previous detail dataset before import.
+
+These 50 entries are explicitly classified as **index-backed catalogue summaries**. Their source links point to relevant official Autodesk 2021 Help topics (drawing basics, text/annotation, layer management, XREF/XCLIP, PURGE, WBLOCK); they are not counted as individually verified command pages and do not claim to reproduce every prompt or option. The dataset now contains **145 unique records: 48 individually checked Autodesk 2021 command pages and 97 index-backed summaries**, against 722 indexed command names. Manifest counters and import metadata were synchronized. No UI, logo, Android source, main branch, or APK was changed.
