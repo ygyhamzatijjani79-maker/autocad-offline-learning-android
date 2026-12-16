@@ -248,7 +248,7 @@
       "path": "app/src/main/assets/catalogue/command-reference-details-2021.json",
       "records": 726,
       "kind": "AutoCAD command reference records",
-      "coverage": "Complete indexed-name coverage: 726 of 722 CUIX CLI index names; 145 previous detailed/summary records retained; remaining 581 entries are source-indexed summaries awaiting individual command Help descriptions."
+      "coverage": "All 722 names in the supplied CUIX CLI index are covered. The file contains 726 total records, including 4 legacy reference entries not present in the current CUIX name index."
     },
     {
       "path": "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
@@ -279,7 +279,7 @@
     "commands": {
       "indexedNames": 722,
       "detailedOfficialPages": 48,
-      "status": "complete index-name coverage; detailed command workflows in progress",
+      "status": "complete CUIX index-name coverage; detailed command workflows in progress",
       "referenceRecords": 726,
       "indexBackedSummaries": 97,
       "sourceIndexedEntries": 581
