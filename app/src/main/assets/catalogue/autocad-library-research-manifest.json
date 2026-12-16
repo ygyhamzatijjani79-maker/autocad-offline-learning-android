@@ -315,5 +315,87 @@
       "fullBindingsImported": false,
       "status": "partial examples; full bindings present in source CUIX but normalized app-ready import pending"
     }
+  },
+  "sourceExtraction2021": {
+    "sourceFilesReceivedAndInspectedThisTurn": [
+      {
+        "file": "autocard learning app_024233.zip",
+        "sha256": "902e232b41b3c0ee32f0f4f4ab7a008d50b6dd6a73cc7757ee5228289feee201",
+        "bytes": 274050,
+        "contents": [
+          "acad.CUIX",
+          "acad.mln",
+          "acad.pgp"
+        ]
+      },
+      {
+        "file": "acad.CUIX",
+        "sha256": "ac1a236fdc9104aa804aae7c1ab2f6f7992615e05cc2e0a62d336f5cf00fe7bc",
+        "bytes": 271608,
+        "format": "ZIP package containing 17 CUI XML parts"
+      },
+      {
+        "file": "acad.pgp",
+        "sha256": "efd9d839577313f2c770a0455d22930b5a4318c99f563b8d44d461a3fa7aad9d",
+        "bytes": 15406
+      },
+      {
+        "file": "acad.mln",
+        "sha256": "2b35ce2ced06e0d242e55ce1ae4c7f0bb58b514056075aac738f2921ce0e25f3",
+        "bytes": 197
+      },
+      {
+        "file": "default.svf",
+        "sha256": "f942b8cd2185d77189cb071d4453f0661aa4a71cb8a4dca897e8c105b8ca4ab3",
+        "bytes": 15595
+      }
+    ],
+    "cuixCompleteXmlScan": {
+      "xmlParts": 17,
+      "elementOccurrences": 49348,
+      "distinctElementTypes": 112,
+      "censusFile": "cuix-element-type-census-2021.json",
+      "selectedTypedFamiliesPreviouslyIndexed": 34,
+      "selectedRawOccurrences": 11142,
+      "selectedUniqueTypedRecords": 7397,
+      "qualification": "The complete 49,348-node census covers all XML elements. The existing 7,397 expanded typed records are normalized unique records in 34 selected families; they are not all 49,348 nodes."
+    },
+    "svfProfileValues": {
+      "records": 847,
+      "uniqueNames": 847,
+      "datasetParts": [
+        "system-variable-profile-2021-part-01.tsv",
+        "system-variable-profile-2021-part-02.tsv",
+        "system-variable-profile-2021-part-03.tsv",
+        "system-variable-profile-2021-part-04.tsv",
+        "system-variable-profile-2021-part-05.tsv"
+      ],
+      "redactedPersonalWindowsProfilePaths": 9,
+      "qualification": "These are values captured from one profile snapshot, not Autodesk factory defaults. Nine personal user-profile paths were redacted."
+    },
+    "pgpFullSourceAudit": {
+      "rawAliasMappings": 401,
+      "uniqueAliasMappings": 400,
+      "uniqueAliasNames": 399,
+      "externalCommandDefinitions": 9,
+      "aliasConflict": {
+        "name": "DDUCS",
+        "targets": [
+          "UCS",
+          "UCSMAN"
+        ]
+      },
+      "exactDuplicate": {
+        "name": "CP",
+        "target": "COPY"
+      },
+      "qualification": "Aliases are command-prompt abbreviations. External commands are separate Windows shell-launch definitions."
+    },
+    "mlnSourceAudit": {
+      "records": 1,
+      "style": "STANDARD",
+      "groupCodeValuePairs": 13,
+      "usage": "MLSTYLE defines multiline elements, offsets and properties; this file contributes a style record, not a command."
+    }
   }
 }
