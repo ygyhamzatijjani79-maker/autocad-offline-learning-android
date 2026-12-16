@@ -91,7 +91,7 @@
     "contents": {
       "uniqueCommandNames": 722,
       "commandReferenceRecords": 726,
-      "individuallyLearnerVerifiedCommandRecords": 4,
+      "individuallyLearnerVerifiedCommandRecords": 11,
       "uniqueSystemVariableNames": 847,
       "systemVariableReferenceRecords": 847,
       "pgpAliasRecords": 400,
@@ -99,6 +99,6 @@
       "multilineStyleRecords": 1,
       "cuixElementTypeFamilies": 112
     },
-    "note": "This is a consolidated working JSON for inspection and integration planning. It is not the final researched library. Existing source-indexed and summary-only entries remain explicitly unverified; continue official Autodesk research before final delivery."
+    "note": "Consolidated working JSON updated with verified command batches. It remains an intermediate dataset; source-indexed and summary-only command and system-variable entries still require official-reference enrichment."
   }
 }
