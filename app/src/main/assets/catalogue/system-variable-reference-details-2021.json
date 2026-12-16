@@ -19898,7 +19898,7 @@
       "id": "system-variable:autocad:windows:trimedges",
       "kind": "system-variable",
       "canonicalName": "TRIMEDGES",
-      "description": "AutoCAD 2021 system variable name imported from the supplied default.svf snapshot. Use SETVAR to inspect its current value and enter a new value when the variable is writable. The exact purpose, value type, allowed range, default, and storage behavior should be read from the individual Autodesk Help reference for this variable.",
+      "description": "Controls whether Quick-mode trimming and extending to hatches is limited to hatch boundary edges or also includes objects within hatch patterns.",
       "scope": {
         "product": [
           "AutoCAD"
@@ -19913,12 +19913,12 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/view/ACD/2021/ENU/"
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B93A458E-1A7F-4090-A8CF-87A31C24E404.htm"
       ],
       "verification": {
-        "status": "source-indexed",
+        "status": "official-release-reference-summary",
         "release": "2021",
-        "notes": "Name is imported from the supplied AutoCAD 2021 default.svf snapshot. This entry does not infer a default value, type, valid range, or read/write status from the snapshot."
+        "notes": "Description is summarized from Autodesk's AutoCAD 2021 New Commands and System Variables Reference. The release summary confirms the variable's purpose but does not supply its full type, initial value, valid range, or storage details."
       }
     },
     {
