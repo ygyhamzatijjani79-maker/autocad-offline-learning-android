@@ -7413,7 +7413,7 @@
       "id": "system-variable:autocad:windows:edgemode",
       "kind": "system-variable",
       "canonicalName": "EDGEMODE",
-      "description": "AutoCAD 2021 system variable name imported from the supplied default.svf snapshot. Use SETVAR to inspect its current value and enter a new value when the variable is writable. The exact purpose, value type, allowed range, default, and storage behavior should be read from the individual Autodesk Help reference for this variable.",
+      "description": "Controls whether TRIM and EXTEND use only the selected boundary edge or its implied natural extension.",
       "scope": {
         "product": [
           "AutoCAD"
@@ -7428,13 +7428,26 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/view/ACD/2021/ENU/"
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-ED7D2A22-0C65-49C3-A58E-D10A3BECBE57.htm"
       ],
       "verification": {
-        "status": "source-indexed",
+        "status": "official-page-checked",
         "release": "2021",
-        "notes": "Name is imported from the supplied AutoCAD 2021 default.svf snapshot. This entry does not infer a default value, type, valid range, or read/write status from the snapshot."
-      }
+        "notes": "The official 2021 system-variable page specifies integer type, Registry storage, initial value 0, and the 0/1 behavior."
+      },
+      "type": "Integer",
+      "initialValue": "0",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "Uses the selected edge without extending it."
+        },
+        {
+          "value": "1",
+          "description": "Allows trimming or extending to the imaginary extension of the cutting or boundary edge."
+        }
+      ]
     },
     {
       "id": "system-variable:autocad:windows:elevation",
@@ -19912,7 +19925,7 @@
       "id": "system-variable:autocad:windows:trimextendmode",
       "kind": "system-variable",
       "canonicalName": "TRIMEXTENDMODE",
-      "description": "AutoCAD 2021 system variable name imported from the supplied default.svf snapshot. Use SETVAR to inspect its current value and enter a new value when the variable is writable. The exact purpose, value type, allowed range, default, and storage behavior should be read from the individual Autodesk Help reference for this variable.",
+      "description": "Controls whether TRIM and EXTEND default to Quick or Standard input behavior.",
       "scope": {
         "product": [
           "AutoCAD"
@@ -19927,13 +19940,26 @@
         ]
       },
       "sourceRefs": [
-        "https://help.autodesk.com/view/ACD/2021/ENU/"
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-52B3803E-FADC-4D7B-9BF2-A176C7FB7535.htm"
       ],
       "verification": {
-        "status": "source-indexed",
+        "status": "official-page-checked",
         "release": "2021",
-        "notes": "Name is imported from the supplied AutoCAD 2021 default.svf snapshot. This entry does not infer a default value, type, valid range, or read/write status from the snapshot."
-      }
+        "notes": "The official 2021 system-variable page specifies integer type, Registry storage, initial value 1, and the 0/1 mode definitions."
+      },
+      "type": "Integer",
+      "initialValue": "1",
+      "savedIn": "Registry",
+      "validValues": [
+        {
+          "value": "0",
+          "description": "Standard operation: specify cutting or extension boundaries before selecting objects."
+        },
+        {
+          "value": "1",
+          "description": "Quick operation: all drawing objects can act as boundaries; objects can be selected individually or with a fence/lasso."
+        }
+      ]
     },
     {
       "id": "system-variable:autocad:windows:trimmode",
