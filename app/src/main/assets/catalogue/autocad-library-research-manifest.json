@@ -270,9 +270,9 @@
     },
     {
       "path": "app/src/main/assets/catalogue/command-alias-reference-details-2021.json",
-      "records": 50,
-      "kind": "PGP alias reference subset",
-      "coverage": "partial; first 50 of 400 unique alias mappings; not native command count"
+      "records": 400,
+      "kind": "PGP alias reference records",
+      "coverage": "Complete: all 400 unique alias-to-target mappings from the supplied AutoCAD 2021 Windows acad.pgp mapping; 399 distinct alias names, with conflicting DDUCS targets retained separately. These are shortcuts, not additional native commands."
     }
   ],
   "baselineCompletionStatus": {
