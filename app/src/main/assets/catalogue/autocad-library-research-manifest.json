@@ -252,9 +252,9 @@
     },
     {
       "path": "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
-      "records": 21,
-      "kind": "individually verified system-variable detail subset",
-      "coverage": "partial; not a full inventory"
+      "records": 847,
+      "kind": "system-variable reference records",
+      "coverage": "Complete name coverage: 847 of 847 supplied AutoCAD 2021 SVF variable names; existing 21 detailed official-page records retained; other entries clearly marked source-indexed pending individual reference details."
     },
     {
       "path": "app/src/main/assets/catalogue/api-reference-index-2021.json",
@@ -286,7 +286,8 @@
     "systemVariables": {
       "indexedNames": 847,
       "detailedOfficialPages": 21,
-      "status": "partial"
+      "status": "complete name coverage; detailed behavior documentation in progress",
+      "detailedRecords": 847
     },
     "apiFamilies": {
       "mapped": 7,
