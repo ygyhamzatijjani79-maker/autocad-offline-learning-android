@@ -54,3 +54,8 @@ The 1,542 unique macro-body strings are data attached to macro definitions, not 
 - The SVF contains values from one profile. Values such as user folders are not universal AutoCAD defaults.
 - Aliases are customizable and must be labelled as the supplied AutoCAD 2021 PGP mappings, not universal aliases across all releases.
 - UI control entries must preserve their linked macro IDs and UI locations so later search/category views can filter them correctly.
+
+
+## Complete XML element census (2026-12-16)
+
+The supplied `acad.CUIX` was reopened and all 17 XML parts scanned. The full package contains **49,348 XML element occurrences across 112 element types**. See `app/src/main/assets/catalogue/cuix-element-type-census-2021.json` for the exact count of every tag. This census is broader than the earlier selected 34-family inventory. It includes nested metadata, references, UI placements and other XML nodes; it is not a command count. The 7,397 normalized typed records still describe the selected 34 families only.
