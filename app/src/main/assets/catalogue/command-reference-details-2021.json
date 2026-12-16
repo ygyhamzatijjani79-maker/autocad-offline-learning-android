@@ -1622,7 +1622,8 @@
       "usage": "Set the fillet radius with the Radius option, then select the first and second objects near the ends where the rounded corner should connect. The pick locations influence the resulting arc. If the objects intersect, AutoCAD trims them to the arc; if they do not intersect, it extends them until they meet. A radius of 0 creates a sharp corner by trimming or extending the objects without adding an arc. The radius remains current for later fillets until changed. Objects too short to accommodate the radius are not modified.",
       "scope": {
         "product": [
-          "AutoCAD"
+          "AutoCAD",
+          "AutoCAD LT"
         ],
         "platform": [
           "Windows desktop"
