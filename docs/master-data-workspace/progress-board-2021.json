@@ -16,7 +16,7 @@
         "index-backed-summary": 96,
         "source-indexed": 581
       },
-      "status": "queued-for-record-level-review"
+      "status": "3 of 722 unique command names individually documented and verified; 719 remain"
     },
     {
       "id": "system-variables",
@@ -60,6 +60,19 @@
       "id": "integration",
       "name": "Android catalogue/search integration",
       "status": "not-started; wait until dataset review and validation complete"
+    },
+    {
+      "id": "command-batch-01",
+      "name": "Individually verified command batch 01",
+      "sourceCount": 3,
+      "records": [
+        "LINE",
+        "CIRCLE",
+        "TRIM"
+      ],
+      "status": "completed",
+      "artifact": "docs/master-data-workspace/command-research-verified-batch-01.json",
+      "verifiedOn": "2026-12-16"
     }
   ],
   "qualityRules": [
@@ -70,5 +83,6 @@
     "Preserve duplicate/conflicting PGP alias mappings with provenance.",
     "Attach official Autodesk source references to verified explanations.",
     "Mark unavailable or uncertain details as not verified rather than inventing them."
-  ]
+  ],
+  "lastUpdated": "2026-12-16"
 }
