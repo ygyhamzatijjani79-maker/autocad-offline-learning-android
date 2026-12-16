@@ -1,0 +1,4 @@
+uid	workspace_name	start_on	scrollbars	screen_menus	status_bar	navigation_bar	menu_bar	layout_model_tabs	default_workspace
+WS_Anno2DDraft	Drafting & Annotation	ignore	ignore	off	ApplicationOnly	on	off	on	true
+WS_3DModeling	3D Modeling	Model	off	off	ApplicationOnly	on	off	on	false
+WS_SM_0001	3D Basics	ignore	ignore	ignore	ApplicationOnly	on	off	on	false
