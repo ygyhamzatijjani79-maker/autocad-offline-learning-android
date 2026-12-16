@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 command research — verified batch 01",
+  "baseline": {
+    "product": "AutoCAD",
+    "release": "2021",
+    "platform": "Windows desktop"
+  },
+  "verifiedOn": "2026-12-16",
+  "method": "Individual Autodesk AutoCAD 2021 command-reference pages were opened and checked. Learner explanations below paraphrase those pages and preserve the documented prompt behavior.",
+  "records": [
+    {
+      "id": "command:autocad:windows:line",
+      "canonicalName": "LINE",
+      "kind": "command",
+      "summary": "Creates connected straight line segments. Each segment is a separate line object, so individual segments can be selected and edited independently.",
+      "purpose": "Use LINE to draw straight edges, boundaries, construction geometry and other linear parts of a 2D or 3D drawing.",
+      "howToUse": [
+        "Type LINE in the Command window and press Enter. The PGP alias L is also available in the supplied AutoCAD 2021 alias file.",
+        "At Specify first point, click the starting location or enter coordinates.",
+        "At Specify next point, click or enter the next endpoint. Continue to create further connected segments.",
+        "Press Enter to finish. Use Close when prompted to connect the final segment back to the first point."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Specify first point",
+          "behavior": "Sets the starting point. Object Snap or Grid Snap can help place it accurately. Pressing Enter can continue from the endpoint of the most recently drawn line, polyline or arc; after an arc, the new line is tangent to that arc."
+        },
+        {
+          "name": "Specify next point",
+          "behavior": "Sets the endpoint of the next line segment. Polar tracking, Object Snap tracking and direct distance entry can be used."
+        },
+        {
+          "name": "Close",
+          "behavior": "Connects the first and last segments."
+        },
+        {
+          "name": "Undo",
+          "behavior": "Removes the most recent segment in the current LINE sequence."
+        }
+      ],
+      "practicalExample": "To draw a 5-unit horizontal segment from the origin, start LINE, specify 0,0, then specify 5,0, and press Enter. Coordinate entry behavior depends on Dynamic Input: Autodesk documents #X,Y for absolute coordinates when Dynamic Input is on, and X,Y when it is off; relative coordinates use X,Y with Dynamic Input on and @X,Y with it off.",
+      "importantNotes": [
+        "LINE creates separate line objects for separate segments; it does not create one joined polyline object.",
+        "F12 toggles Dynamic Input. Coordinate entry syntax changes depending on whether Dynamic Input is enabled."
+      ],
+      "aliases": [
+        "L"
+      ],
+      "relatedCommands": [
+        "PLINE",
+        "PEDIT",
+        "OFFSET",
+        "TRIM"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-E8C1190C-A26C-484C-ADDD-DDF81666F69F.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias source",
+        "notes": "The LINE command page was opened and its purpose, prompts, Close, Undo and coordinate-entry notes were checked. Alias L was checked against the supplied AutoCAD 2021 PGP-derived alias catalogue."
+      }
+    },
+    {
+      "id": "command:autocad:windows:circle",
+      "canonicalName": "CIRCLE",
+      "kind": "command",
+      "summary": "Creates a circle using a center and radius or diameter, or by defining geometric relationships with points and tangent objects.",
+      "purpose": "Use CIRCLE for circular geometry such as columns, pipes, round openings, fixtures, arcs' construction geometry and other circular plan elements.",
+      "howToUse": [
+        "Type CIRCLE and press Enter. The supplied AutoCAD 2021 PGP alias C also invokes CIRCLE.",
+        "For the standard method, specify the center point.",
+        "Choose Radius and enter the radius, or choose Diameter and enter the full diameter.",
+        "Alternatively, choose one of the construction methods such as 3P, 2P, TTR or Tan-Tan-Tan and provide the required points or objects."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Center Point",
+          "behavior": "Creates a circle from a center point and a radius or diameter."
+        },
+        {
+          "name": "Radius",
+          "behavior": "Accepts a numeric radius or a point defining the radius."
+        },
+        {
+          "name": "Diameter",
+          "behavior": "Accepts a numeric diameter or a second point defining the diameter."
+        },
+        {
+          "name": "3P (Three Points)",
+          "behavior": "Creates a circle passing through three points on its circumference."
+        },
+        {
+          "name": "Tan, Tan, Tan",
+          "behavior": "Creates a circle tangent to three selected objects."
+        },
+        {
+          "name": "2P (Two Points)",
+          "behavior": "Creates a circle using two endpoints of its diameter."
+        },
+        {
+          "name": "TTR (Tangent, Tangent, Radius)",
+          "behavior": "Creates a circle tangent to two objects with a specified radius. If multiple solutions are possible, AutoCAD chooses the circle whose tangent points are closest to the selected points."
+        }
+      ],
+      "practicalExample": "To draw a circle of 1500 mm diameter, start CIRCLE, specify its center, choose Diameter, and enter 1500. The drawing units must already be set as intended; the command accepts the numeric value in the current drawing's units.",
+      "importantNotes": [
+        "Radius is half the diameter. Do not enter a diameter value when the command is asking for radius.",
+        "The 3P, 2P and tangent methods are alternative geometric construction methods, not separate commands."
+      ],
+      "aliases": [
+        "C"
+      ],
+      "relatedCommands": [
+        "ARC",
+        "OFFSET",
+        "DONUT"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-C60B6D5D-AAEB-420F-917F-6E6B47E92F48.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias source",
+        "notes": "The individual 2021 CIRCLE reference was opened and its center/radius/diameter, 3P, TTT, 2P and TTR methods checked. Alias C was checked against the supplied PGP-derived alias catalogue."
+      }
+    },
+    {
+      "id": "command:autocad:windows:trim",
+      "canonicalName": "TRIM",
+      "kind": "command",
+      "summary": "Cuts away selected portions of objects so their remaining ends meet the edges or boundaries of other objects.",
+      "purpose": "Use TRIM to clean intersections and remove unwanted line, arc or other object portions after drawing or offsetting geometry.",
+      "howToUse": [
+        "Type TRIM and press Enter. The supplied AutoCAD 2021 PGP alias TR also invokes TRIM.",
+        "In Standard mode, select one or more cutting-edge objects and press Enter. Then select the portions of objects to remove.",
+        "To use all objects as potential cutting boundaries in Standard mode, press Enter at the first Select Objects prompt.",
+        "In Quick mode, select the portions to trim directly; all objects act as potential cutting edges.",
+        "Press Enter to finish. Shift-selecting an object during trimming extends it instead of trimming it."
+      ],
+      "promptsAndOptions": [
+        {
+          "name": "Quick mode",
+          "behavior": "All objects automatically act as cutting edges. Select objects individually, use a freehand selection path, or define a crossing Fence. Objects selected that cannot be trimmed are deleted instead."
+        },
+        {
+          "name": "Standard mode",
+          "behavior": "First select boundaries and press Enter, then select the portions to trim. Press Enter at the first selection prompt to use all objects as boundaries."
+        },
+        {
+          "name": "Select cutting edges",
+          "behavior": "Specifies one or more objects used as trim boundaries. The command projects cutting edges and objects being trimmed onto the current UCS XY plane."
+        },
+        {
+          "name": "Shift-select to extend",
+          "behavior": "Extends the selected object instead of trimming it."
+        },
+        {
+          "name": "Fence",
+          "behavior": "Selects objects crossed by a temporary multi-segment fence; the fence does not need to form a closed loop."
+        },
+        {
+          "name": "Crossing",
+          "behavior": "Selects objects within or crossing a rectangular area defined by two points."
+        },
+        {
+          "name": "Mode",
+          "behavior": "Chooses Quick or Standard as the default trim mode."
+        },
+        {
+          "name": "Project",
+          "behavior": "Controls projection: None trims only objects intersecting in 3D; UCS projects to the current UCS XY plane; View projects along the current view direction."
+        },
+        {
+          "name": "Edge",
+          "behavior": "Controls whether the cutting edge is extended along its natural path. Extend sets EDGEMODE to 1; No Extend sets EDGEMODE to 0."
+        },
+        {
+          "name": "Erase",
+          "behavior": "Deletes selected objects without leaving TRIM."
+        },
+        {
+          "name": "Undo",
+          "behavior": "Reverses the most recent TRIM change."
+        }
+      ],
+      "practicalExample": "If two wall-outline lines cross and one line should stop at the other, start TRIM, use the intersecting line as the cutting boundary in Standard mode, press Enter, then click the unwanted portion of the line. Finish with Enter.",
+      "importantNotes": [
+        "Be careful in Quick mode: an object selected for trimming that cannot be trimmed may be deleted.",
+        "TRIMEXTENDMODE controls whether Quick or Standard behavior is the default.",
+        "For hatch boundaries, Autodesk warns not to use Edge > Extend when gaps exist in trim boundaries."
+      ],
+      "aliases": [
+        "TR"
+      ],
+      "relatedCommands": [
+        "EXTEND",
+        "OFFSET",
+        "BREAK",
+        "FILLET"
+      ],
+      "scope": {
+        "product": "AutoCAD",
+        "platform": "Windows desktop",
+        "release": "2021"
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-B1A185EF-07C6-4C53-A76F-05ADE11F5C32.htm",
+        "source:autocad-2021-pgp"
+      ],
+      "verification": {
+        "status": "verified",
+        "sourceType": "Individual Autodesk AutoCAD 2021 command reference plus supplied PGP alias source",
+        "notes": "The individual 2021 TRIM reference was opened and Quick/Standard modes, prompts, projection, Edge, Erase and Undo behavior were checked. Alias TR was checked against the supplied PGP-derived alias catalogue."
+      }
+    }
+  ],
+  "batchSummary": {
+    "records": 3,
+    "verified": 3,
+    "remainingUniqueCommandNames": 719,
+    "remainingDocumentationWork": "Continue researching the remaining source-indexed and partially documented command names; do not infer that the full 722-command catalogue is complete."
+  }
+}
