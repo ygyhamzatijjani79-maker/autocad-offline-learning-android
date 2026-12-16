@@ -1,0 +1,2275 @@
+{
+  "schemaVersion": 1,
+  "dataset": "AutoCAD 2021 Windows PGP command alias reference",
+  "checkedDate": "2026-12-16",
+  "scope": {
+    "product": "AutoCAD",
+    "platform": "Windows desktop",
+    "release": "2021"
+  },
+  "sourcePolicy": "Aliases are transcribed from the supplied AutoCAD 2021 acad.pgp alias mapping. This records shortcut-to-command mappings, not standalone native commands. Conflicting mappings remain separately represented in the source index.",
+  "sources": [
+    {
+      "id": "source:autocad-2021-pgp",
+      "title": "AutoCAD 2021 acad.pgp alias mapping (user-supplied source archive)",
+      "url": "https://help.autodesk.com/view/ACD/2021/ENU/",
+      "sourceType": "uploaded-file",
+      "release": "2021",
+      "fileName": "acad.pgp",
+      "verifiedOn": "2026-12-16",
+      "notes": "The alias rows are sourced from the supplied AutoCAD 2021 PGP file already imported into command-aliases-2021.json; the Help URL is general release documentation, not a claim that Autodesk Help individually lists each alias."
+    }
+  ],
+  "records": [
+    {
+      "id": "alias:autocad:windows:3a",
+      "kind": "alias",
+      "canonicalName": "3A",
+      "displayNames": [
+        "3A"
+      ],
+      "summary": "AutoCAD command-line alias for *3DARRAY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3A"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3darray",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3A",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3dmirror",
+      "kind": "alias",
+      "canonicalName": "3DMIRROR",
+      "displayNames": [
+        "3DMIRROR"
+      ],
+      "summary": "AutoCAD command-line alias for *MIRROR3D.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3DMIRROR"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:mirror3d",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3DMIRROR",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3dnavigate",
+      "kind": "alias",
+      "canonicalName": "3DNavigate",
+      "displayNames": [
+        "3DNavigate"
+      ],
+      "summary": "AutoCAD command-line alias for *3DWALK.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3DNavigate"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dwalk",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3DNAVIGATE",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3do",
+      "kind": "alias",
+      "canonicalName": "3DO",
+      "displayNames": [
+        "3DO"
+      ],
+      "summary": "AutoCAD command-line alias for *3DORBIT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3DO"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dorbit",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3DO",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3dp",
+      "kind": "alias",
+      "canonicalName": "3DP",
+      "displayNames": [
+        "3DP"
+      ],
+      "summary": "AutoCAD command-line alias for *3DPRINT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3DP"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dprint",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3DP",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3dplot",
+      "kind": "alias",
+      "canonicalName": "3DPLOT",
+      "displayNames": [
+        "3DPLOT"
+      ],
+      "summary": "AutoCAD command-line alias for *3DPRINT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3DPLOT"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dprint",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3DPLOT",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3dw",
+      "kind": "alias",
+      "canonicalName": "3DW",
+      "displayNames": [
+        "3DW"
+      ],
+      "summary": "AutoCAD command-line alias for *3DWALK.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3DW"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dwalk",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3DW",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3f",
+      "kind": "alias",
+      "canonicalName": "3F",
+      "displayNames": [
+        "3F"
+      ],
+      "summary": "AutoCAD command-line alias for *3DFACE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3F"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dface",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3F",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3m",
+      "kind": "alias",
+      "canonicalName": "3M",
+      "displayNames": [
+        "3M"
+      ],
+      "summary": "AutoCAD command-line alias for *3DMOVE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3M"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dmove",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3M",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3p",
+      "kind": "alias",
+      "canonicalName": "3P",
+      "displayNames": [
+        "3P"
+      ],
+      "summary": "AutoCAD command-line alias for *3DPOLY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3P"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dpoly",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3P",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3r",
+      "kind": "alias",
+      "canonicalName": "3R",
+      "displayNames": [
+        "3R"
+      ],
+      "summary": "AutoCAD command-line alias for *3DROTATE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3R"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3drotate",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3R",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3s",
+      "kind": "alias",
+      "canonicalName": "3S",
+      "displayNames": [
+        "3S"
+      ],
+      "summary": "AutoCAD command-line alias for *3DSCALE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3S"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dscale",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3S",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:a",
+      "kind": "alias",
+      "canonicalName": "A",
+      "displayNames": [
+        "A"
+      ],
+      "summary": "AutoCAD command-line alias for *ARC.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "A"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:arc",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:A",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ac",
+      "kind": "alias",
+      "canonicalName": "AC",
+      "displayNames": [
+        "AC"
+      ],
+      "summary": "AutoCAD command-line alias for *BACTION.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "AC"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:baction",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:AC",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:adc",
+      "kind": "alias",
+      "canonicalName": "ADC",
+      "displayNames": [
+        "ADC"
+      ],
+      "summary": "AutoCAD command-line alias for *ADCENTER.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ADC"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:adcenter",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ADC",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:aectoacad",
+      "kind": "alias",
+      "canonicalName": "AECTOACAD",
+      "displayNames": [
+        "AECTOACAD"
+      ],
+      "summary": "AutoCAD command-line alias for *-ExportToAutoCAD.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "AECTOACAD"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-exporttoautocad",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:AECTOACAD",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:aa",
+      "kind": "alias",
+      "canonicalName": "AA",
+      "displayNames": [
+        "AA"
+      ],
+      "summary": "AutoCAD command-line alias for *AREA.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "AA"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:area",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:AA",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:al",
+      "kind": "alias",
+      "canonicalName": "AL",
+      "displayNames": [
+        "AL"
+      ],
+      "summary": "AutoCAD command-line alias for *ALIGN.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "AL"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:align",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:AL",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:3al",
+      "kind": "alias",
+      "canonicalName": "3AL",
+      "displayNames": [
+        "3AL"
+      ],
+      "summary": "AutoCAD command-line alias for *3DALIGN.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "3AL"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:3dalign",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:3AL",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ap",
+      "kind": "alias",
+      "canonicalName": "AP",
+      "displayNames": [
+        "AP"
+      ],
+      "summary": "AutoCAD command-line alias for *APPLOAD.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "AP"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:appload",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:AP",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:aplay",
+      "kind": "alias",
+      "canonicalName": "APLAY",
+      "displayNames": [
+        "APLAY"
+      ],
+      "summary": "AutoCAD command-line alias for *ALLPLAY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "APLAY"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:allplay",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:APLAY",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ar",
+      "kind": "alias",
+      "canonicalName": "AR",
+      "displayNames": [
+        "AR"
+      ],
+      "summary": "AutoCAD command-line alias for *ARRAY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "AR"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:array",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:AR",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-ar",
+      "kind": "alias",
+      "canonicalName": "-AR",
+      "displayNames": [
+        "-AR"
+      ],
+      "summary": "AutoCAD command-line alias for *-ARRAY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-AR"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-array",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-AR",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:arr",
+      "kind": "alias",
+      "canonicalName": "ARR",
+      "displayNames": [
+        "ARR"
+      ],
+      "summary": "AutoCAD command-line alias for *ACTRECORD.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ARR"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:actrecord",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ARR",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:arm",
+      "kind": "alias",
+      "canonicalName": "ARM",
+      "displayNames": [
+        "ARM"
+      ],
+      "summary": "AutoCAD command-line alias for *ACTUSERMESSAGE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ARM"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:actusermessage",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ARM",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-arm",
+      "kind": "alias",
+      "canonicalName": "-ARM",
+      "displayNames": [
+        "-ARM"
+      ],
+      "summary": "AutoCAD command-line alias for *-ACTUSERMESSAGE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-ARM"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-actusermessage",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-ARM",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:aru",
+      "kind": "alias",
+      "canonicalName": "ARU",
+      "displayNames": [
+        "ARU"
+      ],
+      "summary": "AutoCAD command-line alias for *ACTUSERINPUT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ARU"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:actuserinput",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ARU",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ars",
+      "kind": "alias",
+      "canonicalName": "ARS",
+      "displayNames": [
+        "ARS"
+      ],
+      "summary": "AutoCAD command-line alias for *ACTSTOP.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ARS"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:actstop",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ARS",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-ars",
+      "kind": "alias",
+      "canonicalName": "-ARS",
+      "displayNames": [
+        "-ARS"
+      ],
+      "summary": "AutoCAD command-line alias for *-ACTSTOP.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-ARS"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-actstop",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-ARS",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ati",
+      "kind": "alias",
+      "canonicalName": "ATI",
+      "displayNames": [
+        "ATI"
+      ],
+      "summary": "AutoCAD command-line alias for *ATTIPEDIT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ATI"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:attipedit",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ATI",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:att",
+      "kind": "alias",
+      "canonicalName": "ATT",
+      "displayNames": [
+        "ATT"
+      ],
+      "summary": "AutoCAD command-line alias for *ATTDEF.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ATT"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:attdef",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ATT",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-att",
+      "kind": "alias",
+      "canonicalName": "-ATT",
+      "displayNames": [
+        "-ATT"
+      ],
+      "summary": "AutoCAD command-line alias for *-ATTDEF.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-ATT"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-attdef",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-ATT",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ate",
+      "kind": "alias",
+      "canonicalName": "ATE",
+      "displayNames": [
+        "ATE"
+      ],
+      "summary": "AutoCAD command-line alias for *ATTEDIT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ATE"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:attedit",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ATE",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-ate",
+      "kind": "alias",
+      "canonicalName": "-ATE",
+      "displayNames": [
+        "-ATE"
+      ],
+      "summary": "AutoCAD command-line alias for *-ATTEDIT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-ATE"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-attedit",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-ATE",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:atte",
+      "kind": "alias",
+      "canonicalName": "ATTE",
+      "displayNames": [
+        "ATTE"
+      ],
+      "summary": "AutoCAD command-line alias for *-ATTEDIT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "ATTE"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-attedit",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:ATTE",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:b",
+      "kind": "alias",
+      "canonicalName": "B",
+      "displayNames": [
+        "B"
+      ],
+      "summary": "AutoCAD command-line alias for *BLOCK.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "B"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:block",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:B",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-b",
+      "kind": "alias",
+      "canonicalName": "-B",
+      "displayNames": [
+        "-B"
+      ],
+      "summary": "AutoCAD command-line alias for *-BLOCK.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-B"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-block",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-B",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:bc",
+      "kind": "alias",
+      "canonicalName": "BC",
+      "displayNames": [
+        "BC"
+      ],
+      "summary": "AutoCAD command-line alias for *BCLOSE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BC"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:bclose",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BC",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:be",
+      "kind": "alias",
+      "canonicalName": "BE",
+      "displayNames": [
+        "BE"
+      ],
+      "summary": "AutoCAD command-line alias for *BEDIT.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BE"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:bedit",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BE",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:bh",
+      "kind": "alias",
+      "canonicalName": "BH",
+      "displayNames": [
+        "BH"
+      ],
+      "summary": "AutoCAD command-line alias for *HATCH.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BH"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:hatch",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BH",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:blendsrf",
+      "kind": "alias",
+      "canonicalName": "BLENDSRF",
+      "displayNames": [
+        "BLENDSRF"
+      ],
+      "summary": "AutoCAD command-line alias for *SURFBLEND.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BLENDSRF"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:surfblend",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BLENDSRF",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:bo",
+      "kind": "alias",
+      "canonicalName": "BO",
+      "displayNames": [
+        "BO"
+      ],
+      "summary": "AutoCAD command-line alias for *BOUNDARY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BO"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:boundary",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BO",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:-bo",
+      "kind": "alias",
+      "canonicalName": "-BO",
+      "displayNames": [
+        "-BO"
+      ],
+      "summary": "AutoCAD command-line alias for *-BOUNDARY.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "-BO"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:-boundary",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:-BO",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:br",
+      "kind": "alias",
+      "canonicalName": "BR",
+      "displayNames": [
+        "BR"
+      ],
+      "summary": "AutoCAD command-line alias for *BREAK.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BR"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:break",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BR",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:bs",
+      "kind": "alias",
+      "canonicalName": "BS",
+      "displayNames": [
+        "BS"
+      ],
+      "summary": "AutoCAD command-line alias for *BSAVE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BS"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:bsave",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BS",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:bvs",
+      "kind": "alias",
+      "canonicalName": "BVS",
+      "displayNames": [
+        "BVS"
+      ],
+      "summary": "AutoCAD command-line alias for *BVSTATE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "BVS"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:bvstate",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:BVS",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:c",
+      "kind": "alias",
+      "canonicalName": "C",
+      "displayNames": [
+        "C"
+      ],
+      "summary": "AutoCAD command-line alias for *CIRCLE.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "C"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:circle",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:C",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:cam",
+      "kind": "alias",
+      "canonicalName": "CAM",
+      "displayNames": [
+        "CAM"
+      ],
+      "summary": "AutoCAD command-line alias for *CAMERA.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "CAM"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:camera",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:CAM",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:cbar",
+      "kind": "alias",
+      "canonicalName": "CBAR",
+      "displayNames": [
+        "CBAR"
+      ],
+      "summary": "AutoCAD command-line alias for *CONSTRAINTBAR.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "CBAR"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:constraintbar",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:CBAR",
+        "mergedSourceIds": []
+      }
+    },
+    {
+      "id": "alias:autocad:windows:ch",
+      "kind": "alias",
+      "canonicalName": "CH",
+      "displayNames": [
+        "CH"
+      ],
+      "summary": "AutoCAD command-line alias for *PROPERTIES.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ],
+        "edition": [
+          "Standard"
+        ]
+      },
+      "aliases": [
+        "CH"
+      ],
+      "availability": [
+        {
+          "version": "2021",
+          "status": "available",
+          "behavior": "Invokes the mapped AutoCAD command target from the command line.",
+          "options": []
+        }
+      ],
+      "relations": [
+        {
+          "type": "alias-of",
+          "targetId": "command:autocad:windows:properties",
+          "note": "Target as recorded in the AutoCAD 2021 PGP alias mapping; target may require resolution against command catalogue."
+        }
+      ],
+      "sourceRefs": [
+        "source:autocad-2021-pgp"
+      ],
+      "deduplication": {
+        "identityKey": "pgp-alias:CH",
+        "mergedSourceIds": []
+      }
+    }
+  ]
+}
