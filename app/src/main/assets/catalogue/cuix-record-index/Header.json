@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "source": "acad.CUIX",
+  "version": "2021",
+  "platform": "Windows desktop",
+  "xmlPart": "Header.cui",
+  "recordCount": 16,
+  "tagCounts": {
+    "CommonConfiguration": 1,
+    "CommonItems": 1,
+    "ContentSource": 2,
+    "ContentSources": 1,
+    "CustSection": 1,
+    "FileReferences": 1,
+    "FileVersion": 1,
+    "Header": 1,
+    "ModifiedRev": 1,
+    "PartialMenuFile": 5,
+    "ToolTipFileReferences": 1
+  },
+  "records": [
+    {"path":"/0","tag":"CustSection","childTags":["FileVersion","Header"]},
+    {"path":"/0/0","tag":"FileVersion","attributes":{"MajorVersion":"0","MinorVersion":"6","IncrementalVersion":"1","UserVersion":"0"}},
+    {"path":"/0/1","tag":"Header","childTags":["FileReferences","CommonConfiguration"]},
+    {"path":"/0/1/0","tag":"FileReferences","childTags":["ToolTipFileReferences"]},
+    {"path":"/0/1/0/0","tag":"ToolTipFileReferences","childTags":["ContentSources"]},
+    {"path":"/0/1/0/0/0","tag":"ContentSources","childTags":["ContentSource","ContentSource"]},
+    {"path":"/0/1/0/0/0/0","tag":"ContentSource","text":"AcCommandToolTips;component/CommandToolTips.xaml"},
+    {"path":"/0/1/0/0/0/1","tag":"ContentSource","text":"VerticalTips;component/CommandToolTips.xaml"},
+    {"path":"/0/1/1","tag":"CommonConfiguration","childTags":["CommonItems"]},
+    {"path":"/0/1/1/0","tag":"CommonItems","childTags":["ModifiedRev","PartialMenuFile","PartialMenuFile","PartialMenuFile","PartialMenuFile","PartialMenuFile"]},
+    {"path":"/0/1/1/0/0","tag":"ModifiedRev","attributes":{"MajorVersion":"18","MinorVersion":"0","UserVersion":"0"}},
+    {"path":"/0/1/1/0/1","tag":"PartialMenuFile","text":"custom.cuix"},
+    {"path":"/0/1/1/0/2","tag":"PartialMenuFile","text":"modeldoc.cuix"},
+    {"path":"/0/1/1/0/3","tag":"PartialMenuFile","text":"acetmain.cuix"},
+    {"path":"/0/1/1/0/4","tag":"PartialMenuFile","text":"appmanager.cuix"},
+    {"path":"/0/1/1/0/5","tag":"PartialMenuFile","text":"featuredapps.cuix"}
+  ]
+}
