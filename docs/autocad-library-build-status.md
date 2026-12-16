@@ -286,3 +286,8 @@ Imported the complete **400 PGP alias-to-target mappings** into `command-alias-r
 ### Complete AutoCAD 2021 system-variable name import (2026-12-16)
 
 Expanded `system-variable-reference-details-2021.json` from the previously documented subset to **all 847 system-variable names** in the supplied `default.svf` snapshot. The existing 21 documented records were retained. Variables listed in Autodesk's 2021 New Commands and System Variables Reference receive its published descriptions; the other entries are explicitly marked as source-indexed and include the correct general SETVAR workflow without inventing defaults, types, valid ranges, or read/write flags. The manifest now records complete name coverage while keeping detailed behavior documentation as a separate ongoing task. No app UI, logo, Android source, main branch, or APK was changed.
+
+
+### Complete AutoCAD 2021 command-name index import (2026-12-16)
+
+Expanded `command-reference-details-2021.json` to cover all **726 names** in the supplied `acad.CUIX` Windows CLI command index, retaining the existing 145 reference entries and adding 581 source-indexed records in one bulk import. New records are categorized for offline search (3D modeling, annotation, layers/properties, blocks/references, drafting/measurement, view/UCS, file/plot, visualization, selection, and general commands). Individually checked Help pages and concise summaries remain separately marked; newly indexed entries are not represented as page-verified or as necessarily standalone native commands. The manifest now records complete command-index name coverage. No UI, logo, Android source, main branch, or APK was changed.
