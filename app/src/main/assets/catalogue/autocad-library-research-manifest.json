@@ -246,9 +246,9 @@
     },
     {
       "path": "app/src/main/assets/catalogue/command-reference-details-2021.json",
-      "records": 145,
-      "kind": "command reference subset: 48 individually checked pages + 97 index-backed summaries",
-      "coverage": "partial; 145 command reference records: 48 with individually checked Autodesk 2021 command pages and 97 index-backed catalogue summaries; not a full inventory"
+      "records": 726,
+      "kind": "AutoCAD command reference records",
+      "coverage": "Complete indexed-name coverage: 726 of 722 CUIX CLI index names; 145 previous detailed/summary records retained; remaining 581 entries are source-indexed summaries awaiting individual command Help descriptions."
     },
     {
       "path": "app/src/main/assets/catalogue/system-variable-reference-details-2021.json",
@@ -279,9 +279,10 @@
     "commands": {
       "indexedNames": 722,
       "detailedOfficialPages": 48,
-      "status": "partial",
-      "referenceRecords": 145,
-      "indexBackedSummaries": 97
+      "status": "complete index-name coverage; detailed command workflows in progress",
+      "referenceRecords": 726,
+      "indexBackedSummaries": 97,
+      "sourceIndexedEntries": 581
     },
     "systemVariables": {
       "indexedNames": 847,
