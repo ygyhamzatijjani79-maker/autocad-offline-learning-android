@@ -6,7 +6,7 @@
     "product": "AutoCAD / AutoCAD LT",
     "platform": "Windows desktop",
     "version": "2021",
-    "coverageStatus": "partial; 95 command reference records: 48 with individually checked Autodesk 2021 command pages and 47 index-backed catalogue summaries; not a full inventory"
+    "coverageStatus": "partial; 145 command reference records: 48 with individually checked Autodesk 2021 command pages and 97 index-backed catalogue summaries; not a full inventory"
   },
   "records": [
     {
@@ -2699,7 +2699,1407 @@
         "status": "index-backed-summary",
         "notes": "Command name is present in the supplied AutoCAD 2021 CUIX CLI command index. The linked 2021 Help topic confirms the relevant command family or workflow; this concise summary is a catalogue-level description, not an individually checked full command page or exhaustive prompt reference."
       }
+    },
+    {
+      "id": "command:autocad:windows:arc",
+      "kind": "command",
+      "canonicalName": "ARC",
+      "summary": "Creates an arc segment using points and geometric parameters.",
+      "usage": "Creates an arc segment using points and geometric parameters. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:rectang",
+      "kind": "command",
+      "canonicalName": "RECTANG",
+      "summary": "Creates a closed rectangular polyline using corner points, dimensions, area, rotation, or corner treatments.",
+      "usage": "Creates a closed rectangular polyline using corner points, dimensions, area, rotation, or corner treatments. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pline",
+      "kind": "command",
+      "canonicalName": "PLINE",
+      "summary": "Creates a connected 2D polyline composed of line and arc segments.",
+      "usage": "Creates a connected 2D polyline composed of line and arc segments. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:polygon",
+      "kind": "command",
+      "canonicalName": "POLYGON",
+      "summary": "Creates a regular closed polygon from a center or edge definition.",
+      "usage": "Creates a regular closed polygon from a center or edge definition. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:ellipse",
+      "kind": "command",
+      "canonicalName": "ELLIPSE",
+      "summary": "Creates an ellipse or elliptical arc using axis and geometric input.",
+      "usage": "Creates an ellipse or elliptical arc using axis and geometric input. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:spline",
+      "kind": "command",
+      "canonicalName": "SPLINE",
+      "summary": "Creates a smooth curve defined by fit points or control vertices.",
+      "usage": "Creates a smooth curve defined by fit points or control vertices. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:donut",
+      "kind": "command",
+      "canonicalName": "DONUT",
+      "summary": "Creates a filled ring or solid disk using inside and outside diameters.",
+      "usage": "Creates a filled ring or solid disk using inside and outside diameters. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:point",
+      "kind": "command",
+      "canonicalName": "POINT",
+      "summary": "Creates a point object at a specified coordinate.",
+      "usage": "Creates a point object at a specified coordinate. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:divide",
+      "kind": "command",
+      "canonicalName": "DIVIDE",
+      "summary": "Places point objects or blocks at equal intervals along an object.",
+      "usage": "Places point objects or blocks at equal intervals along an object. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:measuregeom",
+      "kind": "command",
+      "canonicalName": "MEASUREGEOM",
+      "summary": "Measures geometric quantities such as distance, radius, angle, area, and volume.",
+      "usage": "Measures geometric quantities such as distance, radius, angle, area, and volume. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:break",
+      "kind": "command",
+      "canonicalName": "BREAK",
+      "summary": "Removes a portion of an object between two specified points or breaks it at a point.",
+      "usage": "Removes a portion of an object between two specified points or breaks it at a point. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:lengthen",
+      "kind": "command",
+      "canonicalName": "LENGTHEN",
+      "summary": "Changes the length or included angle of selected objects.",
+      "usage": "Changes the length or included angle of selected objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:explode",
+      "kind": "command",
+      "canonicalName": "EXPLODE",
+      "summary": "Breaks a compound object into its component objects where supported.",
+      "usage": "Breaks a compound object into its component objects where supported. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pedit",
+      "kind": "command",
+      "canonicalName": "PEDIT",
+      "summary": "Edits polylines and converts supported objects into polylines.",
+      "usage": "Edits polylines and converts supported objects into polylines. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:splinedit",
+      "kind": "command",
+      "canonicalName": "SPLINEDIT",
+      "summary": "Edits spline geometry and its fit/control data.",
+      "usage": "Edits spline geometry and its fit/control data. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:group",
+      "kind": "command",
+      "canonicalName": "GROUP",
+      "summary": "Creates and manages named selection groups.",
+      "usage": "Creates and manages named selection groups. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:ungroup",
+      "kind": "command",
+      "canonicalName": "UNGROUP",
+      "summary": "Removes selected objects from a named group or dissolves a group.",
+      "usage": "Removes selected objects from a named group or dissolves a group. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:purge",
+      "kind": "command",
+      "canonicalName": "PURGE",
+      "summary": "Removes unused named items from the drawing; use the command-line variant for prompt-based control.",
+      "usage": "Removes unused named items from the drawing; use the command-line variant for prompt-based control. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-C3876E92-3478-449C-8FAB-DA760B2EDD09.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 -PURGE command reference documents removal of unused named objects; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:recover",
+      "kind": "command",
+      "canonicalName": "RECOVER",
+      "summary": "Opens and repairs a drawing file that may contain errors.",
+      "usage": "Opens and repairs a drawing file that may contain errors. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:wblock",
+      "kind": "command",
+      "canonicalName": "WBLOCK",
+      "summary": "Writes selected objects or a block to a separate drawing file.",
+      "usage": "Writes selected objects or a block to a separate drawing file. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-F26FC1CE-45C9-4C85-9DB9-19B6A597D87B.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 -WBLOCK command reference documents writing objects to a drawing file; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:xref",
+      "kind": "command",
+      "canonicalName": "XREF",
+      "summary": "Opens the External References palette for managing drawing references.",
+      "usage": "Opens the External References palette for managing drawing references. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-7DD70C3C-B8AD-40F1-8A69-5D1EECEAB013.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 XREF command reference documents external-reference management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:xattach",
+      "kind": "command",
+      "canonicalName": "XATTACH",
+      "summary": "Attaches a DWG drawing as an external reference.",
+      "usage": "Attaches a DWG drawing as an external reference. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-7DD70C3C-B8AD-40F1-8A69-5D1EECEAB013.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 XREF command reference documents external-reference management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:xclip",
+      "kind": "command",
+      "canonicalName": "XCLIP",
+      "summary": "Clips the visible portion of an external reference or block reference to a boundary.",
+      "usage": "Clips the visible portion of an external reference or block reference to a boundary. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-104EDB9F-F025-4F67-B5C9-B3F174CFE2F3.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 XCLIP command reference documents clipping of xrefs and block references; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pdfattach",
+      "kind": "command",
+      "canonicalName": "PDFATTACH",
+      "summary": "Attaches a PDF underlay to the current drawing.",
+      "usage": "Attaches a PDF underlay to the current drawing. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:pdfclip",
+      "kind": "command",
+      "canonicalName": "PDFCLIP",
+      "summary": "Clips the displayed portion of a PDF underlay.",
+      "usage": "Clips the displayed portion of a PDF underlay. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:imageattach",
+      "kind": "command",
+      "canonicalName": "IMAGEATTACH",
+      "summary": "Attaches an image file as an external reference in the drawing.",
+      "usage": "Attaches an image file as an external reference in the drawing. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:imageclip",
+      "kind": "command",
+      "canonicalName": "IMAGECLIP",
+      "summary": "Clips the displayed portion of an attached image.",
+      "usage": "Clips the displayed portion of an attached image. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:draworder",
+      "kind": "command",
+      "canonicalName": "DRAWORDER",
+      "summary": "Changes the display order of selected objects relative to other objects.",
+      "usage": "Changes the display order of selected objects relative to other objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:hatchedit",
+      "kind": "command",
+      "canonicalName": "HATCHEDIT",
+      "summary": "Modifies the properties and boundary settings of an existing hatch.",
+      "usage": "Modifies the properties and boundary settings of an existing hatch. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:gradient",
+      "kind": "command",
+      "canonicalName": "GRADIENT",
+      "summary": "Fills a closed area with a gradient fill.",
+      "usage": "Fills a closed area with a gradient fill. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:layerstate",
+      "kind": "command",
+      "canonicalName": "LAYERSTATE",
+      "summary": "Saves, restores, and manages named layer-property states.",
+      "usage": "Saves, restores, and manages named layer-property states. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:layiso",
+      "kind": "command",
+      "canonicalName": "LAYISO",
+      "summary": "Isolates selected layers by hiding or locking other layers according to settings.",
+      "usage": "Isolates selected layers by hiding or locking other layers according to settings. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:layoff",
+      "kind": "command",
+      "canonicalName": "LAYOFF",
+      "summary": "Turns off the layers of selected objects.",
+      "usage": "Turns off the layers of selected objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:layon",
+      "kind": "command",
+      "canonicalName": "LAYON",
+      "summary": "Turns on all layers in the drawing.",
+      "usage": "Turns on all layers in the drawing. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:layfrz",
+      "kind": "command",
+      "canonicalName": "LAYFRZ",
+      "summary": "Freezes the layers of selected objects.",
+      "usage": "Freezes the layers of selected objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:laythw",
+      "kind": "command",
+      "canonicalName": "LAYTHW",
+      "summary": "Thaws all layers in the drawing.",
+      "usage": "Thaws all layers in the drawing. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:laylck",
+      "kind": "command",
+      "canonicalName": "LAYLCK",
+      "summary": "Locks the layers of selected objects.",
+      "usage": "Locks the layers of selected objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:layulk",
+      "kind": "command",
+      "canonicalName": "LAYULK",
+      "summary": "Unlocks the layers of selected objects.",
+      "usage": "Unlocks the layers of selected objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-LT/files/GUID-9123091A-2DCB-4DE8-983C-F7CA38FA67BE.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 layer command reference documents layer management; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:mleader",
+      "kind": "command",
+      "canonicalName": "MLEADER",
+      "summary": "Creates a multileader object connecting annotation to a drawing feature.",
+      "usage": "Creates a multileader object connecting annotation to a drawing feature. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:qleader",
+      "kind": "command",
+      "canonicalName": "QLEADER",
+      "summary": "Creates a leader and annotation using the legacy leader workflow.",
+      "usage": "Creates a leader and annotation using the legacy leader workflow. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimstyle",
+      "kind": "command",
+      "canonicalName": "DIMSTYLE",
+      "summary": "Creates and modifies named dimension styles.",
+      "usage": "Creates and modifies named dimension styles. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimedit",
+      "kind": "command",
+      "canonicalName": "DIMEDIT",
+      "summary": "Edits dimension text and extension-line angle or restores default text placement.",
+      "usage": "Edits dimension text and extension-line angle or restores default text placement. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimspace",
+      "kind": "command",
+      "canonicalName": "DIMSPACE",
+      "summary": "Adjusts spacing between selected parallel linear or angular dimensions.",
+      "usage": "Adjusts spacing between selected parallel linear or angular dimensions. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimbreak",
+      "kind": "command",
+      "canonicalName": "DIMBREAK",
+      "summary": "Adds or removes breaks in dimension or extension lines where they cross objects.",
+      "usage": "Adds or removes breaks in dimension or extension lines where they cross objects. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dimtedit",
+      "kind": "command",
+      "canonicalName": "DIMTEDIT",
+      "summary": "Moves and rotates dimension text.",
+      "usage": "Moves and rotates dimension text. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-Core/files/GUID-6F907E64-D4A1-424E-8F79-6559DEF136FC.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 text-command topic documents annotation and text workflows; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:units",
+      "kind": "command",
+      "canonicalName": "UNITS",
+      "summary": "Controls coordinate and angle display formats and drawing precision.",
+      "usage": "Controls coordinate and angle display formats and drawing precision. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:limits",
+      "kind": "command",
+      "canonicalName": "LIMITS",
+      "summary": "Sets and controls the drawing limits of the current model space.",
+      "usage": "Sets and controls the drawing limits of the current model space. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:osnap",
+      "kind": "command",
+      "canonicalName": "OSNAP",
+      "summary": "Sets running object snap modes for precise point selection.",
+      "usage": "Sets running object snap modes for precise point selection. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:dsettings",
+      "kind": "command",
+      "canonicalName": "DSETTINGS",
+      "summary": "Displays drafting settings for snap, grid, polar tracking, object snaps, and related aids.",
+      "usage": "Displays drafting settings for snap, grid, polar tracking, object snaps, and related aids. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
+    },
+    {
+      "id": "command:autocad:windows:setvar",
+      "kind": "command",
+      "canonicalName": "SETVAR",
+      "summary": "Lists or changes the value of a system variable.",
+      "usage": "Lists or changes the value of a system variable. This is a concise catalogue-level description. Consult the linked Autodesk Help topic for the command-family workflow and check the command prompt in AutoCAD for release-specific options; this entry is not an exhaustive prompt transcription.",
+      "scope": {
+        "product": [
+          "AutoCAD"
+        ],
+        "platform": [
+          "Windows desktop"
+        ]
+      },
+      "availability": {
+        "verifiedIn": [
+          "2021"
+        ]
+      },
+      "sourceRefs": [
+        "https://help.autodesk.com/cloudhelp/2021/ENU/AutoCAD-GettingStarted/files/GUID-5B6347C1-B458-4336-AB2A-C16AF161B755.htm"
+      ],
+      "verification": {
+        "sourceType": "Autodesk AutoCAD 2021 CUIX command index and relevant official Help topic",
+        "status": "index-backed-summary",
+        "notes": "The linked Autodesk 2021 Getting Started topic documents the core drawing workflow and command-window usage; the command name is confirmed in the supplied 2021 CUIX CLI index. This concise summary is not an individually checked command page or exhaustive prompt reference."
+      }
     }
   ],
-  "sourcePolicy": "Only individually verified Autodesk 2021 command pages are included. This is not the complete 722-command inventory."
+  "sourcePolicy": "Tiered evidence policy: individually checked Autodesk 2021 command pages are marked verified/official-page-checked; index-backed summaries are separately marked index-backed-summary and are not counted as individually verified pages. This is not the complete 722-command inventory."
 }
